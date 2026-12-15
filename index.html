@@ -1,0 +1,2894 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Myopia's Trading List</title>
+
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+    <link rel="apple-touch-icon" href="favicon-64.png">
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect"
+    href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin>
+
+    <link
+    href="https://fonts.googleapis.com/css2?family=Barrio&family=Bebas+Neue&family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,600;9..144,700&display=swap"
+    rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .ungiftable-row {
+            background-color: rgba(220, 38, 38, 0.12);
+            border-radius: 12px;
+        }
+
+        .wants-list li.wants-sheet-nftf-highlight {
+            background-color: rgba(220, 38, 38, 0.12);
+            border-radius: 8px;
+            padding: 4px 8px;
+            margin-left: -8px;
+        }
+
+        .wants-sheet-nftf-note {
+            font-weight: 600;
+            color: var(--nft-tag, #dc2626);
+        }
+    </style>
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- FLAG ICONS (real flag pictures, works everywhere incl. Windows) -->
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.2.3/css/flag-icons.min.css">
+
+    <!-- PAPAPARSE -->
+    <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+
+    <!-- EMAILJS -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+</head>
+
+<body>
+
+<div id="redditOverlay" class="reddit-overlay">
+
+    <div class="reddit-overlay-modal">
+
+        <h2>Before you reach out</h2>
+
+        <p>
+            Adding this note because people have gotten weirdly disrespectful lately. Begging, being rude, trying to talk me into gifting ungiftable recordings, or otherwise being difficult will very likely get your message ignored, and so will repeated follow-ups.
+        </p>
+
+        <p>
+            I reply to trade requests within <strong>3–5 days</strong>. If you can't wait that long, please don't send a request at all. Let's keep things civil and this hobby enjoyable for everyone.
+        </p>
+
+        <p class="reddit-overlay-signoff">
+            Thank you :)
+        </p>
+
+        <button id="redditOverlayClose" class="reddit-overlay-btn" type="button">
+            Got it
+        </button>
+
+    </div>
+
+</div>
+
+<div class="container">
+
+    <header class="top-header">
+
+        <h1>Myopia's Trading List</h1>
+
+        <p>
+            The subtitle function is still being worked on, please report any issues. Trying to think of a better way to display my wants, taking suggestions :)<br><br>
+            If you don't see any content below the search bar  <a href="issues.html" class="header-link">click here</a>
+        </p>
+
+    </header>
+
+    <div id="statusBar" class="status-bar trade-status-open">
+
+        <div class="status-bar-updated">
+            <i class="fa-solid fa-clock-rotate-left"></i>
+            <span>Last updated: <strong id="lastUpdatedDate">—</strong></span>
+        </div>
+
+        <div id="tradeStatusBadge" class="trade-status-badge">
+            <span class="trade-status-dot"></span>
+            <span id="tradeStatusLabel">Open to trades</span>
+        </div>
+
+    </div>
+
+    <div class="info-sections">
+
+        <details class="info-accordion">
+            <summary class="info-accordion-summary">
+                <span><i class="fa-solid fa-circle-info"></i> About & Contact</span>
+                <i class="fa-solid fa-chevron-down info-chevron"></i>
+            </summary>
+            <div class="info-accordion-body">       
+                <div class="info-contact-row">
+                    <span><i class="fa-solid fa-envelope"></i> <a href="mailto:myopia779@gmail.com">myopia779@gmail.com</a></span>
+                    <span><img src="encora-icon.png" alt="" class="info-contact-icon"> <a href="https://encora.it/traders/myopia779" target="_blank">myopia779</a></span>
+                    <span><i class="fa-brands fa-reddit"></i> <a href="https://www.reddit.com/u/myopia779/s/phVBIJj4SQ" target="_blank">u/myopia779</a></span>
+                    <span><i class="fa-brands fa-discord"></i> <span class="text-accent">myopia7</span></span>
+                </div>
+                <ul class="info-list">
+                    <li>I prefer to be contacted via email :)</li>
+                    <li>I trade pro-shots, bootlegs and concerts, <strong>I'm generally not interested in audios</strong> (unless it's in my wants, a german/czech/slovak/polish production or a concert).</li>
+                    <li>Transfers are done typically throught Mega, Google Drive or Transfer.it, but I don't mind alternatives.</li>
+                </ul>
+            </div>
+        </details>
+
+        <details class="info-accordion">
+            <summary class="info-accordion-summary">
+                <span><i class="fa-solid fa-scroll"></i> Trading Rules</span>
+                <i class="fa-solid fa-chevron-down info-chevron"></i>
+            </summary>
+            <div class="info-accordion-body">
+                <ul class="info-list">
+                    <li>Please have a list of your own before requesting a trade – a Google Sheet, document, anything is fine –<br>
+                        <strong>I don't trade for recordings without an at least semi-complete info!</strong></li>
+                    <li>I gift a maximum of <strong>2 recordings</strong> – if you have nothing to trade, please tick the gift box in the form.</li>
+                    <li>I don't usually do trades larger than <strong>10 recordings</strong> at once – if you wish to do a trade that large, contact me directly.</li>
+                    <li><strong>NFT recordings are marked on the list and cannot be requested.</strong></li>
+                    <li>Please allow a few days for me to respond – if I take more than three days feel free to reach out!</li>
+                </ul>
+            </div>
+        </details>
+
+        <details class="info-accordion">
+            <summary class="info-accordion-summary">
+                <span><i class="fa-solid fa-star"></i> Wants</span>
+                <i class="fa-solid fa-chevron-down info-chevron"></i>
+            </summary>
+            <div class="info-accordion-body">
+                <p class="text-accent">These are recordings I'm actively looking for:</p>
+                <ul class="info-list wants-list">
+                    <li><strong>Cabaret</strong> (any production I don’t have yet, not different casts of productions I already own), especially these:</li>
+                        <ul>
+                            <li>Ukrainian production – Ilya Choporov as Emcee – seen bits on TikTok, Ill apreciate even highlights or any info how to contact some masters who might have it</li>
+                            <li>Cruz St. James as Emcee – once again TikTok... please anything :(</li>
+                        </ul>
+                    <li>Pretty much anything with <strong>Aaron Tveit</strong> or <strong>Stephanie J. Block</strong> I dont have yet</li>
+                    <li><strong>Hamilton</strong> (with Nicholas Christopher)</li>
+                    <li>Any Czech plays/musicals (yeah, I don't expect anyone to really have those, but trying my luck)</li>
+                </ul>
+                <p class="text-accent">Missing smalls – I want just the smalls to these videos, but I'm willing to trade as if for the full file, standard 1:1 video rules apply:</p>
+                    <ul>
+                        <li><strong>Wicked</strong> – Broadway – 09/10/2007 – SunsetBlvd79 – <a class="missing-smalls-link" href="https://encora.it/recordings/24" target="_blank">https://encora.it/recordings/24</a></li>
+                        <li><strong>Wicked</strong> – Broadway – 13/03/2008 – juniper47 – <a class="missing-smalls-link" href="https://encora.it/recordings/314" target="_blank">https://encora.it/recordings/314</a></li>
+                    </ul>
+                <p class="text-accent">These are just some, for a full list of my wants see my <a href="https://encora.it/traders/myopia779/wants" class="header-link" target="_blank">Encora</a>, or summary below – may not be 100% up to date, the most precise one is on Encora, too lazy to update as often here, red ones are NFT, if it doesnt show or you want full info see <a href="https://docs.google.com/spreadsheets/d/1HYydYbL3iKz9MReUI3I6xTZgJzKNRJOYjmumkQ-R2mE/view?gid=354359985#gid=354359985" class="header-link" target="_blank" >here</a>:</p>
+
+                <ul id="wantsSheetList" class="info-list wants-list wants-sheet-list"></ul>
+            </div>
+        </details>
+
+    </div>
+    
+
+    <div class="subtitles-panel">
+
+        <div class="subtitles-panel-header">
+
+            <i class="fa-solid fa-closed-captioning"></i>
+
+            <div class="subtitles-panel-copy">
+                <p class="subtitles-panel-title">Subtitles</p>
+            </div>
+
+            <label class="toggle-switch-wrap">
+                <input type="checkbox" id="subtitlesWantToggle" checked>
+            </label>
+
+        </div>
+
+        <div id="subtitlesLangWrap" class="subtitles-lang-wrap">
+
+            <div id="subtitlesLangOptions" class="subtitles-lang-options">
+
+                <label class="subtitles-lang-option subtitles-lang-all" for="subtitle-lang-all">
+                    <input type="checkbox" id="subtitle-lang-all" checked>
+                    <span>All languages</span>
+                </label>
+
+            </div>
+
+            <div class="subtitles-panel-note" id="subtitlesPanelNote">
+                <i class="fa-solid fa-circle-info"></i>
+                <p>
+                    You can now click a title's subtitle badge on the recording card to add just its subtitles to your request!
+                </p>
+            </div>
+
+            <div class="subtitles-panel-actions">
+
+                <button id="subtitlesResetBtn" class="subtitles-reset-btn" type="button">
+                    Reset
+                </button>
+
+                <button id="subtitlesShowBtn" class="subtitles-show-btn" type="button">
+                    Filter
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div id="stickySentinel" class="sticky-sentinel"></div>
+
+    <div id="stickyToolbar" class="sticky-toolbar">
+
+        <div class="search-row">
+
+            <input
+                type="text"
+                id="searchInput"
+                class="search-bar"
+                placeholder="Search title, cast, master..."
+            >
+
+            <button id="filterToggle" class="filter-toggle" type="button">
+                <i class="fa-solid fa-sliders"></i>
+                <span>Filters</span>
+                <span id="filterCount" class="filter-count"></span>
+            </button>
+
+        </div>
+
+        <div class="mini-nav">
+            <button class="mini-nav-btn active" data-category="all">All</button>
+            <button class="mini-nav-btn" data-category="videos">Musicals</button>
+            <button class="mini-nav-btn" data-category="proshots">Plays</button>
+            <button class="mini-nav-btn" data-category="concerts">Concerts</button>
+        </div>
+
+        <div id="filterPanel" class="filter-panel">
+
+            <div class="filter-panel-inner">
+
+                <div id="filterGroups" class="filter-groups"></div>
+
+                <div class="filter-panel-footer">
+
+                    <div class="filter-footer-toggles">
+
+                        <label class="filter-option filter-giftable-footer">
+                            <input
+                                type="checkbox"
+                                id="filter-giftable-only"
+                                data-filter-key="giftableOnly"
+                            >
+                            <span>Giftable only</span>
+                        </label>
+
+                        <label class="filter-option filter-giftable-footer">
+                            <input
+                                type="checkbox"
+                                id="filter-video-only"
+                            >
+                            <span>Video only</span>
+                        </label>
+
+                        <label class="filter-option filter-giftable-footer">
+                            <input
+                                type="checkbox"
+                                id="filter-audio-only"
+                            >
+                            <span>Audio only</span>
+                        </label>
+
+                    </div>
+
+                    <button id="filterClear" class="filter-clear" type="button">
+                        Clear filters
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div id="contentArea"></div>
+
+</div>
+
+<button id="tradeBar" class="trade-bar">
+    <span class="trade-bar-icon">
+        <i class="fa-solid fa-arrow-right-arrow-left"></i>
+    </span>
+    <span id="tradeBarCount" class="trade-bar-count"></span>
+    <span class="trade-bar-cta">
+        Request a trade
+        <i class="fa-solid fa-arrow-right"></i>
+    </span>
+</button>
+
+<div id="tradeModalOverlay" class="trade-modal-overlay">
+
+    <div class="trade-modal">
+
+        <div class="trade-modal-header">
+
+            <h2>Request a trade</h2>
+
+            <button id="tradeModalClose" class="trade-modal-close" type="button">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+        </div>
+
+        <p class="trade-modal-sub">
+            Remove any recordings or subtitles you didn't mean to include:
+        </p>
+
+        <div id="tradeSelectedList" class="trade-selected-list"></div>
+
+        <div id="tradeLargeTradeWarning" class="trade-warning" style="display:none;">
+            I don't usually do trades this large. Please contact me directly:<br>
+            Reddit: <strong>u/myopia779</strong> &nbsp;|&nbsp; Email: <strong>myopia779@gmail.com</strong> &nbsp;|&nbsp; Discord: <strong>myopia7</strong>
+        </div>
+
+        <form id="tradeForm" class="trade-form" novalidate>
+
+            <label class="trade-field">
+                <span>Name</span>
+                <input
+                    type="text"
+                    id="tradeName"
+                    placeholder="Your trader name"
+                    required
+                >
+                <span id="tradeNameError" class="trade-field-error"></span>
+            </label>
+
+            <label class="trade-field">
+                <span>Email</span>
+                <input
+                    type="email"
+                    id="tradeEmail"
+                    placeholder="you@example.com"
+                    required
+                >
+                <span id="tradeEmailError" class="trade-field-error"></span>
+            </label>
+
+            <div class="trade-checkbox-field">
+                <input
+                    type="checkbox"
+                    id="tradeGift"
+                >
+                <span>Tick if you're asking for a gift</span>
+            </div>
+
+            <div id="tradeGiftWarning" class="trade-warning trade-warning-gap" style="display:none;">
+                I gift a maximum of 2 recordings. Please remove some from your selection.
+            </div>
+
+            <div id="tradeLinkField" class="trade-field">
+                <span>Link to your list</span>
+                <input
+                    type="text"
+                    id="tradeLink"
+                    placeholder="Encora, Google Sheet, Document, One Drive, etc."
+                >
+                <span id="tradeLinkError" class="trade-field-error"></span>
+            </div>
+
+            <label class="trade-field">
+                <span>Comments</span>
+                <textarea
+                    id="tradeComments"
+                    rows="3"
+                    placeholder="Anything you want me to know, suggestions on improvements to my site..."
+                ></textarea>
+            </label>
+
+            <div id="tradeFormStatus" class="trade-form-status"></div>
+
+            <button type="submit" id="tradeSubmitBtn" class="trade-submit">
+                Send request
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<script>
+
+// ===== Sticky search + filters toolbar =====
+// Uses a 1px sentinel placed right above the toolbar: once it scrolls
+// out of view the toolbar is actually "stuck" to the top, so we add
+// a class that fades in a blurred glass background, a shadow and a
+// slightly more compact height — purely cosmetic, no layout jumps.
+(function() {
+
+    const sentinel = document.getElementById('stickySentinel');
+    const toolbar = document.getElementById('stickyToolbar');
+
+    if (!sentinel || !toolbar || !('IntersectionObserver' in window)) return;
+
+    const observer = new IntersectionObserver(
+        ([entry]) => {
+            toolbar.classList.toggle('is-stuck', !entry.isIntersecting);
+        },
+        { threshold: 0, rootMargin: '-1px 0px 0px 0px' }
+    );
+
+    observer.observe(sentinel);
+
+})();
+
+// ===== Reddit welcome overlay =====
+// Shows a heads-up modal to visitors coming from Reddit (via referrer
+// or a ?ref=reddit link) on their first visit only. Once dismissed,
+// it's remembered in localStorage so it won't show again.
+(function() {
+
+    const STORAGE_KEY = 'redditOverlaySeen';
+
+    try {
+
+        if (localStorage.getItem(STORAGE_KEY)) return;
+
+        const params = new URLSearchParams(window.location.search);
+
+        const fromRedditParam =
+        (params.get('ref') || '').toLowerCase().includes('reddit');
+
+        const fromRedditReferrer =
+        /reddit\.com/i.test(document.referrer);
+
+        if (!fromRedditParam && !fromRedditReferrer) return;
+
+        const overlay = document.getElementById('redditOverlay');
+        if (!overlay) return;
+
+        overlay.classList.add('visible');
+        document.body.classList.add('modal-open');
+
+        document
+        .getElementById('redditOverlayClose')
+        .addEventListener('click', function() {
+
+            overlay.classList.remove('visible');
+            document.body.classList.remove('modal-open');
+
+            try {
+                localStorage.setItem(STORAGE_KEY, '1');
+            } catch (e) {}
+        });
+
+    } catch (e) {
+        // localStorage unavailable (e.g. private browsing) — fail silently,
+        // overlay just won't persist its dismissed state.
+    }
+
+})();
+
+const WANTS_DATA_URL =
+'https://docs.google.com/spreadsheets/d/e/2PACX-1vSNr9mFlX967HrZ8rtrQ3dkUXn1AVYit1i8p44R3tLht53YDGpWl8ydsrRLOkp6Zrw9BZ2g_gZ1nmtu/pub?gid=354359985&single=true&output=csv';
+
+const CONTACT_DATA_URL =
+'https://docs.google.com/spreadsheets/d/e/2PACX-1vSNr9mFlX967HrZ8rtrQ3dkUXn1AVYit1i8p44R3tLht53YDGpWl8ydsrRLOkp6Zrw9BZ2g_gZ1nmtu/pub?gid=1813036001&single=true&output=csv';
+
+const EMAILJS_PUBLIC_KEY = '53f0mRlvHWe11Y7Xx';
+const EMAILJS_SERVICE_ID = 'service_zpa2m63';
+const EMAILJS_TEMPLATE_USER = 'template_7di2w74';
+const EMAILJS_TEMPLATE_OWNER = 'template_0wfrc7p';
+
+emailjs.init({ publicKey: EMAILJS_PUBLIC_KEY });
+
+let allRecordings = [];
+let activeCategory = 'all';
+let selectedIds = new Set();
+// Recordings whose subtitles-only were requested via the badge click,
+// kept separate from selectedIds — they don't count toward the
+// recording/gift limits and are shown separately in the trade modal.
+let selectedSubtitleIds = new Set();
+
+const activeFilters = {
+    tour: new Set(),
+    language: new Set(),
+    master: new Set(),
+    type: new Set(),
+    city: new Set(),
+    mediaType: new Set(),
+    performer: new Set(),
+    giftableOnly: false,
+    subtitleLangs: new Set(),
+    subtitlesFilterOn: false
+};
+
+function formatWebDate(dateStr) {
+
+    if (!dateStr) return '';
+
+    dateStr = dateStr.trim();
+
+    if (!dateStr.includes('/')) return dateStr;
+
+    const parts = dateStr.split('/');
+
+    if (parts.length !== 3) return dateStr;
+
+    const day = parts[0].trim();
+    const month = parts[1].trim();
+    const year = parts[2].trim();
+
+    const months = [
+        "",
+        "January",
+        "February",
+        "March",
+        "April",
+        "May",
+        "June",
+        "July",
+        "August",
+        "September",
+        "October",
+        "November",
+        "December"
+    ];
+
+    if (
+        (day === "00" || day === "0") &&
+        (month === "00" || month === "0")
+    ) {
+        return year;
+    }
+
+    if (day === "00" || day === "0") {
+
+        const mNum = parseInt(month, 10);
+
+        return months[mNum]
+            ? `${months[mNum]}, ${year}`
+            : dateStr;
+    }
+
+    const mNum = parseInt(month, 10);
+
+    return months[mNum]
+        ? `${months[mNum]} ${parseInt(day, 10)}, ${year}`
+        : dateStr;
+}
+
+function matineeSuffix(value) {
+
+    if (!value) return '';
+
+    const v = value.toString().trim().toLowerCase();
+
+    if (v === 'matinee') return 'M';
+    if (v === 'evening') return 'E';
+
+    return '';
+}
+
+function isFutureDate(dateStr) {
+
+    if (!dateStr || !dateStr.includes('/')) return false;
+
+    const parts = dateStr.trim().split('/');
+
+    if (parts.length !== 3) return false;
+
+    const day = parseInt(parts[0], 10) || 1;
+    const month = parseInt(parts[1], 10) || 1;
+    const year = parseInt(parts[2], 10);
+
+    if (!year) return false;
+
+    const target = new Date(year, month - 1, day);
+
+    const today = new Date();
+    today.setHours(0, 0, 0, 0);
+
+    return target.getTime() > today.getTime();
+}
+
+// Is the recording currently not-for-trade? Computed in the browser so the
+// status stays correct even if data.json is a few days old.
+function isNftNow(r) {
+
+    if (r.nftForever) return true;
+
+    if (!r.nftDate) return false;
+
+    const d = parseFlexibleDate(r.nftDate);
+
+    const today = new Date();
+    today.setHours(0, 0, 0, 0);
+
+    return !!d && d.getTime() > today.getTime();
+}
+
+async function fetchSheetsData() {
+
+    try {
+
+        const response = await fetch('data.json', { cache: 'no-cache' });
+
+        if (!response.ok) {
+            throw new Error(`HTTP ${response.status}`);
+        }
+
+        const data = await response.json();
+
+        allRecordings = (data.recordings || []).map(r => ({
+            ...r,
+            performers: extractPerformers(r.cast),
+            isNft: isNftNow(r),
+            sortKey: Number.isFinite(r.sortKey) ? r.sortKey : Number.POSITIVE_INFINITY
+        }));
+
+        buildFilterPanel();
+        buildSubtitlesPanel();
+        renderList(allRecordings);
+
+    } catch (error) {
+
+        console.error(error);
+
+        document.getElementById('contentArea').innerHTML = `
+            <div class="error-box">
+                Failed to load the list.
+            </div>
+        `;
+    }
+}
+
+function escapeHtml(str) {
+
+    if (str === null || str === undefined) return '';
+
+    return str
+        .toString()
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;');
+}
+
+// Tries to parse dates in ISO (YYYY-MM-DD) or day-first (DD/MM/YYYY,
+// DD.MM.YYYY) formats, falling back to the native Date parser.
+// Returns a Date at local midnight, or null if it can't be parsed.
+function parseFlexibleDate(str) {
+
+    if (!str) return null;
+
+    const isoMatch = str.match(/^(\d{4})-(\d{1,2})-(\d{1,2})/);
+
+    if (isoMatch) {
+        return new Date(+isoMatch[1], +isoMatch[2] - 1, +isoMatch[3]);
+    }
+
+    const dayFirstMatch = str.match(/^(\d{1,2})[./](\d{1,2})[./](\d{2,4})/);
+
+    if (dayFirstMatch) {
+
+        let year = +dayFirstMatch[3];
+
+        if (year < 100) year += 2000;
+
+        return new Date(year, +dayFirstMatch[2] - 1, +dayFirstMatch[1]);
+    }
+
+    const fallback = new Date(str);
+
+    return isNaN(fallback.getTime()) ? null : fallback;
+}
+
+// Pulls the "list of wants" tab straight from the spreadsheet and
+// renders each row as: Show (B) – Tour (C) – (D) – (F) – (R)
+async function fetchWantsList() {
+
+    const wantsListEl =
+    document.getElementById('wantsSheetList');
+
+    if (!wantsListEl) return;
+
+    try {
+
+        const response = await fetch(WANTS_DATA_URL);
+
+        if (!response.ok) {
+            throw new Error(`HTTP ${response.status}`);
+        }
+
+        const csvText = await response.text();
+
+        const parsed = Papa.parse(csvText, {
+            header: false,
+            skipEmptyLines: true
+        });
+
+        const rows = parsed.data;
+
+        const items = [];
+
+        for (let i = 1; i < rows.length; i++) {
+
+            const row = rows[i];
+
+            if (!row || !row[1]) continue;
+
+            const showName = row[1] ? row[1].toString().trim() : '';
+            const tour = row[2] ? row[2].toString().trim() : '';
+            const colD = row[3] ? row[3].toString().trim() : '';
+            const colF = row[5] ? row[5].toString().trim() : '';
+            const colRRaw = row[17] ? row[17].toString().trim() : '';
+            const colL = row[11] ? row[11].toString().trim() : '';
+
+            // Column J = date that hasn't happened yet, column K = "NFTF" marker
+            const colJ = row[9] ? row[9].toString().trim() : '';
+            const colK = row[10] ? row[10].toString().trim() : '';
+
+            const isNft = /nft/i.test(colL);
+
+            const isNftf = /nftf/i.test(colK);
+
+            const parsedColJDate = parseFlexibleDate(colJ);
+
+            const today = new Date();
+            today.setHours(0, 0, 0, 0);
+
+            const isFutureDate =
+                !!parsedColJDate && parsedColJDate.getTime() > today.getTime();
+
+            const highlightRed = isNftf || isFutureDate;
+
+            const colR = colRRaw
+                ? `<a href="${escapeHtml(colRRaw)}" target="_blank" rel="noopener">${escapeHtml(colRRaw)}</a>`
+                : '';
+
+            if (!showName) continue;
+
+            const parts = [
+                tour ? escapeHtml(tour) : '',
+                colD ? escapeHtml(colD) : '',
+                colF ? escapeHtml(colF) : '',
+                colR
+            ].filter(Boolean);
+
+            let line = parts.length
+                ? `<strong>${escapeHtml(showName)}</strong> – ${parts.join(' – ')}`
+                : `<strong>${escapeHtml(showName)}</strong>`;
+
+            if (isNftf) {
+                line += ` <span class="wants-sheet-nftf-note">(NFTF)</span>`;
+            }
+
+            items.push({ line, isNft, highlightRed });
+        }
+
+        wantsListEl.innerHTML = items
+            .map(item => {
+                const classes = [
+                    item.isNft ? 'wants-sheet-nft' : '',
+                    item.highlightRed ? 'wants-sheet-nftf-highlight' : ''
+                ].filter(Boolean).join(' ');
+
+                return `<li${classes ? ` class="${classes}"` : ''}>${item.line}</li>`;
+            })
+            .join('');
+
+    } catch (error) {
+
+        console.error(error);
+
+        wantsListEl.innerHTML =
+            '<li>Failed to load the wants list.</li>';
+    }
+}
+
+// Pulls "last updated" (cell B9) and "trade status" (cell B10) from
+// the Contact tab of the spreadsheet and renders the status bar.
+//
+// Trade status text in B10 is matched case-insensitively, in this
+// priority order (first match wins):
+//   contains "closed"  -> red badge   "Closed to trades"
+//   contains "limited" -> orange badge "Limited trades"
+//   contains "open"    -> green badge  "Open to trades"
+//   anything else / empty -> falls back to green "Open to trades"
+async function fetchContactInfo() {
+
+    const dateEl = document.getElementById('lastUpdatedDate');
+    const barEl = document.getElementById('statusBar');
+    const labelEl = document.getElementById('tradeStatusLabel');
+
+    if (!dateEl || !barEl || !labelEl) return;
+
+    try {
+
+        const response = await fetch(CONTACT_DATA_URL);
+
+        if (!response.ok) {
+            throw new Error(`HTTP ${response.status}`);
+        }
+
+        const csvText = await response.text();
+
+        const parsed = Papa.parse(csvText, {
+            header: false,
+            skipEmptyLines: false
+        });
+
+        const rows = parsed.data;
+
+        // Row 9 = index 8, Row 10 = index 9. Column B = index 1.
+        const lastUpdatedRaw =
+            rows[8] && rows[8][1]
+            ? rows[8][1].toString().trim()
+            : '';
+
+        const statusRaw =
+            rows[9] && rows[9][1]
+            ? rows[9][1].toString().trim()
+            : '';
+
+        dateEl.textContent =
+            lastUpdatedRaw
+            ? formatWebDate(lastUpdatedRaw)
+            : 'Unknown';
+
+        const statusLower = statusRaw.toLowerCase();
+
+        let statusClass = 'trade-status-open';
+        let statusLabel = 'Open to trades';
+
+        if (statusLower.includes('closed')) {
+            statusClass = 'trade-status-closed';
+            statusLabel = 'Closed to trades';
+        } else if (statusLower.includes('limited')) {
+            statusClass = 'trade-status-limited';
+            statusLabel = 'Limited trades';
+        } else if (statusLower.includes('open')) {
+            statusClass = 'trade-status-open';
+            statusLabel = 'Open to trades';
+        }
+
+        barEl.classList.remove(
+            'trade-status-open',
+            'trade-status-limited',
+            'trade-status-closed'
+        );
+        barEl.classList.add(statusClass);
+
+        labelEl.textContent = statusLabel;
+
+    } catch (error) {
+
+        console.error(error);
+
+        dateEl.textContent = 'Unavailable';
+    }
+}
+
+function renderList(recordings, expandGroups) {
+
+    const contentArea =
+    document.getElementById('contentArea');
+
+    contentArea.innerHTML = '';
+
+    if (!recordings.length) {
+
+        contentArea.innerHTML = `
+            <div class="no-results">
+                No recordings found.
+            </div>
+        `;
+
+        return;
+    }
+
+    const videos =
+    recordings.filter(r =>
+        r.category === 'musical'
+    );
+
+    const proshots =
+    recordings.filter(r =>
+        r.category === 'play'
+    );
+
+    const concerts =
+    recordings.filter(r =>
+        r.category === 'concert'
+    );
+
+    if (activeCategory === 'all') {
+
+        createSection([...videos, ...proshots, ...concerts], expandGroups);
+
+    } else if (activeCategory === 'videos') {
+
+        createSection(videos, expandGroups);
+
+    } else if (activeCategory === 'proshots') {
+
+        createSection(proshots, expandGroups);
+
+    } else if (activeCategory === 'concerts') {
+
+        createSection(concerts, expandGroups);
+    }
+
+    if (
+        !contentArea.children.length
+    ) {
+
+        contentArea.innerHTML = `
+            <div class="no-results">
+                No recordings found.
+            </div>
+        `;
+    }
+
+    updateSubtitleBadgesLive();
+}
+
+function createSection(items, expandGroups) {
+
+    if (!items.length) return;
+
+    const contentArea =
+    document.getElementById('contentArea');
+
+    const listContainer =
+    document.createElement('div');
+
+    listContainer.className =
+    'list-container';
+
+    const groupsRaw = new Map();
+
+    items.forEach(item => {
+
+        const key =
+        item.title || 'Untitled';
+
+        if (!groupsRaw.has(key)) {
+            groupsRaw.set(key, []);
+        }
+
+        groupsRaw.get(key).push(item);
+    });
+
+    const groups = new Map(
+        [...groupsRaw.entries()].sort((a, b) =>
+            a[0].localeCompare(b[0], 'en', { sensitivity: 'base' })
+        )
+    );
+
+    groups.forEach((groupItems, groupTitle) => {
+
+        const group =
+        document.createElement('details');
+
+        group.className = 'title-group';
+
+        if (expandGroups) {
+            group.open = true;
+        }
+
+        const summary =
+        document.createElement('summary');
+
+        summary.className = 'title-group-summary';
+
+        summary.innerHTML = `
+            <div class="title-group-left">
+                <h3 class="title-group-name">
+                    ${groupTitle}
+                </h3>
+            </div>
+            <div class="title-group-right">
+                <span class="title-group-count">
+                    (${groupItems.length})
+                </span>
+                <div class="title-group-chevron">
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+            </div>
+        `;
+
+        group.appendChild(summary);
+
+        const groupBody =
+        document.createElement('div');
+
+        groupBody.className = 'title-group-body';
+
+        // Within a title group, order recordings by the sort key from
+        // column AB, smallest to largest (items without a valid key
+        // fall to the end, keeping their relative spreadsheet order).
+        groupItems.sort((a, b) => a.sortKey - b.sortKey);
+
+        groupItems.forEach(item => {
+
+            const isNFT = item.isNft;
+
+            const mediaTypeLower =
+                (item.mediaType || '').toLowerCase();
+
+            const isAudioType = mediaTypeLower.includes('audio');
+            const isVideoType = mediaTypeLower.includes('video');
+
+            const mediaTypeClass =
+                isAudioType ? ' media-audio-card' :
+                (isVideoType ? ' media-video-card' : '');
+
+            const card =
+            document.createElement('div');
+
+            card.className =
+            'show-card' + mediaTypeClass + (isNFT ? ' nft-card' : '');
+
+            card.innerHTML = `
+
+            <div class="card-top">
+
+                <div class="title-block">
+
+                    <div class="title-line">
+
+                        ${isNFT
+                            ? `<span class="show-checkbox-placeholder" title="Not For Trade"></span>`
+                            : `<input
+                            type="checkbox"
+                            class="show-checkbox"
+                            data-id="${item.id}"
+                            ${selectedIds.has(item.id) ? 'checked' : ''}
+                        >`}
+
+                        <h3 class="show-title">
+                            ${item.title}
+                        </h3>
+
+                        <div class="badge-row">
+
+                            ${item.giftStatus &&
+                            item.giftStatus
+                            .toLowerCase()
+                            .includes('never gift')
+                                ? `
+                                <span class="tag ungiftable-tag" title="Gift status">
+                                    UNGIFTABLE
+                                </span>
+                                `
+                                : ''}
+
+                            ${isNFT
+                                ? `
+                                <span class="tag nft-tag" title="Available for trade from ${formatWebDate(item.nftDate)}">
+                                    ${item.nftDate ? `NFT till ${formatWebDate(item.nftDate)}` : 'NFT'}
+                                </span>
+                                `
+                                : ''}
+
+                            ${item.amountRecorded
+                                ? `
+                                <span class="tag missing-tag">
+                                    ${item.amountRecorded}
+                                </span>
+                                `
+                                : ''}
+
+                            ${item.subtitleLangs && item.subtitleLangs.length
+                                ? `
+                                <button
+                                    type="button"
+                                    class="tag subtitles-tag subtitles-tag-toggle${selectedIds.has(item.id) ? ' subtitles-tag-included' : (selectedSubtitleIds.has(item.id) ? ' subtitles-tag-selected' : '')}"
+                                    data-sub-id="${item.id}"
+                                    data-badge-id="${item.id}"
+                                    title="${selectedIds.has(item.id)
+                                        ? 'Included automatically with your recording request'
+                                        : (selectedSubtitleIds.has(item.id)
+                                            ? 'Subtitles selected – click to remove from your request'
+                                            : 'Click to request just the subtitles')}"
+                                >
+                                    ${formatSubtitleLangs(item.subtitleLangs)}
+                                </button>
+                                `
+                                : ''}
+
+                        </div>
+
+                    </div>
+
+                    <div class="meta-pills">
+
+                        ${item.tour
+                            ? `
+                            <div class="pill">
+                                <i class="fa-solid fa-masks-theater"></i>
+                                ${item.tour}
+                            </div>
+                            `
+                            : ''}
+
+                        ${item.date
+                            ? `
+                            <div class="pill">
+                                <i class="fa-regular fa-calendar"></i>
+                                ${formatWebDate(item.date)}${item.matinee ? ' ' + item.matinee : ''}
+                            </div>
+                            `
+                            : ''}
+
+                        ${isVideoType
+                            ? `
+                            <div class="pill pill-media pill-media-video">
+                                <i class="fa-solid fa-video"></i>
+                                Video
+                            </div>
+                            `
+                            : ''}
+
+                        ${isAudioType
+                            ? `
+                            <div class="pill pill-media pill-media-audio">
+                                <i class="fa-solid fa-headphones"></i>
+                                Audio
+                            </div>
+                            `
+                            : ''}
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            ${item.extraInfo
+                ? `
+                <div class="extra-info-banner">
+                    <i class="fa-solid fa-circle-info"></i>
+                    <p>${item.extraInfo}</p>
+                </div>
+                `
+                : ''}
+
+            <div class="info-grid">
+
+                <div class="info-left">
+
+                    ${item.tour
+                        ? `
+                        <div class="info-row">
+                            <span>Tour</span>
+                            <p>${item.tour}</p>
+                        </div>
+                        `
+                        : ''}
+
+                    ${item.master
+                        ? `
+                        <div class="info-row">
+                            <span>Master</span>
+                            <p>${item.master}</p>
+                        </div>
+                        `
+                        : ''}
+
+                    ${item.formatFull
+                        ? `
+                        <div class="info-row">
+                            <span>Format</span>
+                            <p>${item.formatFull}</p>
+                        </div>
+                        `
+                        : ''}
+
+                </div>
+
+                <div class="info-right">
+
+                    ${item.cast
+                        ? `
+                        <details class="accordion-box">
+
+                            <summary>
+                                Cast
+                                <i class="fa-solid fa-chevron-down"></i>
+                            </summary>
+
+                            <div class="accordion-content">
+                                ${item.cast}
+                            </div>
+
+                        </details>
+                        `
+                        : ''}
+
+                    ${item.notes
+                        ? `
+                        <details class="accordion-box">
+
+                            <summary>
+                                Notes
+                                <i class="fa-solid fa-chevron-down"></i>
+                            </summary>
+
+                            <div class="accordion-content">
+                                ${item.notes}
+                            </div>
+
+                        </details>
+                        `
+                        : ''}
+
+                    <div class="mobile-bottom-row">
+
+                        ${item.copyText
+                            ? `
+                            <button
+                                type="button"
+                                class="copy-btn"
+                                data-copy-id="${item.id}"
+                                title="Copy to clipboard"
+                            >
+                                <i class="fa-regular fa-copy"></i>
+                            </button>
+                            `
+                            : ''}
+
+                        ${item.encora
+                            ? `
+                            <a
+                                href="${item.encora}"
+                                target="_blank"
+                                class="encora-link"
+                            >
+                                View on Encora
+                            </a>
+                            `
+                            : ''}
+
+                    </div>
+
+                </div>
+
+            </div>
+            `;
+
+            groupBody.appendChild(card);
+        });
+
+        group.appendChild(groupBody);
+        listContainer.appendChild(group);
+    });
+
+    contentArea.appendChild(listContainer);
+}
+
+function updateTradeBar() {
+
+    const bar =
+    document.getElementById('tradeBar');
+
+    const countEl =
+    document.getElementById('tradeBarCount');
+
+    if (!bar) return;
+
+    const recCount = selectedIds.size;
+    const subCount = selectedSubtitleIds.size;
+
+    if (recCount > 0 || subCount > 0) {
+
+        bar.classList.add('visible');
+
+        const parts = [];
+
+        if (recCount) {
+            parts.push(
+                recCount === 1
+                    ? '1 recording'
+                    : `${recCount} recordings`
+            );
+        }
+
+        if (subCount) {
+            parts.push(
+                subCount === 1
+                    ? '1 subtitle'
+                    : `${subCount} subtitles`
+            );
+        }
+
+        countEl.textContent = parts.join(' + ') + ' selected';
+
+    } else {
+
+        bar.classList.remove('visible');
+    }
+}
+
+// Keeps a subtitles badge's visual state (included / selected / neutral)
+// in sync with selectedIds and selectedSubtitleIds, without needing to
+// re-render the whole card.
+function refreshSubtitleBadge(id) {
+
+    const badge = document.querySelector(
+        `.subtitles-tag-toggle[data-sub-id="${CSS.escape(id)}"]`
+    );
+
+    if (!badge) return;
+
+    const included = selectedIds.has(id);
+    const selected = selectedSubtitleIds.has(id);
+
+    badge.classList.toggle('subtitles-tag-included', included);
+    badge.classList.toggle('subtitles-tag-selected', selected && !included);
+
+    badge.title = included
+        ? 'Included automatically with your recording request'
+        : (selected
+            ? 'Subtitles selected – click to remove from your request'
+            : 'Click to request just the subtitles');
+}
+
+document
+.getElementById('contentArea')
+.addEventListener('change', function(e) {
+
+    if (!e.target.classList.contains('show-checkbox')) return;
+
+    const id = e.target.dataset.id;
+
+    // Guard: never allow NFT recordings to be selected
+    const item = allRecordings.find(r => r.id === id);
+    if (item && item.isNft) {
+        e.target.checked = false;
+        return;
+    }
+
+    if (e.target.checked) {
+        selectedIds.add(id);
+        // Subtitles are included automatically with the full recording —
+        // drop any standalone subtitles-only selection for it.
+        selectedSubtitleIds.delete(id);
+    } else {
+        selectedIds.delete(id);
+    }
+
+    refreshSubtitleBadge(id);
+    updateTradeBar();
+});
+
+document
+.getElementById('contentArea')
+.addEventListener('click', function(e) {
+
+    const copyBtn = e.target.closest('.copy-btn');
+    if (!copyBtn) return;
+
+    const id = copyBtn.dataset.copyId;
+    if (!id) return;
+
+    const recording = allRecordings.find(r => r.id === id);
+    if (!recording || !recording.copyText) return;
+
+    navigator.clipboard.writeText(recording.copyText).then(() => {
+
+        const icon = copyBtn.querySelector('i');
+        const originalClass = icon.className;
+        const originalTitle = copyBtn.title;
+
+        icon.className = 'fa-solid fa-check';
+        copyBtn.classList.add('copy-btn-done');
+        copyBtn.title = 'Copied!';
+
+        setTimeout(() => {
+            icon.className = originalClass;
+            copyBtn.classList.remove('copy-btn-done');
+            copyBtn.title = originalTitle;
+        }, 5000);
+
+    }).catch(error => {
+        console.error(error);
+    });
+});
+
+document
+.getElementById('contentArea')
+.addEventListener('click', function(e) {
+
+    const badge = e.target.closest('.subtitles-tag-toggle');
+    if (!badge) return;
+
+    const id = badge.dataset.subId;
+    if (!id) return;
+
+    // Already included via a full recording request — nothing to toggle.
+    if (selectedIds.has(id)) return;
+
+    if (selectedSubtitleIds.has(id)) {
+        selectedSubtitleIds.delete(id);
+    } else {
+        selectedSubtitleIds.add(id);
+    }
+
+    refreshSubtitleBadge(id);
+    updateTradeBar();
+});
+
+document
+.querySelectorAll('.nav-link')
+.forEach(btn => {
+
+    btn.addEventListener('click', function() {
+
+        document
+        .querySelectorAll('.nav-link')
+        .forEach(b => b.classList.remove('active'));
+
+        btn.classList.add('active');
+
+        activeCategory = btn.dataset.category;
+
+        document.querySelectorAll('.mini-nav-btn')
+        .forEach(b => b.classList.remove('active'));
+        const m = document.querySelector(`.mini-nav-btn[data-category="${btn.dataset.category}"]`);
+        if (m) m.classList.add('active');
+
+        applyFiltersAndSearch();
+    });
+});
+
+document
+.querySelectorAll('.mini-nav-btn')
+.forEach(btn => {
+
+    btn.addEventListener('click', function() {
+
+        document.querySelectorAll('.mini-nav-btn')
+        .forEach(b => b.classList.remove('active'));
+
+        btn.classList.add('active');
+
+        activeCategory = btn.dataset.category;
+
+        document.querySelectorAll('.nav-link')
+        .forEach(b => b.classList.remove('active'));
+        const m = document.querySelector(`.nav-link[data-category="${btn.dataset.category}"]`);
+        if (m) m.classList.add('active');
+
+        applyFiltersAndSearch();
+    });
+});
+
+function extractPerformers(castStr) {
+
+    if (!castStr) return [];
+
+    return castStr
+        .replace(/<br\s*\/?>/gi, ',')
+        .split(',')
+        .map(part =>
+            part
+            .replace(/\(.*?\)/g, '')
+            .replace(/\s+/g, ' ')
+            .trim()
+        )
+        .filter(Boolean);
+}
+
+// Language code -> ISO 3166-1 alpha-2 COUNTRY code, used to pick the
+// real flag icon from the flag-icons set (fi fi-xx classes).
+const LANG_FLAGS = {
+    EN: 'gb',
+    CS: 'cz',
+    DE: 'de',
+    FR: 'fr',
+    ES: 'es',
+    IT: 'it',
+    PT: 'pt',
+    NL: 'nl',
+    PL: 'pl',
+    RU: 'ru',
+    JA: 'jp',
+    KO: 'kr',
+    ZH: 'cn',
+    SV: 'se',
+    DA: 'dk',
+    NO: 'no',
+    FI: 'fi',
+    HU: 'hu',
+    RO: 'ro',
+    SK: 'sk',
+    UK: 'ua',
+    TR: 'tr',
+    AR: 'sa',
+    HE: 'il',
+    EL: 'gr',
+    BG: 'bg',
+    HR: 'hr',
+    SR: 'rs',
+    SL: 'si',
+    ET: 'ee',
+    LV: 'lv',
+    LT: 'lt'
+};
+
+// Returns markup for a real flag icon (not an emoji, not a code) —
+// falls back to the UN flag for anything not in the map above.
+function langFlag(code) {
+    const iso = LANG_FLAGS[code] || 'un';
+    return `<span class="fi fi-${iso} lang-flag"></span>`;
+}
+
+function formatSubtitleLangs(langs) {
+    if (!langs || !langs.length) return '';
+    return langs
+        .map(code => `<span class="lang-flag-pill">${langFlag(code)} ${code}</span>`)
+        .join('');
+}
+
+// Reads the CURRENT (live) state of the subtitles panel — not the
+// committed activeFilters, which only update on "Filter" — so badges
+// can react instantly as the person ticks the toggle/languages.
+function getLiveSubtitleSelection() {
+
+    const toggle = document.getElementById('subtitlesWantToggle');
+
+    if (!toggle || !toggle.checked) {
+        return { show: false, langs: null };
+    }
+
+    const allCb = document.getElementById('subtitle-lang-all');
+
+    if (allCb && allCb.checked) {
+        // "All languages" — show every language a recording has.
+        return { show: true, langs: null };
+    }
+
+    const checkedLangs =
+    [...document.querySelectorAll('.subtitles-lang-dynamic input:checked')]
+    .map(cb => cb.value);
+
+    if (checkedLangs.length) {
+        return { show: true, langs: new Set(checkedLangs) };
+    }
+
+    // Nothing picked at all (neither "All languages" nor a specific
+    // one) — nothing to show.
+    return { show: false, langs: null };
+}
+
+// Keeps the master toggle in sync: if the person unticks everything
+// in the language menu (no "All languages", no specific language),
+// the toggle switches itself back off too.
+function syncSubtitlesToggleWithSelection() {
+
+    const toggle = document.getElementById('subtitlesWantToggle');
+    if (!toggle || !toggle.checked) return;
+
+    const allCb = document.getElementById('subtitle-lang-all');
+
+    const anyLangChecked =
+    [...document.querySelectorAll('.subtitles-lang-dynamic input')]
+    .some(cb => cb.checked);
+
+    if (!(allCb && allCb.checked) && !anyLangChecked) {
+        toggle.checked = false;
+    }
+}
+
+// Applies the live subtitles selection to every badge currently in
+// the DOM: hidden entirely while the toggle is off, showing every
+// language while "All languages" is picked, or narrowed down to just
+// the picked ones (hiding the badge for recordings that have none of
+// them) once specific languages are selected.
+function updateSubtitleBadgesLive() {
+
+    const state = getLiveSubtitleSelection();
+
+    document.querySelectorAll('[data-badge-id]').forEach(badge => {
+
+        if (!state.show) {
+            badge.style.display = 'none';
+            return;
+        }
+
+        const item = allRecordings.find(r => r.id === badge.dataset.badgeId);
+        if (!item) return;
+
+        const langsToShow =
+        state.langs
+            ? item.subtitleLangs.filter(l => state.langs.has(l))
+            : item.subtitleLangs;
+
+        if (!langsToShow.length) {
+            badge.style.display = 'none';
+            return;
+        }
+
+        badge.style.display = '';
+        badge.innerHTML = formatSubtitleLangs(langsToShow);
+    });
+}
+
+function buildFilterPanel() {
+
+    const groupsContainer =
+    document.getElementById('filterGroups');
+
+    const groupDefs = [
+        { key: 'tour', label: 'Tour' },
+        { key: 'city', label: 'City' },
+        { key: 'master', label: 'Master' },
+        {
+            key: 'performer',
+            label: 'Performer',
+            getValues: () => {
+                const set = new Set();
+                allRecordings.forEach(r =>
+                    (r.performers || []).forEach(name => set.add(name))
+                );
+                return [...set];
+            }
+        },
+        { key: 'language', label: 'Language' },
+        { key: 'type', label: 'Type' }
+    ];
+
+    groupsContainer.innerHTML = '';
+
+    groupDefs.forEach(def => {
+
+        const values =
+        (def.getValues
+            ? def.getValues()
+            : [...new Set(
+                allRecordings
+                .map(r => r[def.key])
+                .filter(Boolean)
+            )])
+        .sort((a, b) => a.localeCompare(b, 'en'));
+
+        if (!values.length) return;
+
+        const group =
+        document.createElement('div');
+
+        group.className = 'filter-group';
+
+        const heading =
+        document.createElement('p');
+
+        heading.className = 'filter-group-label';
+        heading.textContent = def.label;
+
+        group.appendChild(heading);
+
+        const optionsWrap =
+        document.createElement('div');
+
+        optionsWrap.className = 'filter-options';
+
+        // Groups with more than 3 options get a small search box
+        // so people can type instead of scrolling through everything.
+        const needsSearch = values.length > 3;
+
+        if (needsSearch) {
+
+            group.classList.add('filter-group-searchable');
+
+            const searchWrap =
+            document.createElement('div');
+
+            searchWrap.className = 'filter-search';
+
+            searchWrap.innerHTML = `
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input
+                    type="text"
+                    class="filter-search-input"
+                    placeholder="Search ${def.label.toLowerCase()}…"
+                    autocomplete="off"
+                >
+                <p class="filter-search-empty">No matches</p>
+            `;
+
+            group.appendChild(searchWrap);
+        }
+
+        values.forEach(value => {
+
+            const optionId =
+            `filter-${def.key}-${value}`
+            .replace(/[^a-zA-Z0-9-]/g, '_');
+
+            const option =
+            document.createElement('label');
+
+            option.className = 'filter-option';
+            option.setAttribute('for', optionId);
+            option.dataset.searchText = value.toLowerCase();
+
+            option.innerHTML = `
+                <input
+                    type="checkbox"
+                    id="${optionId}"
+                    data-filter-key="${def.key}"
+                    value="${value.replace(/"/g, '&quot;')}"
+                >
+                <span>${value}</span>
+            `;
+
+            optionsWrap.appendChild(option);
+        });
+
+        group.appendChild(optionsWrap);
+
+        if (needsSearch) {
+
+            const searchInput =
+            group.querySelector('.filter-search-input');
+
+            const emptyMsg =
+            group.querySelector('.filter-search-empty');
+
+            searchInput.addEventListener('focus', function() {
+                group.classList.add('filter-group-expanded');
+            });
+
+            searchInput.addEventListener('input', function() {
+
+                const q = this.value.toLowerCase().trim();
+                let visibleCount = 0;
+
+                optionsWrap
+                .querySelectorAll('.filter-option')
+                .forEach(opt => {
+
+                    const match =
+                    !q || opt.dataset.searchText.includes(q);
+
+                    opt.style.display = match ? '' : 'none';
+
+                    if (match) visibleCount++;
+                });
+
+                emptyMsg.style.display =
+                visibleCount ? 'none' : 'block';
+            });
+        }
+
+        groupsContainer.appendChild(group);
+    });
+}
+
+function buildSubtitlesPanel() {
+
+    const wrap =
+    document.getElementById('subtitlesLangOptions');
+
+    // Keep the static "All languages" pill, only rebuild the
+    // per-language pills pulled from the sheet.
+    wrap
+    .querySelectorAll('.subtitles-lang-dynamic')
+    .forEach(el => el.remove());
+
+    const langs =
+    [...new Set(
+        allRecordings.flatMap(r => r.subtitleLangs)
+    )]
+    .sort((a, b) => a.localeCompare(b, 'en'));
+
+    langs.forEach(lang => {
+
+        const optionId = `subtitle-lang-${lang}`;
+
+        const option =
+        document.createElement('label');
+
+        option.className = 'subtitles-lang-option subtitles-lang-dynamic';
+        option.setAttribute('for', optionId);
+
+        option.innerHTML = `
+            <input type="checkbox" id="${optionId}" value="${lang}">
+            ${langFlag(lang)}
+            <span>${lang}</span>
+        `;
+
+        wrap.appendChild(option);
+    });
+}
+
+function updateFilterCount() {
+
+    const total =
+    activeFilters.tour.size +
+    activeFilters.language.size +
+    activeFilters.master.size +
+    activeFilters.type.size +
+    activeFilters.city.size +
+    activeFilters.mediaType.size +
+    activeFilters.performer.size +
+    (activeFilters.giftableOnly ? 1 : 0);
+
+    const countEl =
+    document.getElementById('filterCount');
+
+    const toggleBtn =
+    document.getElementById('filterToggle');
+
+    if (total > 0) {
+
+        countEl.textContent = total;
+        toggleBtn.classList.add('has-active-filters');
+
+    } else {
+
+        countEl.textContent = '';
+        toggleBtn.classList.remove('has-active-filters');
+    }
+}
+
+function applyFiltersAndSearch() {
+
+    const query =
+    document
+    .getElementById('searchInput')
+    .value
+    .toLowerCase()
+    .trim();
+
+    const hasFilters =
+    activeFilters.tour.size ||
+    activeFilters.language.size ||
+    activeFilters.master.size ||
+    activeFilters.type.size ||
+    activeFilters.city.size ||
+    activeFilters.mediaType.size ||
+    activeFilters.performer.size ||
+    activeFilters.giftableOnly ||
+    activeFilters.subtitlesFilterOn;
+
+    let result = allRecordings;
+
+    if (query) {
+
+        result = result.filter(r => {
+
+            return (
+
+                (r.title &&
+                r.title.toLowerCase().includes(query))
+
+                ||
+
+                (r.cast &&
+                r.cast.toLowerCase().includes(query))
+
+                ||
+
+                (r.notes &&
+                r.notes.toLowerCase().includes(query))
+
+                ||
+
+                (r.master &&
+                r.master.toLowerCase().includes(query))
+
+                ||
+
+                (r.venue &&
+                r.venue.toLowerCase().includes(query))
+
+                ||
+
+                (r.extraInfo &&
+                r.extraInfo.toLowerCase().includes(query))
+
+                ||
+
+                (r.tour &&
+                r.tour.toLowerCase().includes(query))
+
+                ||
+
+                (r.id &&
+                r.id.toLowerCase().includes(query))
+            );
+        });
+    }
+
+    if (hasFilters) {
+
+        result = result.filter(r => {
+
+            const tourOk =
+            !activeFilters.tour.size ||
+            activeFilters.tour.has(r.tour);
+
+            const languageOk =
+            !activeFilters.language.size ||
+            activeFilters.language.has(r.language);
+
+            const masterOk =
+            !activeFilters.master.size ||
+            activeFilters.master.has(r.master);
+
+            const typeOk =
+            !activeFilters.type.size ||
+            activeFilters.type.has(r.type);
+
+            const cityOk =
+            !activeFilters.city.size ||
+            activeFilters.city.has(r.city);
+
+            const mediaTypeOk =
+            !activeFilters.mediaType.size ||
+            activeFilters.mediaType.has(r.mediaType);
+
+            const performerOk =
+            !activeFilters.performer.size ||
+            (r.performers &&
+            r.performers.some(p => activeFilters.performer.has(p)));
+
+            const giftableOk =
+            !activeFilters.giftableOnly ||
+            (()=>{
+                const gs = (r.giftStatus || '').toLowerCase().trim();
+                // pass unless the recording is explicitly marked "Never Gift"
+                return !gs.includes('never gift');
+            })();
+
+            const subtitlesOk =
+            !activeFilters.subtitlesFilterOn ||
+            (activeFilters.subtitleLangs.size
+                ? r.subtitleLangs.some(l => activeFilters.subtitleLangs.has(l))
+                : r.subtitleLangs.length > 0);
+
+            return tourOk && languageOk && masterOk && typeOk && cityOk && mediaTypeOk && performerOk && giftableOk && subtitlesOk;
+        });
+    }
+
+    renderList(result, false);
+}
+
+document
+.getElementById('searchInput')
+.addEventListener('input', applyFiltersAndSearch);
+
+document
+.getElementById('filterToggle')
+.addEventListener('click', function() {
+
+    document
+    .getElementById('filterPanel')
+    .classList.toggle('open');
+
+    this.classList.toggle('open');
+});
+
+// Mobile: collapse a searchable filter group's option list once the
+// person taps outside of it, or once they pick an option, so the
+// panel doesn't stay cluttered. Only the already-picked options
+// remain visible while collapsed.
+function collapseFilterGroup(group) {
+
+    group.classList.remove('filter-group-expanded');
+
+    const searchInput =
+    group.querySelector('.filter-search-input');
+
+    if (searchInput) searchInput.value = '';
+
+    group
+    .querySelectorAll('.filter-option')
+    .forEach(opt => opt.style.display = '');
+
+    const emptyMsg =
+    group.querySelector('.filter-search-empty');
+
+    if (emptyMsg) emptyMsg.style.display = 'none';
+}
+
+document.addEventListener('click', function(e) {
+
+    document
+    .querySelectorAll('.filter-group-searchable.filter-group-expanded')
+    .forEach(group => {
+
+        if (!group.contains(e.target)) {
+            collapseFilterGroup(group);
+        }
+    });
+});
+
+document
+.getElementById('filterGroups')
+.addEventListener('change', function(e) {
+
+    if (e.target.type !== 'checkbox') return;
+
+    const key = e.target.dataset.filterKey;
+    const value = e.target.value;
+
+    if (e.target.checked) {
+        activeFilters[key].add(value);
+    } else {
+        activeFilters[key].delete(value);
+    }
+
+    updateFilterCount();
+    applyFiltersAndSearch();
+
+    // Once an option is picked (or unpicked), collapse the group
+    // back down so only the selected option(s) remain visible —
+    // matching how the search field opened it in the first place.
+    const parentGroup =
+    e.target.closest('.filter-group-searchable.filter-group-expanded');
+
+    if (parentGroup) collapseFilterGroup(parentGroup);
+});
+
+document
+.getElementById('filter-giftable-only')
+.addEventListener('change', function(e) {
+    activeFilters.giftableOnly = e.target.checked;
+    updateFilterCount();
+    applyFiltersAndSearch();
+});
+
+document
+.getElementById('filter-video-only')
+.addEventListener('change', function(e) {
+
+    if (e.target.checked) {
+        activeFilters.mediaType.add('Video');
+    } else {
+        activeFilters.mediaType.delete('Video');
+    }
+
+    updateFilterCount();
+    applyFiltersAndSearch();
+});
+
+document
+.getElementById('filter-audio-only')
+.addEventListener('change', function(e) {
+
+    if (e.target.checked) {
+        activeFilters.mediaType.add('Audio');
+    } else {
+        activeFilters.mediaType.delete('Audio');
+    }
+
+    updateFilterCount();
+    applyFiltersAndSearch();
+});
+
+// Standalone subtitles panel — deliberately kept separate from the
+// main filters. Selections only take effect once "Show matching
+// recordings" is pressed.
+// "All languages" and individual language pills are mutually exclusive.
+// As soon as the person switches subtitles on, default to "All
+// languages" — everything already qualifies, so every pill lights
+// up blue to signal that. Picking a specific language (e.g. CS)
+// then drops "All languages" and narrows it down to just that pick.
+// Manually ticking every individual language re-checks "All
+// languages" too, since that's functionally the same thing.
+document
+.getElementById('subtitlesWantToggle')
+.addEventListener('change', function() {
+
+    if (!this.checked) {
+
+        // Turning the master toggle off also cancels an already-applied
+        // subtitles filter, so recordings don't stay hidden behind a
+        // filter the person just switched off.
+        activeFilters.subtitlesFilterOn = false;
+        activeFilters.subtitleLangs = new Set();
+
+        document
+        .getElementById('subtitlesShowBtn')
+        .classList.remove('active');
+
+        updateSubtitleBadgesLive();
+        applyFiltersAndSearch();
+        return;
+    }
+
+    document.getElementById('subtitle-lang-all').checked = true;
+
+    document
+    .querySelectorAll('.subtitles-lang-dynamic input')
+    .forEach(cb => cb.checked = false);
+
+    updateSubtitleBadgesLive();
+});
+
+document
+.getElementById('subtitlesLangOptions')
+.addEventListener('change', function(e) {
+
+    const allCb = document.getElementById('subtitle-lang-all');
+
+    if (e.target === allCb) {
+        if (allCb.checked) {
+            document
+            .querySelectorAll('.subtitles-lang-dynamic input')
+            .forEach(cb => cb.checked = false);
+        }
+        syncSubtitlesToggleWithSelection();
+        updateSubtitleBadgesLive();
+        return;
+    }
+
+    if (e.target.closest('.subtitles-lang-dynamic')) {
+        const allDynamicCbs =
+        [...document.querySelectorAll('.subtitles-lang-dynamic input')];
+
+        const everyLangChecked =
+        allDynamicCbs.length > 0 &&
+        allDynamicCbs.every(cb => cb.checked);
+
+        allCb.checked = everyLangChecked;
+    }
+
+    syncSubtitlesToggleWithSelection();
+    updateSubtitleBadgesLive();
+});
+
+document
+.getElementById('subtitlesShowBtn')
+.addEventListener('click', function() {
+
+    const btn = this;
+
+    if (btn.classList.contains('active')) {
+
+        // Already active — clicking again turns the filter off.
+        activeFilters.subtitlesFilterOn = false;
+        activeFilters.subtitleLangs = new Set();
+
+        btn.classList.remove('active');
+
+        applyFiltersAndSearch();
+        return;
+    }
+
+    const checkedLangs =
+    [...document.querySelectorAll('.subtitles-lang-dynamic input:checked')]
+    .map(cb => cb.value);
+
+    const wantsSubtitles =
+    document.getElementById('subtitlesWantToggle').checked;
+
+    activeFilters.subtitleLangs = new Set(checkedLangs);
+    activeFilters.subtitlesFilterOn = wantsSubtitles;
+
+    btn.classList.toggle('active', wantsSubtitles);
+
+    applyFiltersAndSearch();
+});
+
+document
+.getElementById('subtitlesResetBtn')
+.addEventListener('click', function() {
+
+    document.getElementById('subtitlesWantToggle').checked = false;
+    document.getElementById('subtitle-lang-all').checked = false;
+
+    document
+    .querySelectorAll('.subtitles-lang-dynamic input')
+    .forEach(cb => cb.checked = false);
+
+    activeFilters.subtitleLangs = new Set();
+    activeFilters.subtitlesFilterOn = false;
+
+    document
+    .getElementById('subtitlesShowBtn')
+    .classList.remove('active');
+
+    applyFiltersAndSearch();
+});
+
+document
+.getElementById('filterClear')
+.addEventListener('click', function() {
+
+    activeFilters.tour.clear();
+    activeFilters.language.clear();
+    activeFilters.master.clear();
+    activeFilters.type.clear();
+    activeFilters.city.clear();
+    activeFilters.mediaType.clear();
+    activeFilters.performer.clear();
+    activeFilters.giftableOnly = false;
+
+    document
+    .querySelectorAll('#filterGroups input[type="checkbox"]')
+    .forEach(cb => cb.checked = false);
+
+    document
+    .querySelectorAll('.filter-search-input')
+    .forEach(input => input.value = '');
+
+    document
+    .querySelectorAll('.filter-option')
+    .forEach(opt => opt.style.display = '');
+
+    document
+    .querySelectorAll('.filter-search-empty')
+    .forEach(msg => msg.style.display = 'none');
+
+    document
+    .querySelectorAll('.filter-group-expanded')
+    .forEach(group => group.classList.remove('filter-group-expanded'));
+
+    const giftableCb = document.getElementById('filter-giftable-only');
+    if (giftableCb) giftableCb.checked = false;
+
+    const videoOnlyCb = document.getElementById('filter-video-only');
+    if (videoOnlyCb) videoOnlyCb.checked = false;
+
+    const audioOnlyCb = document.getElementById('filter-audio-only');
+    if (audioOnlyCb) audioOnlyCb.checked = false;
+
+    updateFilterCount();
+    applyFiltersAndSearch();
+});
+
+function renderSelectedList() {
+
+    const list =
+    document.getElementById('tradeSelectedList');
+
+    list.innerHTML = '';
+
+    if (!selectedIds.size && !selectedSubtitleIds.size) {
+
+        closeTradeModal();
+        return;
+    }
+
+    selectedIds.forEach(id => {
+
+        const item =
+        allRecordings.find(r => r.id === id);
+
+        if (!item) return;
+
+        const isUngiftable =
+        item.giftStatus &&
+        item.giftStatus.toLowerCase().includes('never gift');
+
+        const row =
+        document.createElement('div');
+
+        row.className = 'trade-selected-row';
+        row.dataset.id = item.id;
+        if (isUngiftable) row.dataset.ungiftable = 'true';
+
+        const labelParts = [
+            item.id,
+            item.title,
+            item.master,
+            formatWebDate(item.date)
+        ].filter(Boolean);
+
+        row.innerHTML = `
+            <span class="trade-selected-label">
+                ${labelParts.join(' – ')}
+            </span>
+            <button
+                type="button"
+                class="trade-selected-remove"
+                data-id="${item.id}"
+            >
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        `;
+
+        list.appendChild(row);
+    });
+
+    // Subtitles-only selections — shown separately with a blue
+    // background so it's obvious they're just subtitles, not the
+    // full recording.
+    selectedSubtitleIds.forEach(id => {
+
+        const item =
+        allRecordings.find(r => r.id === id);
+
+        if (!item) return;
+
+        const row =
+        document.createElement('div');
+
+        row.className = 'trade-selected-row trade-selected-row-subtitles';
+        row.dataset.id = item.id;
+        row.dataset.subtitleOnly = 'true';
+
+        const labelParts = [
+            item.id,
+            item.title,
+            item.master,
+            formatWebDate(item.date)
+        ].filter(Boolean);
+
+        row.innerHTML = `
+            <span class="trade-selected-label">
+                <i class="fa-solid fa-closed-captioning trade-selected-sub-icon"></i>
+                ${labelParts.join(' – ')}
+                <span class="trade-selected-sub-note">subtitles only</span>
+            </span>
+            <button
+                type="button"
+                class="trade-selected-remove"
+                data-id="${item.id}"
+                data-subtitle-only="true"
+            >
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        `;
+
+        list.appendChild(row);
+    });
+}
+
+function updateUngiftableHighlights(forceWarningActive) {
+
+    const giftChecked =
+    document.getElementById('tradeGift').checked;
+
+    const giftWarning =
+    document.getElementById('tradeGiftWarning');
+
+    const warningActive =
+    forceWarningActive !== undefined
+        ? forceWarningActive
+        : (giftChecked &&
+           giftWarning.style.display === 'block' &&
+           giftWarning.textContent.toLowerCase().includes('ungiftable'));
+
+    document
+    .querySelectorAll('#tradeSelectedList .trade-selected-row')
+    .forEach(row => {
+        if (warningActive && row.dataset.ungiftable === 'true') {
+            row.classList.add('ungiftable-row');
+        } else {
+            row.classList.remove('ungiftable-row');
+        }
+    });
+}
+
+function openTradeModal() {
+
+    renderSelectedList();
+
+    const largeWarning =
+    document.getElementById('tradeLargeTradeWarning');
+
+    largeWarning.style.display =
+        selectedIds.size > 10 ? 'block' : 'none';
+
+    // Re-evaluate gift warning based on current gift checkbox state
+    const giftChecked =
+    document.getElementById('tradeGift').checked;
+    const giftWarning =
+    document.getElementById('tradeGiftWarning');
+
+    if (giftChecked) {
+        const hasUngiftable = [...selectedIds]
+            .map(id => allRecordings.find(r => r.id === id))
+            .some(item => item &&
+                item.giftStatus &&
+                item.giftStatus.toLowerCase().includes('never gift'));
+        if (hasUngiftable) {
+            giftWarning.style.display = 'block';
+            giftWarning.textContent =
+                'Your selection contains an ungiftable recording. Please remove it before requesting a gift.';
+        } else if (selectedIds.size > 2) {
+            giftWarning.style.display = 'block';
+            giftWarning.textContent =
+                'I gift a maximum of 2 recordings. Please remove some from your selection.';
+        } else {
+            giftWarning.style.display = 'none';
+        }
+    } else {
+        giftWarning.style.display = 'none';
+    }
+
+    updateUngiftableHighlights();
+
+    document
+    .getElementById('tradeModalOverlay')
+    .classList.add('visible');
+
+    document.body.classList.add('modal-open');
+}
+
+function closeTradeModal() {
+
+    document
+    .getElementById('tradeModalOverlay')
+    .classList.remove('visible');
+
+    document.body.classList.remove('modal-open');
+}
+
+document
+.getElementById('tradeBar')
+.addEventListener('click', openTradeModal);
+
+document
+.getElementById('tradeModalClose')
+.addEventListener('click', closeTradeModal);
+
+document
+.getElementById('tradeModalOverlay')
+.addEventListener('click', function(e) {
+
+    if (e.target === this) {
+        closeTradeModal();
+    }
+});
+
+document
+.getElementById('tradeSelectedList')
+.addEventListener('click', function(e) {
+
+    const btn =
+    e.target.closest('.trade-selected-remove');
+
+    if (!btn) return;
+
+    const id = btn.dataset.id;
+    const isSubtitleOnly = btn.dataset.subtitleOnly === 'true';
+
+    if (isSubtitleOnly) {
+
+        selectedSubtitleIds.delete(id);
+        refreshSubtitleBadge(id);
+
+        updateTradeBar();
+        renderSelectedList();
+        updateUngiftableHighlights();
+        return;
+    }
+
+    selectedIds.delete(id);
+
+    document
+    .querySelectorAll(
+        `.show-checkbox[data-id="${CSS.escape(id)}"]`
+    )
+    .forEach(cb => cb.checked = false);
+
+    refreshSubtitleBadge(id);
+
+    const largeWarning =
+    document.getElementById('tradeLargeTradeWarning');
+    largeWarning.style.display =
+        selectedIds.size > 10 ? 'block' : 'none';
+
+    const isGiftChecked =
+    document.getElementById('tradeGift').checked;
+    const giftWarning =
+    document.getElementById('tradeGiftWarning');
+    if (isGiftChecked) {
+        const hasUngiftable = [...selectedIds]
+            .map(id => allRecordings.find(r => r.id === id))
+            .some(item => item &&
+                item.giftStatus &&
+                item.giftStatus.toLowerCase().includes('never gift'));
+        if (hasUngiftable) {
+            giftWarning.style.display = 'block';
+            giftWarning.textContent =
+                'Your selection contains an ungiftable recording. Please remove it before requesting a gift.';
+        } else if (selectedIds.size > 2) {
+            giftWarning.style.display = 'block';
+            giftWarning.textContent =
+                'I gift a maximum of 2 recordings. Please remove some from your selection.';
+        } else {
+            giftWarning.style.display = 'none';
+        }
+    }
+
+    updateTradeBar();
+    renderSelectedList();
+    updateUngiftableHighlights();
+});
+
+document
+.getElementById('tradeGift')
+.addEventListener('change', function(e) {
+
+    const linkField =
+    document.getElementById('tradeLinkField');
+
+    const giftWarning =
+    document.getElementById('tradeGiftWarning');
+
+    if (e.target.checked) {
+
+        // Block if any selected recording is ungiftable
+        const ungiftableItems = [...selectedIds]
+            .map(id => allRecordings.find(r => r.id === id))
+            .filter(item => item &&
+                item.giftStatus &&
+                item.giftStatus.toLowerCase().includes('never gift'));
+
+        if (ungiftableItems.length) {
+            e.target.checked = false;
+            giftWarning.style.display = 'block';
+            giftWarning.textContent =
+                'Your selection contains an ungiftable recording. Please remove it before requesting a gift.';
+            updateUngiftableHighlights(true);
+            return;
+        }
+
+        linkField.classList.add('trade-field-hidden');
+
+        if (selectedIds.size > 2) {
+            giftWarning.style.display = 'block';
+            giftWarning.textContent =
+                'I gift a maximum of 2 recordings. Please remove some from your selection.';
+        } else {
+            giftWarning.style.display = 'none';
+        }
+
+        updateUngiftableHighlights();
+
+    } else {
+
+        linkField.classList.remove('trade-field-hidden');
+        giftWarning.style.display = 'none';
+        updateUngiftableHighlights();
+    }
+});
+
+function isValidEmail(value) {
+
+    return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
+}
+
+function buildRecordingsListText() {
+
+    const lines = [];
+
+    selectedIds.forEach(id => {
+
+        const item =
+        allRecordings.find(r => r.id === id);
+
+        if (!item) return;
+
+        const parts = [
+            item.title,
+            item.master,
+            formatWebDate(item.date)
+        ].filter(Boolean);
+
+        lines.push('- ' + item.id + ' ' + parts.join(' – '));
+    });
+
+    selectedSubtitleIds.forEach(id => {
+
+        const item =
+        allRecordings.find(r => r.id === id);
+
+        if (!item) return;
+
+        const parts = [
+            item.title,
+            item.master,
+            formatWebDate(item.date)
+        ].filter(Boolean);
+
+        lines.push('- SUB ' + item.id + ' ' + parts.join(' – '));
+    });
+
+    return lines.join('\n');
+}
+
+function setFormStatus(message, type) {
+
+    const statusEl =
+    document.getElementById('tradeFormStatus');
+
+    statusEl.textContent = message || '';
+
+    statusEl.className =
+    'trade-form-status' +
+    (type ? ` trade-form-status-${type}` : '');
+}
+
+document
+.getElementById('tradeForm')
+.addEventListener('submit', function(e) {
+
+    e.preventDefault();
+
+    // Hard guards — re-check regardless of visible warnings
+    if (selectedIds.size > 10) {
+        setFormStatus(
+            'You have more than 10 recordings selected. Please remove some before sending.',
+            'error'
+        );
+        return;
+    }
+
+    const isGiftAtSubmit =
+    document.getElementById('tradeGift').checked;
+
+    if (isGiftAtSubmit && selectedIds.size > 2) {
+        setFormStatus(
+            'Gift requests are limited to 2 recordings. Please remove some before sending.',
+            'error'
+        );
+        return;
+    }
+
+    // Block if warnings are visible
+    const largeWarning =
+    document.getElementById('tradeLargeTradeWarning');
+    if (largeWarning.style.display === 'block') {
+        setFormStatus(
+            'Please resolve the issue above before sending.',
+            'error'
+        );
+        return;
+    }
+
+    const giftWarning =
+    document.getElementById('tradeGiftWarning');
+    if (giftWarning.style.display === 'block') {
+        setFormStatus(
+            'Please resolve the issue above before sending.',
+            'error'
+        );
+        return;
+    }
+
+    const nameInput =
+    document.getElementById('tradeName');
+
+    const nameError =
+    document.getElementById('tradeNameError');
+
+    const name = nameInput.value.trim();
+
+    nameError.textContent = '';
+    nameInput.classList.remove('trade-input-invalid');
+
+    const emailInput =
+    document.getElementById('tradeEmail');
+
+    const emailError =
+    document.getElementById('tradeEmailError');
+
+    const email = emailInput.value.trim();
+
+    emailError.textContent = '';
+    emailInput.classList.remove('trade-input-invalid');
+
+    if (!name) {
+
+        nameError.textContent = 'Please enter your name.';
+        nameInput.classList.add('trade-input-invalid');
+        nameInput.focus();
+        return;
+    }
+
+    if (!email) {
+
+        emailError.textContent = 'Please enter your email.';
+        emailInput.classList.add('trade-input-invalid');
+        emailInput.focus();
+        return;
+    }
+
+    if (!isValidEmail(email)) {
+
+        emailError.textContent = 'Please enter a valid email address.';
+        emailInput.classList.add('trade-input-invalid');
+        emailInput.focus();
+        return;
+    }
+
+    const linkInput =
+    document.getElementById('tradeLink');
+
+    const linkError =
+    document.getElementById('tradeLinkError');
+
+    const collectionLinkValue = linkInput.value.trim();
+
+    linkError.textContent = '';
+    linkInput.classList.remove('trade-input-invalid');
+
+    if (!isGiftAtSubmit && !collectionLinkValue) {
+
+        linkError.textContent = 'Please add a link to your list.';
+        linkInput.classList.add('trade-input-invalid');
+        linkInput.focus();
+        return;
+    }
+
+    if (!selectedIds.size && !selectedSubtitleIds.size) {
+
+        setFormStatus(
+            'You need to select at least one recording or subtitle first.',
+            'error'
+        );
+        return;
+    }
+
+    // Guard: block submission if any selected recording is NFT
+    const nftItems = [...selectedIds]
+        .map(id => allRecordings.find(r => r.id === id))
+        .filter(item => item && item.isNft);
+
+    if (nftItems.length) {
+        setFormStatus(
+            'Your selection contains an NFT (Not For Trade) recording. Please remove it before sending.',
+            'error'
+        );
+        return;
+    }
+
+    // Guard: block gift submission if any selected recording is ungiftable
+    const isGiftChecked = isGiftAtSubmit;
+
+    if (isGiftChecked) {
+        const ungiftableItems = [...selectedIds]
+            .map(id => allRecordings.find(r => r.id === id))
+            .filter(item => item &&
+                item.giftStatus &&
+                item.giftStatus.toLowerCase().includes('never gift'));
+
+        if (ungiftableItems.length) {
+            setFormStatus(
+                'Your selection contains an ungiftable recording. Please remove it before sending a gift request.',
+                'error'
+            );
+            return;
+        }
+    }
+
+    const isGift = isGiftChecked;
+
+    const collectionLink =
+    document.getElementById('tradeLink').value.trim();
+
+    const comments =
+    document.getElementById('tradeComments').value.trim();
+
+    const templateParams = {
+        user_name: name,
+        user_email: email,
+        recordings_list: buildRecordingsListText(),
+        collection_link: isGift
+            ? 'N/A (gift request)'
+            : (collectionLink || 'Not provided'),
+        is_gift: isGift ? 'Yes' : 'No',
+        comments: comments || 'None'
+    };
+
+    const submitBtn =
+    document.getElementById('tradeSubmitBtn');
+
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Sending...';
+
+    setFormStatus('Sending your request...', 'info');
+
+    Promise.all([
+
+        emailjs.send(
+            EMAILJS_SERVICE_ID,
+            EMAILJS_TEMPLATE_USER,
+            templateParams
+        ),
+
+        emailjs.send(
+            EMAILJS_SERVICE_ID,
+            EMAILJS_TEMPLATE_OWNER,
+            templateParams
+        )
+
+    ]).then(() => {
+
+        setFormStatus(
+            'Request sent! Check your inbox for confirmation, it may land in your spam folder.',
+            'success'
+        );
+
+        submitBtn.textContent = 'Send request';
+        submitBtn.disabled = false;
+
+        selectedIds.clear();
+        selectedSubtitleIds.clear();
+
+        document
+        .querySelectorAll('.show-checkbox')
+        .forEach(cb => cb.checked = false);
+
+        document
+        .querySelectorAll('.subtitles-tag-toggle')
+        .forEach(badge => {
+            badge.classList.remove('subtitles-tag-included', 'subtitles-tag-selected');
+            badge.title = 'Click to request just the subtitles';
+        });
+
+        updateTradeBar();
+
+        document.getElementById('tradeForm').reset();
+
+        document
+        .getElementById('tradeLinkField')
+        .classList.remove('trade-field-hidden');
+
+        document
+        .getElementById('tradeGiftWarning')
+        .style.display = 'none';
+
+        document
+        .getElementById('tradeLargeTradeWarning')
+        .style.display = 'none';
+
+        setTimeout(closeTradeModal, 1800);
+
+    }).catch(error => {
+
+        console.error(error);
+
+        setFormStatus(
+            'Something went wrong sending your request. Please try again.',
+            'error'
+        );
+
+        submitBtn.textContent = 'Send request';
+        submitBtn.disabled = false;
+    });
+});
+
+fetchSheetsData();
+fetchWantsList();
+fetchContactInfo();
+
+</script>
+
+</body>
+</html>
