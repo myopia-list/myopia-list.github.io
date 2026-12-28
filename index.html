@@ -56,8 +56,6 @@
     <link rel="stylesheet"
     href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.2.3/css/flag-icons.min.css">
 
-    <!-- PAPAPARSE -->
-    <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
 
     <!-- EMAILJS -->
     <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
@@ -99,7 +97,7 @@
         <h1>Myopia's Trading List</h1>
 
         <p>
-            The subtitle function is still being worked on, please report any issues. Trying to think of a better way to display my wants, taking suggestions :)<br><br>
+            <span id="headerNotice"></span>
             If you don't see any content below the search bar  <a href="issues.html" class="header-link">click here</a>
         </p>
 
@@ -164,23 +162,7 @@
                 <i class="fa-solid fa-chevron-down info-chevron"></i>
             </summary>
             <div class="info-accordion-body">
-                <p class="text-accent">These are recordings I'm actively looking for:</p>
-                <ul class="info-list wants-list">
-                    <li><strong>Cabaret</strong> (any production I don’t have yet, not different casts of productions I already own), especially these:</li>
-                        <ul>
-                            <li>Ukrainian production – Ilya Choporov as Emcee – seen bits on TikTok, Ill apreciate even highlights or any info how to contact some masters who might have it</li>
-                            <li>Cruz St. James as Emcee – once again TikTok... please anything :(</li>
-                        </ul>
-                    <li>Pretty much anything with <strong>Aaron Tveit</strong> or <strong>Stephanie J. Block</strong> I dont have yet</li>
-                    <li><strong>Hamilton</strong> (with Nicholas Christopher)</li>
-                    <li>Any Czech plays/musicals (yeah, I don't expect anyone to really have those, but trying my luck)</li>
-                </ul>
-                <p class="text-accent">Missing smalls – I want just the smalls to these videos, but I'm willing to trade as if for the full file, standard 1:1 video rules apply:</p>
-                    <ul>
-                        <li><strong>Wicked</strong> – Broadway – 09/10/2007 – SunsetBlvd79 – <a class="missing-smalls-link" href="https://encora.it/recordings/24" target="_blank">https://encora.it/recordings/24</a></li>
-                        <li><strong>Wicked</strong> – Broadway – 13/03/2008 – juniper47 – <a class="missing-smalls-link" href="https://encora.it/recordings/314" target="_blank">https://encora.it/recordings/314</a></li>
-                    </ul>
-                <p class="text-accent">These are just some, for a full list of my wants see my <a href="https://encora.it/traders/myopia779/wants" class="header-link" target="_blank">Encora</a>, or summary below – may not be 100% up to date, the most precise one is on Encora, too lazy to update as often here, red ones are NFT, if it doesnt show or you want full info see <a href="https://docs.google.com/spreadsheets/d/1HYydYbL3iKz9MReUI3I6xTZgJzKNRJOYjmumkQ-R2mE/view?gid=354359985#gid=354359985" class="header-link" target="_blank" >here</a>:</p>
+                <div id="wantsIntro"></div>
 
                 <ul id="wantsSheetList" class="info-list wants-list wants-sheet-list"></ul>
             </div>
@@ -495,12 +477,6 @@
 
 })();
 
-const WANTS_DATA_URL =
-'https://docs.google.com/spreadsheets/d/e/2PACX-1vSNr9mFlX967HrZ8rtrQ3dkUXn1AVYit1i8p44R3tLht53YDGpWl8ydsrRLOkp6Zrw9BZ2g_gZ1nmtu/pub?gid=354359985&single=true&output=csv';
-
-const CONTACT_DATA_URL =
-'https://docs.google.com/spreadsheets/d/e/2PACX-1vSNr9mFlX967HrZ8rtrQ3dkUXn1AVYit1i8p44R3tLht53YDGpWl8ydsrRLOkp6Zrw9BZ2g_gZ1nmtu/pub?gid=1813036001&single=true&output=csv';
-
 const EMAILJS_PUBLIC_KEY = '53f0mRlvHWe11Y7Xx';
 const EMAILJS_SERVICE_ID = 'service_zpa2m63';
 const EMAILJS_TEMPLATE_USER = 'template_7di2w74';
@@ -618,6 +594,23 @@ function isFutureDate(dateStr) {
     return target.getTime() > today.getTime();
 }
 
+// data.json is loaded once and shared by the list, the wants and the status bar.
+let siteDataPromise = null;
+
+function loadSiteData() {
+
+    if (!siteDataPromise) {
+        siteDataPromise = fetch('data.json', { cache: 'no-cache' }).then(response => {
+            if (!response.ok) {
+                throw new Error(`HTTP ${response.status}`);
+            }
+            return response.json();
+        });
+    }
+
+    return siteDataPromise;
+}
+
 // Is the recording currently not-for-trade? Computed in the browser so the
 // status stays correct even if data.json is a few days old.
 function isNftNow(r) {
@@ -638,13 +631,7 @@ async function fetchSheetsData() {
 
     try {
 
-        const response = await fetch('data.json', { cache: 'no-cache' });
-
-        if (!response.ok) {
-            throw new Error(`HTTP ${response.status}`);
-        }
-
-        const data = await response.json();
+        const data = await loadSiteData();
 
         allRecordings = (data.recordings || []).map(r => ({
             ...r,
@@ -709,97 +696,56 @@ function parseFlexibleDate(str) {
     return isNaN(fallback.getTime()) ? null : fallback;
 }
 
-// Pulls the "list of wants" tab straight from the spreadsheet and
-// renders each row as: Show (B) – Tour (C) – (D) – (F) – (R)
+// Renders the wants section (text + list) from data.json.
+// A line is red when the recording is NFT forever or the NFT date is still in the future.
 async function fetchWantsList() {
 
-    const wantsListEl =
-    document.getElementById('wantsSheetList');
+    const wantsListEl = document.getElementById('wantsSheetList');
+    const introEl = document.getElementById('wantsIntro');
 
     if (!wantsListEl) return;
 
     try {
 
-        const response = await fetch(WANTS_DATA_URL);
+        const data = await loadSiteData();
 
-        if (!response.ok) {
-            throw new Error(`HTTP ${response.status}`);
+        if (introEl) {
+            introEl.innerHTML = (data.site && data.site.wantsIntro) || '';
         }
 
-        const csvText = await response.text();
+        const today = new Date();
+        today.setHours(0, 0, 0, 0);
 
-        const parsed = Papa.parse(csvText, {
-            header: false,
-            skipEmptyLines: true
-        });
+        wantsListEl.innerHTML = (data.wants || [])
+            .filter(w => w && w.show)
+            .map(w => {
 
-        const rows = parsed.data;
+                const nftDate = parseFlexibleDate(w.nftDate || '');
+                const isFuture = !!nftDate && nftDate.getTime() > today.getTime();
+                const highlightRed = !!w.nftForever || isFuture;
+                const isNft = !!w.nftForever || !!w.nftDate;
 
-        const items = [];
+                const link = w.link
+                    ? `<a href="${escapeHtml(w.link)}" target="_blank" rel="noopener">${escapeHtml(w.city || 'Encora')}</a>`
+                    : (w.city ? escapeHtml(w.city) : '');
 
-        for (let i = 1; i < rows.length; i++) {
+                const parts = [
+                    w.tour ? escapeHtml(w.tour) : '',
+                    w.date ? escapeHtml(w.date) : '',
+                    w.master ? escapeHtml(w.master) : '',
+                    link
+                ].filter(Boolean);
 
-            const row = rows[i];
+                const line = parts.length
+                    ? `<strong>${escapeHtml(w.show)}</strong> – ${parts.join(' – ')}`
+                    : `<strong>${escapeHtml(w.show)}</strong>`;
 
-            if (!row || !row[1]) continue;
-
-            const showName = row[1] ? row[1].toString().trim() : '';
-            const tour = row[2] ? row[2].toString().trim() : '';
-            const colD = row[3] ? row[3].toString().trim() : '';
-            const colF = row[5] ? row[5].toString().trim() : '';
-            const colRRaw = row[17] ? row[17].toString().trim() : '';
-            const colL = row[11] ? row[11].toString().trim() : '';
-
-            // Column J = date that hasn't happened yet, column K = "NFTF" marker
-            const colJ = row[9] ? row[9].toString().trim() : '';
-            const colK = row[10] ? row[10].toString().trim() : '';
-
-            const isNft = /nft/i.test(colL);
-
-            const isNftf = /nftf/i.test(colK);
-
-            const parsedColJDate = parseFlexibleDate(colJ);
-
-            const today = new Date();
-            today.setHours(0, 0, 0, 0);
-
-            const isFutureDate =
-                !!parsedColJDate && parsedColJDate.getTime() > today.getTime();
-
-            const highlightRed = isNftf || isFutureDate;
-
-            const colR = colRRaw
-                ? `<a href="${escapeHtml(colRRaw)}" target="_blank" rel="noopener">${escapeHtml(colRRaw)}</a>`
-                : '';
-
-            if (!showName) continue;
-
-            const parts = [
-                tour ? escapeHtml(tour) : '',
-                colD ? escapeHtml(colD) : '',
-                colF ? escapeHtml(colF) : '',
-                colR
-            ].filter(Boolean);
-
-            let line = parts.length
-                ? `<strong>${escapeHtml(showName)}</strong> – ${parts.join(' – ')}`
-                : `<strong>${escapeHtml(showName)}</strong>`;
-
-            if (isNftf) {
-                line += ` <span class="wants-sheet-nftf-note">(NFTF)</span>`;
-            }
-
-            items.push({ line, isNft, highlightRed });
-        }
-
-        wantsListEl.innerHTML = items
-            .map(item => {
                 const classes = [
-                    item.isNft ? 'wants-sheet-nft' : '',
-                    item.highlightRed ? 'wants-sheet-nftf-highlight' : ''
+                    isNft ? 'wants-sheet-nft' : '',
+                    highlightRed ? 'wants-sheet-nftf-highlight' : ''
                 ].filter(Boolean).join(' ');
 
-                return `<li${classes ? ` class="${classes}"` : ''}>${item.line}</li>`;
+                return `<li${classes ? ` class="${classes}"` : ''}>${line}</li>`;
             })
             .join('');
 
@@ -807,91 +753,57 @@ async function fetchWantsList() {
 
         console.error(error);
 
-        wantsListEl.innerHTML =
-            '<li>Failed to load the wants list.</li>';
+        wantsListEl.innerHTML = '<li>Failed to load the wants list.</li>';
     }
 }
 
-// Pulls "last updated" (cell B9) and "trade status" (cell B10) from
-// the Contact tab of the spreadsheet and renders the status bar.
-//
-// Trade status text in B10 is matched case-insensitively, in this
-// priority order (first match wins):
-//   contains "closed"  -> red badge   "Closed to trades"
-//   contains "limited" -> orange badge "Limited trades"
-//   contains "open"    -> green badge  "Open to trades"
-//   anything else / empty -> falls back to green "Open to trades"
+// Fills the header notice, the "last updated" date and the trade status badge
+// (open / limited / closed) from data.json.
 async function fetchContactInfo() {
 
     const dateEl = document.getElementById('lastUpdatedDate');
     const barEl = document.getElementById('statusBar');
     const labelEl = document.getElementById('tradeStatusLabel');
-
-    if (!dateEl || !barEl || !labelEl) return;
+    const noticeEl = document.getElementById('headerNotice');
 
     try {
 
-        const response = await fetch(CONTACT_DATA_URL);
+        const data = await loadSiteData();
+        const site = data.site || {};
 
-        if (!response.ok) {
-            throw new Error(`HTTP ${response.status}`);
+        if (noticeEl) {
+            noticeEl.innerHTML = site.headerNotice ? `${site.headerNotice}<br><br>` : '';
         }
 
-        const csvText = await response.text();
-
-        const parsed = Papa.parse(csvText, {
-            header: false,
-            skipEmptyLines: false
-        });
-
-        const rows = parsed.data;
-
-        // Row 9 = index 8, Row 10 = index 9. Column B = index 1.
-        const lastUpdatedRaw =
-            rows[8] && rows[8][1]
-            ? rows[8][1].toString().trim()
-            : '';
-
-        const statusRaw =
-            rows[9] && rows[9][1]
-            ? rows[9][1].toString().trim()
-            : '';
-
-        dateEl.textContent =
-            lastUpdatedRaw
-            ? formatWebDate(lastUpdatedRaw)
-            : 'Unknown';
-
-        const statusLower = statusRaw.toLowerCase();
-
-        let statusClass = 'trade-status-open';
-        let statusLabel = 'Open to trades';
-
-        if (statusLower.includes('closed')) {
-            statusClass = 'trade-status-closed';
-            statusLabel = 'Closed to trades';
-        } else if (statusLower.includes('limited')) {
-            statusClass = 'trade-status-limited';
-            statusLabel = 'Limited trades';
-        } else if (statusLower.includes('open')) {
-            statusClass = 'trade-status-open';
-            statusLabel = 'Open to trades';
+        if (dateEl) {
+            dateEl.textContent = data.lastUpdated ? formatWebDate(data.lastUpdated) : 'Unknown';
         }
 
-        barEl.classList.remove(
-            'trade-status-open',
-            'trade-status-limited',
-            'trade-status-closed'
-        );
-        barEl.classList.add(statusClass);
+        if (barEl && labelEl) {
 
-        labelEl.textContent = statusLabel;
+            const statuses = {
+                closed: ['trade-status-closed', 'Closed to trades'],
+                limited: ['trade-status-limited', 'Limited trades'],
+                open: ['trade-status-open', 'Open to trades']
+            };
+
+            const [statusClass, statusLabel] = statuses[site.tradeStatus] || statuses.open;
+
+            barEl.classList.remove(
+                'trade-status-open',
+                'trade-status-limited',
+                'trade-status-closed'
+            );
+            barEl.classList.add(statusClass);
+
+            labelEl.textContent = statusLabel;
+        }
 
     } catch (error) {
 
         console.error(error);
 
-        dateEl.textContent = 'Unavailable';
+        if (dateEl) dateEl.textContent = 'Unavailable';
     }
 }
 
