@@ -94,11 +94,10 @@
 
     <header class="top-header">
 
-        <h1>Myopia's Trading List</h1>
+        <h1 id="siteTitle">Myopia's Trading List</h1>
 
-        <p>
+        <p id="headerNoticeWrap">
             <span id="headerNotice"></span>
-            If you don't see any content below the search bar  <a href="issues.html" class="header-link">click here</a>
         </p>
 
     </header>
@@ -121,44 +120,28 @@
 
         <details class="info-accordion">
             <summary class="info-accordion-summary">
-                <span><i class="fa-solid fa-circle-info"></i> About & Contact</span>
+                <span><i class="fa-solid fa-circle-info"></i> <span id="aboutTitle">About & Contact</span></span>
                 <i class="fa-solid fa-chevron-down info-chevron"></i>
             </summary>
             <div class="info-accordion-body">       
-                <div class="info-contact-row">
-                    <span><i class="fa-solid fa-envelope"></i> <a href="mailto:myopia779@gmail.com">myopia779@gmail.com</a></span>
-                    <span><img src="encora-icon.png" alt="" class="info-contact-icon"> <a href="https://encora.it/traders/myopia779" target="_blank">myopia779</a></span>
-                    <span><i class="fa-brands fa-reddit"></i> <a href="https://www.reddit.com/u/myopia779/s/phVBIJj4SQ" target="_blank">u/myopia779</a></span>
-                    <span><i class="fa-brands fa-discord"></i> <span class="text-accent">myopia7</span></span>
-                </div>
-                <ul class="info-list">
-                    <li>I prefer to be contacted via email :)</li>
-                    <li>I trade pro-shots, bootlegs and concerts, <strong>I'm generally not interested in audios</strong> (unless it's in my wants, a german/czech/slovak/polish production or a concert).</li>
-                    <li>Transfers are done typically throught Mega, Google Drive or Transfer.it, but I don't mind alternatives.</li>
-                </ul>
+                <div class="info-contact-row" id="aboutContacts"></div>
+                <div id="aboutText"></div>
             </div>
         </details>
 
         <details class="info-accordion">
             <summary class="info-accordion-summary">
-                <span><i class="fa-solid fa-scroll"></i> Trading Rules</span>
+                <span><i class="fa-solid fa-scroll"></i> <span id="rulesTitle">Trading Rules</span></span>
                 <i class="fa-solid fa-chevron-down info-chevron"></i>
             </summary>
             <div class="info-accordion-body">
-                <ul class="info-list">
-                    <li>Please have a list of your own before requesting a trade – a Google Sheet, document, anything is fine –<br>
-                        <strong>I don't trade for recordings without an at least semi-complete info!</strong></li>
-                    <li>I gift a maximum of <strong>2 recordings</strong> – if you have nothing to trade, please tick the gift box in the form.</li>
-                    <li>I don't usually do trades larger than <strong>10 recordings</strong> at once – if you wish to do a trade that large, contact me directly.</li>
-                    <li><strong>NFT recordings are marked on the list and cannot be requested.</strong></li>
-                    <li>Please allow a few days for me to respond – if I take more than three days feel free to reach out!</li>
-                </ul>
+                <div id="rulesText"></div>
             </div>
         </details>
 
         <details class="info-accordion">
             <summary class="info-accordion-summary">
-                <span><i class="fa-solid fa-star"></i> Wants</span>
+                <span><i class="fa-solid fa-star"></i> <span id="wantsTitle">Wants</span></span>
                 <i class="fa-solid fa-chevron-down info-chevron"></i>
             </summary>
             <div class="info-accordion-body">
@@ -196,13 +179,6 @@
                     <span>All languages</span>
                 </label>
 
-            </div>
-
-            <div class="subtitles-panel-note" id="subtitlesPanelNote">
-                <i class="fa-solid fa-circle-info"></i>
-                <p>
-                    You can now click a title's subtitle badge on the recording card to add just its subtitles to your request!
-                </p>
             </div>
 
             <div class="subtitles-panel-actions">
@@ -757,27 +733,75 @@ async function fetchWantsList() {
     }
 }
 
-// Fills the header notice, the "last updated" date and the trade status badge
-// (open / limited / closed) from data.json.
+const CONTACT_ICONS = {
+    email: 'fa-solid fa-envelope',
+    reddit: 'fa-brands fa-reddit',
+    discord: 'fa-brands fa-discord',
+    instagram: 'fa-brands fa-instagram',
+    tiktok: 'fa-brands fa-tiktok',
+    twitter: 'fa-brands fa-x-twitter',
+    facebook: 'fa-brands fa-facebook',
+    youtube: 'fa-brands fa-youtube',
+    telegram: 'fa-brands fa-telegram',
+    website: 'fa-solid fa-globe',
+    other: 'fa-solid fa-link'
+};
+
+function renderContact(c) {
+
+    const icon = c.kind === 'encora'
+        ? '<img src="encora-icon.png" alt="" class="info-contact-icon">'
+        : `<i class="${CONTACT_ICONS[c.kind] || CONTACT_ICONS.other}"></i>`;
+
+    const label = escapeHtml(c.label || '');
+
+    const text = c.url
+        ? `<a href="${escapeHtml(c.url)}"${c.url.startsWith('mailto:') ? '' : ' target="_blank" rel="noopener"'}>${label}</a>`
+        : `<span class="text-accent">${label}</span>`;
+
+    return `<span>${icon} ${text}</span>`;
+}
+
+// Fills every editable part of the page (title, notice, About & Contact, Trading Rules,
+// section titles), the "last updated" date and the trade status badge from data.json.
 async function fetchContactInfo() {
 
-    const dateEl = document.getElementById('lastUpdatedDate');
-    const barEl = document.getElementById('statusBar');
-    const labelEl = document.getElementById('tradeStatusLabel');
-    const noticeEl = document.getElementById('headerNotice');
+    const byId = id => document.getElementById(id);
 
     try {
 
         const data = await loadSiteData();
         const site = data.site || {};
 
-        if (noticeEl) {
-            noticeEl.innerHTML = site.headerNotice ? `${site.headerNotice}<br><br>` : '';
+        if (site.siteTitle) {
+            byId('siteTitle').textContent = site.siteTitle;
+            document.title = site.siteTitle;
         }
 
+        const noticeEl = byId('headerNotice');
+        if (noticeEl) {
+            noticeEl.innerHTML = site.headerNotice || '';
+            byId('headerNoticeWrap').style.display = site.headerNotice ? '' : 'none';
+        }
+
+        const titles = { aboutTitle: 'aboutTitle', rulesTitle: 'rulesTitle', wantsTitle: 'wantsTitle' };
+        Object.keys(titles).forEach(key => {
+            if (site[key] && byId(titles[key])) byId(titles[key]).textContent = site[key];
+        });
+
+        if (byId('aboutContacts')) {
+            byId('aboutContacts').innerHTML = (site.contacts || []).map(renderContact).join('');
+        }
+        if (byId('aboutText')) byId('aboutText').innerHTML = site.aboutHtml || '';
+        if (byId('rulesText')) byId('rulesText').innerHTML = site.rulesHtml || '';
+
+        const dateEl = byId('lastUpdatedDate');
         if (dateEl) {
             dateEl.textContent = data.lastUpdated ? formatWebDate(data.lastUpdated) : 'Unknown';
         }
+
+        const barEl = byId('statusBar');
+        const labelEl = byId('tradeStatusLabel');
 
         if (barEl && labelEl) {
 
@@ -789,11 +813,7 @@ async function fetchContactInfo() {
 
             const [statusClass, statusLabel] = statuses[site.tradeStatus] || statuses.open;
 
-            barEl.classList.remove(
-                'trade-status-open',
-                'trade-status-limited',
-                'trade-status-closed'
-            );
+            barEl.classList.remove('trade-status-open', 'trade-status-limited', 'trade-status-closed');
             barEl.classList.add(statusClass);
 
             labelEl.textContent = statusLabel;
@@ -803,6 +823,7 @@ async function fetchContactInfo() {
 
         console.error(error);
 
+        const dateEl = byId('lastUpdatedDate');
         if (dateEl) dateEl.textContent = 'Unavailable';
     }
 }

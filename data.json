@@ -1,10 +1,38 @@
 {
- "generated": "2026-12-28T20:30:11",
- "lastUpdated": "28/12/2026",
+ "generated": "2026-12-31T12:33:33",
+ "lastUpdated": "31/12/2026",
  "site": {
-  "headerNotice": "The subtitle function is still being worked on, please report any issues. Trying to think of a better way to display my wants, taking suggestions :)",
-  "wantsIntro": "<p class=\"text-accent\">These are recordings I'm actively looking for:</p><ul class=\"info-list wants-list\"><li><strong>Cabaret</strong> (any production I don’t have yet, not different casts of productions I already own), especially these:<ul><li>Ukrainian production – Ilya Choporov as Emcee – seen bits on TikTok, Ill apreciate even highlights or any info how to contact some masters who might have it</li><li>Cruz St. James as Emcee – once again TikTok... please anything :(</li></ul></li><li>Pretty much anything with <strong>Aaron Tveit</strong> or <strong>Stephanie J. Block</strong> I dont have yet</li><li><strong>Hamilton</strong> (with Nicholas Christopher)</li><li>Any Czech plays/musicals (yeah, I don't expect anyone to really have those, but trying my luck)</li></ul><p class=\"text-accent\">Missing smalls – I want just the smalls to these videos, but I'm willing to trade as if for the full file, standard 1:1 video rules apply:</p><ul class=\"info-list wants-list\"><li><strong>Wicked</strong> – Broadway – 09/10/2007 – SunsetBlvd79 – <a class=\"missing-smalls-link\" href=\"https://encora.it/recordings/24\" target=\"_blank\" rel=\"noopener noreferrer\">https://encora.it/recordings/24</a></li><li><strong>Wicked</strong> – Broadway – 13/03/2008 – juniper47 – <a class=\"missing-smalls-link\" href=\"https://encora.it/recordings/314\" target=\"_blank\" rel=\"noopener noreferrer\">https://encora.it/recordings/314</a></li></ul><p class=\"text-accent\">These are just some, for a full list of my wants see my <a class=\"header-link\" href=\"https://encora.it/traders/myopia779/wants\" target=\"_blank\" rel=\"noopener noreferrer\">Encora</a>, or summary below – may not be 100% up to date, the most precise one is on Encora, too lazy to update as often here, red ones are NFT:</p>",
-  "tradeStatus": "closed"
+  "siteTitle": "Myopia's Trading List",
+  "headerNotice": "Closed to trades unless initiated by me, but feel free to DM for rarer recordings with very few owners :)",
+  "tradeStatus": "closed",
+  "aboutTitle": "About & Contact",
+  "contacts": [
+   {
+    "kind": "email",
+    "label": "myopia779@gmail.com",
+    "url": "mailto:myopia779@gmail.com"
+   },
+   {
+    "kind": "encora",
+    "label": "myopia779",
+    "url": "https://encora.it/traders/myopia779"
+   },
+   {
+    "kind": "reddit",
+    "label": "u/myopia779",
+    "url": "https://www.reddit.com/u/myopia779/s/phVBIJj4SQ"
+   },
+   {
+    "kind": "discord",
+    "label": "myopia7",
+    "url": ""
+   }
+  ],
+  "aboutHtml": "<ul class=\"info-list\"><li>I prefer to be contacted via email :)</li><li>I trade pro-shots, bootlegs and concerts, <strong>I'm generally not interested in audios</strong> (unless it's in my wants, a german/czech/slovak/polish production or a concert).</li><li>Transfers are done typically throught Mega, Google Drive or Transfer.it, but I don't mind alternatives.</li></ul>",
+  "rulesTitle": "Trading Rules",
+  "rulesHtml": "<ul class=\"info-list\"><li>Please have a list of your own before requesting a trade – a Google Sheet, document, anything is fine –<br><strong>I don't trade for recordings without an at least semi-complete info!</strong></li><li>I gift a maximum of <strong>2 recordings</strong> – if you have nothing to trade, please tick the gift box in the form.</li><li>I don't usually do trades larger than <strong>10 recordings</strong> at once – if you wish to do a trade that large, contact me directly.</li><li><strong>NFT recordings are marked on the list and cannot be requested.</strong></li><li>Please allow a few days for me to respond – if I take more than three days feel free to reach out!</li></ul>",
+  "wantsTitle": "Wants",
+  "wantsIntro": "<p class=\"text-accent\">These are recordings I'm actively looking for:</p><ul class=\"info-list wants-list\"><li><strong>Cabaret</strong> (any production I don’t have yet, not different casts of productions I already own), especially these:<ul><li>Ukrainian production – Ilya Choporov as Emcee – seen bits on TikTok, Ill apreciate even highlights or any info how to contact some masters who might have it</li><li>Cruz St. James as Emcee – once again TikTok... please anything :(</li></ul></li><li>Pretty much anything with <strong>Aaron Tveit</strong> or <strong>Stephanie J. Block</strong> I dont have yet</li><li><strong>Hamilton</strong> (with Nicholas Christopher)</li><li>Any Czech plays/musicals (yeah, I don't expect anyone to really have those, but trying my luck)</li></ul><p class=\"text-accent\">Missing smalls – I want just the smalls to these videos, but I'm willing to trade as if for the full file, standard 1:1 video rules apply:</p><ul class=\"info-list wants-list\"><li><strong>Wicked</strong> – Broadway – 09/10/2007 – SunsetBlvd79 – <a class=\"missing-smalls-link\" href=\"https://encora.it/recordings/24\" target=\"_blank\" rel=\"noopener noreferrer\">https://encora.it/recordings/24</a></li><li><strong>Wicked</strong> – Broadway – 13/03/2008 – juniper47 – <a class=\"missing-smalls-link\" href=\"https://encora.it/recordings/314\" target=\"_blank\" rel=\"noopener noreferrer\">https://encora.it/recordings/314</a></li></ul><p class=\"text-accent\">These are just some, for a full list of my wants see my <a class=\"header-link\" href=\"https://encora.it/traders/myopia779/wants\" target=\"_blank\" rel=\"noopener noreferrer\">Encora</a>, or summary below – may not be 100% up to date, the most precise one is on Encora, too lazy to update as often here, red ones are NFT:</p>"
  },
  "wants": [],
  "recordings": []
