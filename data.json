@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T12:33:55",
+ "generated": "2026-12-31T12:36:14",
  "lastUpdated": "31/12/2026",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -34,6 +34,1937 @@
   "wantsTitle": "Wants",
   "wantsIntro": "<p class=\"text-accent\">These are recordings I'm actively looking for:</p><ul class=\"info-list wants-list\"><li><strong>Cabaret</strong> (any production I don’t have yet, not different casts of productions I already own), especially these:<ul><li>Ukrainian production – Ilya Choporov as Emcee – seen bits on TikTok, Ill apreciate even highlights or any info how to contact some masters who might have it</li><li>Cruz St. James as Emcee – once again TikTok... please anything :(</li></ul></li><li>Pretty much anything with <strong>Aaron Tveit</strong> or <strong>Stephanie J. Block</strong> I dont have yet</li><li><strong>Hamilton</strong> (with Nicholas Christopher)</li><li>Any Czech plays/musicals (yeah, I don't expect anyone to really have those, but trying my luck)</li></ul>"
  },
- "wants": [],
+ "wants": [
+  {
+   "show": "Aaron Tveit in Concert",
+   "tour": "Aaron Tveit: Live at Wolf Trap",
+   "date": "21/01/2017",
+   "master": "Unknown",
+   "city": "",
+   "link": "https://encora.it/recordings/2038822/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Aaron Tveit in Concert",
+   "tour": "54 Below",
+   "date": "31/12/2023",
+   "master": "rayray10",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2038823/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Aaron Tveit in Concert",
+   "tour": "Irving Plaza",
+   "date": "06/11/2016",
+   "master": "rayray10",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2038824/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Aaron Tveit in Concert",
+   "tour": "The Paramount",
+   "date": "25/02/2017",
+   "master": "rayray10",
+   "city": "Huntington, NY",
+   "link": "https://encora.it/recordings/2038825/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Aaron Tveit in Concert",
+   "tour": "McCallum Theatre",
+   "date": "04/01/2025",
+   "master": "rayray10",
+   "city": "Palm Desert, CA",
+   "link": "https://encora.it/recordings/2038826/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Aaron Tveit in Concert",
+   "tour": "Bethel Woods",
+   "date": "28/08/2016",
+   "master": "rayray10",
+   "city": "",
+   "link": "https://encora.it/recordings/2038827/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Aaron Tveit in Concert",
+   "tour": "Webster Hall",
+   "date": "29/05/2019",
+   "master": "ren598",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2038841/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Aaron Tveit in Concert",
+   "tour": "Live at the Royal Albert Hall",
+   "date": "06/10/2026",
+   "master": "harleanred",
+   "city": "London, United Kingdom",
+   "link": "https://encora.it/recordings/2040489/",
+   "nftDate": "",
+   "nftForever": true
+  },
+  {
+   "show": "Aaron Tveit in Concert",
+   "tour": "Hartford, CT",
+   "date": "08/11/2023",
+   "master": "ren598",
+   "city": "",
+   "link": "https://encora.it/recordings/2038842/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Aaron Tveit in Concert",
+   "tour": "Bethel Woods",
+   "date": "28/08/2016",
+   "master": "ren598",
+   "city": "",
+   "link": "https://encora.it/recordings/2038844/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Aaron Tveit in Concert",
+   "tour": "54 Below",
+   "date": "16/01/2019",
+   "master": "ren598",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2038845/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Aaron Tveit in Concert",
+   "tour": "54 Below",
+   "date": "31/12/2018",
+   "master": "ren598",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2038846/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Anděl Páně",
+   "tour": "Prague, Czech Republic",
+   "date": "22/03/2025",
+   "master": "MusicalboyTrade",
+   "city": "Prague, Czechia",
+   "link": "https://encora.it/recordings/2011935/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Beetlejuice",
+   "tour": "First Broadway Remount",
+   "date": "××/04/2022",
+   "master": "hitmewithyourbethshot",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/1124453/",
+   "nftDate": "26/09/2022",
+   "nftForever": false
+  },
+  {
+   "show": "Bloody Bloody Andrew Jackson",
+   "tour": "Broadway",
+   "date": "31/10/2010",
+   "master": "SunsetBlvd79",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/11646/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Bloody Bloody Andrew Jackson",
+   "tour": "Broadway",
+   "date": "10/11/2010",
+   "master": "NYCG8R",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/5131/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "The Boy From Oz",
+   "tour": "Broadway",
+   "date": "21/09/2003",
+   "master": "Unknown",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/7649/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "The Boy From Oz",
+   "tour": "Broadway",
+   "date": "16/10/2003",
+   "master": "Pigerty",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/5739/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "The Boy From Oz",
+   "tour": "Broadway",
+   "date": "10/09/2004",
+   "master": "Unknown",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2027/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "The Braille Legacy",
+   "tour": "Off-West End",
+   "date": "2017",
+   "master": "",
+   "city": "",
+   "link": "https://encora.it/recordings/2001579/",
+   "nftDate": "",
+   "nftForever": true
+  },
+  {
+   "show": "Brigadoon",
+   "tour": "Encores!",
+   "date": "17/11/2017",
+   "master": "NYCG8R",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/398/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Cabaret",
+   "tour": "Plays-in-the-Park",
+   "date": "××/07/2001",
+   "master": "",
+   "city": "Edison, NJ",
+   "link": "https://encora.it/recordings/1121784/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Cabaret",
+   "tour": "Lima, Perú",
+   "date": "2009",
+   "master": "",
+   "city": "",
+   "link": "https://encora.it/recordings/25195/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Cabaret",
+   "tour": "Goodspeed Musicals",
+   "date": "28/05/2022",
+   "master": "shesmydoctor",
+   "city": "East Haddam, CT",
+   "link": "https://encora.it/recordings/1126499/",
+   "nftDate": "08/11/2022",
+   "nftForever": false
+  },
+  {
+   "show": "Cabaret",
+   "tour": "Lido 2 Paris",
+   "date": "××/12/2022",
+   "master": "",
+   "city": "Paris, France",
+   "link": "https://encora.it/recordings/1148507/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Cabaret",
+   "tour": "Guthrie Theater",
+   "date": "××/07/2025",
+   "master": "foundyourheart",
+   "city": "Minneapolis, MN",
+   "link": "https://encora.it/recordings/2020038/",
+   "nftDate": "01/03/2026",
+   "nftForever": false
+  },
+  {
+   "show": "Cabaret",
+   "tour": "Majestic Repertory Theatre",
+   "date": "2025",
+   "master": "",
+   "city": "Las Vegas, NV",
+   "link": "https://encora.it/recordings/2019009/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Cabaret",
+   "tour": "Sweden",
+   "date": "××/09/2023",
+   "master": "",
+   "city": "Helsingborg, Sweden",
+   "link": "https://encora.it/recordings/2004621/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Cabaret",
+   "tour": "Fourth Broadway Revival",
+   "date": "29/05/2024",
+   "master": "ninthDiffName",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2000587/",
+   "nftDate": "30/09/2024",
+   "nftForever": false
+  },
+  {
+   "show": "Cabaret",
+   "tour": "Lübeck, Germany",
+   "date": "14/02/2025",
+   "master": "",
+   "city": "Lübeck, Germany",
+   "link": "https://encora.it/recordings/2028244/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Catch Me If You Can",
+   "tour": "Pre-Broadway / 5th Avenue Theatre",
+   "date": "16/08/2009",
+   "master": "Unknown",
+   "city": "Seattle, WA",
+   "link": "https://encora.it/recordings/1119631/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Cats",
+   "tour": "Bratislava, Slovakia",
+   "date": "14/05/2016",
+   "master": "Unknown",
+   "city": "Bratislava, Slovakia",
+   "link": "https://encora.it/recordings/2008888/",
+   "nftDate": "",
+   "nftForever": true
+  },
+  {
+   "show": "Chess",
+   "tour": "First Broadway Revival",
+   "date": "××/12/2025",
+   "master": "AwkwardJewishTheatreNerd",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2029142/",
+   "nftDate": "24/01/2031",
+   "nftForever": false
+  },
+  {
+   "show": "Chess",
+   "tour": "First Broadway Revival",
+   "date": "××/04/2026",
+   "master": "AwkwardJewishTheatreNerd",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2038631/",
+   "nftDate": "24/05/2031",
+   "nftForever": false
+  },
+  {
+   "show": "Chess",
+   "tour": "First Broadway Revival",
+   "date": "××/06/2026",
+   "master": "MTTZ",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2035163/",
+   "nftDate": "05/01/2027",
+   "nftForever": false
+  },
+  {
+   "show": "Chess",
+   "tour": "First Broadway Revival",
+   "date": "××/02/2026",
+   "master": "juniper47",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2034704/",
+   "nftDate": "28/01/2027",
+   "nftForever": false
+  },
+  {
+   "show": "Chess",
+   "tour": "First Broadway Revival",
+   "date": "××/10/2025",
+   "master": "AwkwardJewishTheatreNerd",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2023040/",
+   "nftDate": "24/11/2030",
+   "nftForever": false
+  },
+  {
+   "show": "Chess",
+   "tour": "First Broadway Revival",
+   "date": "××/03/2026",
+   "master": "AwkwardJewishTheatreNerd",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2033285/",
+   "nftDate": "24/04/2031",
+   "nftForever": false
+  },
+  {
+   "show": "Chess",
+   "tour": "First Broadway Revival",
+   "date": "26/04/2026",
+   "master": "SalIsNotHere",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2032231/",
+   "nftDate": "",
+   "nftForever": true
+  },
+  {
+   "show": "Chess",
+   "tour": "First Broadway Revival",
+   "date": "27/01/2026",
+   "master": "dkmylemmon",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2028217/",
+   "nftDate": "",
+   "nftForever": true
+  },
+  {
+   "show": "Chess",
+   "tour": "First Broadway Revival",
+   "date": "25/01/2026",
+   "master": "dkmylemmon",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2028366/",
+   "nftDate": "",
+   "nftForever": true
+  },
+  {
+   "show": "Chess",
+   "tour": "First Broadway Revival",
+   "date": "××/02/2026",
+   "master": "AwkwardJewishTheatreNerd",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2031485/",
+   "nftDate": "24/03/2031",
+   "nftForever": false
+  },
+  {
+   "show": "Chess",
+   "tour": "First Broadway Revival",
+   "date": "03/12/2025",
+   "master": "angelofmusicishere",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2029981/",
+   "nftDate": "03/12/2026",
+   "nftForever": false
+  },
+  {
+   "show": "Chess",
+   "tour": "First Broadway Revival",
+   "date": "××/12/2025 (2)",
+   "master": "StarCuffedJeans",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2039663/",
+   "nftDate": "01/03/2027",
+   "nftForever": false
+  },
+  {
+   "show": "Chess",
+   "tour": "First Broadway Revival",
+   "date": "21/06/2026",
+   "master": "dkmylemmon",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2039885/",
+   "nftDate": "",
+   "nftForever": true
+  },
+  {
+   "show": "Chess",
+   "tour": "First Broadway Revival",
+   "date": "29/05/2026",
+   "master": "dkmylemmon",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2039887/",
+   "nftDate": "",
+   "nftForever": true
+  },
+  {
+   "show": "Chess",
+   "tour": "First Broadway Revival",
+   "date": "02/06/2026",
+   "master": "dkmylemmon",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2039888/",
+   "nftDate": "",
+   "nftForever": true
+  },
+  {
+   "show": "Chess",
+   "tour": "First Broadway Revival",
+   "date": "19/05/2026",
+   "master": "dkmylemmon",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2039889/",
+   "nftDate": "",
+   "nftForever": true
+  },
+  {
+   "show": "Chess",
+   "tour": "First Broadway Revival",
+   "date": "28/11/2025",
+   "master": "Vfdvolunteer",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2040037/",
+   "nftDate": "01/10/2027",
+   "nftForever": false
+  },
+  {
+   "show": "Chess",
+   "tour": "First Broadway Revival",
+   "date": "24/05/2026",
+   "master": "dkmylemmon",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2040836/",
+   "nftDate": "",
+   "nftForever": true
+  },
+  {
+   "show": "Chess",
+   "tour": "First Broadway Revival",
+   "date": "31/03/2026",
+   "master": "dkmylemmon",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2041151/",
+   "nftDate": "",
+   "nftForever": true
+  },
+  {
+   "show": "Chess",
+   "tour": "First Broadway Revival",
+   "date": "21/06/2026",
+   "master": "onehandonmycamera",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2042312/",
+   "nftDate": "01/01/2027",
+   "nftForever": false
+  },
+  {
+   "show": "Chess",
+   "tour": "First Broadway Revival",
+   "date": "××/02/2026 (1)",
+   "master": "StarCuffedJeans",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2042313/",
+   "nftDate": "01/04/2027",
+   "nftForever": false
+  },
+  {
+   "show": "Chess",
+   "tour": "First Broadway Revival",
+   "date": "××/06/2026",
+   "master": "juniper47",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2044372/",
+   "nftDate": "28/07/2027",
+   "nftForever": false
+  },
+  {
+   "show": "Concerts (54 Below)",
+   "tour": "Broadway Baby Mamas",
+   "date": "15/03/2018",
+   "master": "",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2041587/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Concerts (Miscellaneous)",
+   "tour": "My Favorite Things: The Rodgers & Hammerstein 80th Anniversary Concert",
+   "date": "12/12/2023",
+   "master": "",
+   "city": "",
+   "link": "https://encora.it/recordings/1156426/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Concerts (Miscellaneous)",
+   "tour": "New Year's Eve: Bernstein on Broadway",
+   "date": "31/12/2017",
+   "master": "",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/1134051/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Concerts (Miscellaneous)",
+   "tour": "Rise Up With Arts",
+   "date": "27/03/2021",
+   "master": "",
+   "city": "London, United Kingdom",
+   "link": "https://encora.it/recordings/1153655/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Concerts (Miscellaneous)",
+   "tour": "Show of Titles",
+   "date": "13/06/2021",
+   "master": "",
+   "city": "",
+   "link": "https://encora.it/recordings/1110167/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Concerts (Miscellaneous)",
+   "tour": "Tom Kitt & Friends",
+   "date": "06/10/2008",
+   "master": "juniper47",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/1110424/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Concerts (Miscellaneous)",
+   "tour": "Take Me To The World",
+   "date": "26/04/2020",
+   "master": "",
+   "city": "",
+   "link": "https://encora.it/recordings/1112117/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Concerts (Miscellaneous)",
+   "tour": "Muzikál Expres - 30 let",
+   "date": "09/09/2022",
+   "master": "",
+   "city": "",
+   "link": "https://encora.it/recordings/1133863/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Devět křížů",
+   "tour": "Brno, Czech Republic",
+   "date": "27/03/2026",
+   "master": "",
+   "city": "Brno, Czechia",
+   "link": "https://encora.it/recordings/2031166/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Evita",
+   "tour": "Prague, Czech Republic",
+   "date": "10/06/2000",
+   "master": "Unknown",
+   "city": "Prague, Czechia",
+   "link": "https://encora.it/recordings/1142065/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Evita",
+   "tour": "Seventh US National Tour",
+   "date": "19/01/2014",
+   "master": "Unknown",
+   "city": "Denver, CO",
+   "link": "https://encora.it/recordings/1139562/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Evita",
+   "tour": "Drury Lane Theatre",
+   "date": "13/03/2022",
+   "master": "WhatTradingCanDo",
+   "city": "Oakbrook Terrace, IL",
+   "link": "https://encora.it/recordings/1122796/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Evita",
+   "tour": "Seventh US National Tour",
+   "date": "08/09/2013",
+   "master": "Unknown",
+   "city": "",
+   "link": "https://encora.it/recordings/1005795/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Evita",
+   "tour": "Seventh US National Tour",
+   "date": "13/09/2013",
+   "master": "Unknown",
+   "city": "Nashville, TN",
+   "link": "https://encora.it/recordings/28699/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Falsettoland",
+   "tour": "Off-Broadway",
+   "date": "1990",
+   "master": "Unknown",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/16398/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Falsettoland",
+   "tour": "University Of The Pacific",
+   "date": "18/10/2001",
+   "master": "",
+   "city": "Stockton, CA",
+   "link": "https://encora.it/recordings/25356/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Falsettos",
+   "tour": "Waterfront Theatre, Vancouver B.C.",
+   "date": "26/01/2002",
+   "master": "Unknown",
+   "city": "Vancouver, BC",
+   "link": "https://encora.it/recordings/1113468/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Falsettos",
+   "tour": "Northwestern University (March Of The Falsettos & Falsettoland)",
+   "date": "××/07/2004",
+   "master": "Unknown",
+   "city": "",
+   "link": "https://encora.it/recordings/1149106/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Falsettos",
+   "tour": "Broadway",
+   "date": "××/11/1992",
+   "master": "Unknown",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/35314/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Falsettos",
+   "tour": "Pasadena Playhouse",
+   "date": "01/06/1998",
+   "master": "Unknown",
+   "city": "Pasadena, CA",
+   "link": "https://encora.it/recordings/21013/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Falsettos",
+   "tour": "Second US National Tour",
+   "date": "1994",
+   "master": "Unknown",
+   "city": "Los Angeles, CA",
+   "link": "https://encora.it/recordings/5787/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Falsettos",
+   "tour": "Seacoast Repertory Theater",
+   "date": "1996",
+   "master": "",
+   "city": "Portsmouth, NH",
+   "link": "https://encora.it/recordings/2035654/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Falsettos",
+   "tour": "The Company Theatre",
+   "date": "1997",
+   "master": "Unknown",
+   "city": "",
+   "link": "https://encora.it/recordings/2006549/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Falsettos",
+   "tour": "Second US National Tour",
+   "date": "1993",
+   "master": "",
+   "city": "San Diego, CA",
+   "link": "https://encora.it/recordings/2037270/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Frozen: Live at the Hyperion",
+   "tour": "Disneyland",
+   "date": "07/08/2018",
+   "master": "Unknown",
+   "city": "Anaheim, CA",
+   "link": "https://encora.it/recordings/2009473/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Golem",
+   "tour": "Prague, Czech Republic",
+   "date": "2008",
+   "master": "",
+   "city": "Prague, Czechia",
+   "link": "https://encora.it/recordings/1134030/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Hair",
+   "tour": "Czech Republic",
+   "date": "13/05/2005",
+   "master": "",
+   "city": "Brno, Czechia",
+   "link": "https://encora.it/recordings/2008328/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Hamilton",
+   "tour": "Broadway",
+   "date": "18/10/2024",
+   "master": "bikinibottomday",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2022515/",
+   "nftDate": "10/05/2026",
+   "nftForever": false
+  },
+  {
+   "show": "Hamilton",
+   "tour": "Fourth US National Tour (Eliza)",
+   "date": "××/02/2022 (2)",
+   "master": "Sbeve/QuoxWoodTrees",
+   "city": "",
+   "link": "https://encora.it/recordings/1122224/",
+   "nftDate": "01/10/2022",
+   "nftForever": false
+  },
+  {
+   "show": "Hamilton",
+   "tour": "Fourth US National Tour (Eliza)",
+   "date": "××/02/2022 (1)",
+   "master": "Sbeve/QuoxWoodTrees",
+   "city": "Los Angeles, CA",
+   "link": "https://encora.it/recordings/1120800/",
+   "nftDate": "01/09/2022",
+   "nftForever": false
+  },
+  {
+   "show": "Hamilton",
+   "tour": "Fourth US National Tour (Eliza)",
+   "date": "××/12/2021 (2)",
+   "master": "Sbeve/QuoxWoodTrees",
+   "city": "Los Angeles, CA",
+   "link": "https://encora.it/recordings/1119692/",
+   "nftDate": "01/08/2022",
+   "nftForever": false
+  },
+  {
+   "show": "Hamilton",
+   "tour": "Fourth US National Tour (Eliza)",
+   "date": "21/10/2021",
+   "master": "stupidwithlove",
+   "city": "",
+   "link": "https://encora.it/recordings/1118640/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Harmony",
+   "tour": "Broadway",
+   "date": "31/12/2023",
+   "master": "bikinibottomday",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/1154126/",
+   "nftDate": "17/07/2024",
+   "nftForever": false
+  },
+  {
+   "show": "Holiday Inn",
+   "tour": "Broadway",
+   "date": "14/01/2017",
+   "master": "",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/1102/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "In Trousers",
+   "tour": "Playwrights Horizons Theatre School",
+   "date": "2008",
+   "master": "",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2024345/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Into the Woods",
+   "tour": "Second US National Tour",
+   "date": "××/06/2023 (2)",
+   "master": "Sbeve/QuoxWoodTrees",
+   "city": "",
+   "link": "https://encora.it/recordings/1145449/",
+   "nftDate": "01/01/2024",
+   "nftForever": false
+  },
+  {
+   "show": "Into the Woods",
+   "tour": "Second Broadway Revival",
+   "date": "××/11/2022",
+   "master": "Lasagna",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/1135045/",
+   "nftDate": "29/12/2023",
+   "nftForever": false
+  },
+  {
+   "show": "Into the Woods",
+   "tour": "Second Broadway Revival",
+   "date": "01/01/2023",
+   "master": "shesmydoctor",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/1139266/",
+   "nftDate": "08/08/2023",
+   "nftForever": false
+  },
+  {
+   "show": "Into the Woods",
+   "tour": "Second Broadway Revival",
+   "date": "02/10/2022",
+   "master": "shesmydoctor",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/1134875/",
+   "nftDate": "08/04/2023",
+   "nftForever": false
+  },
+  {
+   "show": "Into the Woods",
+   "tour": "Second Broadway Revival",
+   "date": "××/09/2022",
+   "master": "juniper47",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/1140336/",
+   "nftDate": "28/11/2023",
+   "nftForever": false
+  },
+  {
+   "show": "Into the Woods",
+   "tour": "Second Broadway Revival",
+   "date": "08/01/2023",
+   "master": "juniper47",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/1141971/",
+   "nftDate": "28/12/2023",
+   "nftForever": false
+  },
+  {
+   "show": "Into the Woods",
+   "tour": "Second US National Tour",
+   "date": "××/06/2023 (1)",
+   "master": "Sbeve/QuoxWoodTrees",
+   "city": "",
+   "link": "https://encora.it/recordings/1145448/",
+   "nftDate": "01/01/2024",
+   "nftForever": false
+  },
+  {
+   "show": "Into the Woods",
+   "tour": "Second Broadway Revival",
+   "date": "××/09/2022",
+   "master": "diamondsareforever",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/1143708/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Jekyll and Hyde (Wildhorn)",
+   "tour": "Brno, Czech Republic",
+   "date": "03/12/2011",
+   "master": "",
+   "city": "",
+   "link": "https://encora.it/recordings/1134422/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Jesus Christ Superstar",
+   "tour": "2024-2025 Australian Tour",
+   "date": "××/01/2025",
+   "master": "onesmallstar",
+   "city": "",
+   "link": "https://encora.it/recordings/2010020/",
+   "nftDate": "03/08/2025",
+   "nftForever": false
+  },
+  {
+   "show": "Julius Caesar",
+   "tour": "Off-West End",
+   "date": "22/03/2018",
+   "master": "",
+   "city": "London, United Kingdom",
+   "link": "https://encora.it/recordings/17781/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Just In Time",
+   "tour": "Broadway",
+   "date": "××/05/2026",
+   "master": "MTTZ",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2034052/",
+   "nftDate": "05/11/2026",
+   "nftForever": false
+  },
+  {
+   "show": "The Lost Boys",
+   "tour": "Broadway",
+   "date": "03/06/2026",
+   "master": "onehandonmycamera",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2034234/",
+   "nftDate": "01/12/2026",
+   "nftForever": false
+  },
+  {
+   "show": "The Lost Boys",
+   "tour": "Broadway",
+   "date": "09/06/2026",
+   "master": "onehandonmycamera",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2034235/",
+   "nftDate": "01/12/2026",
+   "nftForever": false
+  },
+  {
+   "show": "The Lost Boys",
+   "tour": "Broadway",
+   "date": "××/04/2026",
+   "master": "allisforgiven",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2032012/",
+   "nftDate": "21/11/2026",
+   "nftForever": false
+  },
+  {
+   "show": "Lupin III: In Search of the Queen's Necklace",
+   "tour": "Japan (Takarazuka)",
+   "date": "2015",
+   "master": "",
+   "city": "",
+   "link": "https://encora.it/recordings/1116406/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Lupin: The Secret of Countess Cagliostro",
+   "tour": "Japan",
+   "date": "××/11/2023 (2)",
+   "master": "",
+   "city": "Tokyo, Japan",
+   "link": "https://encora.it/recordings/2012704/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Lupin: The Secret of Countess Cagliostro",
+   "tour": "Japan",
+   "date": "××/11/2023 (1)",
+   "master": "",
+   "city": "Tokyo, Japan",
+   "link": "https://encora.it/recordings/2012705/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Macbeth",
+   "tour": "Broadway Revival (2013)",
+   "date": "06/05/2013",
+   "master": "Lanelle",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/12865/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Mamma Mia!",
+   "tour": "Brno, Czech Republic",
+   "date": "28/06/2023",
+   "master": "musicalstunden",
+   "city": "Brno, Czechia",
+   "link": "https://encora.it/recordings/2021975/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Man of La Mancha",
+   "tour": "Transport Group Concert",
+   "date": "18/12/2017",
+   "master": "",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/32428/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Manon Lescaut",
+   "tour": "Brno, Czech Republic",
+   "date": "××/11/2025",
+   "master": "setimokit",
+   "city": "Brno, Czechia",
+   "link": "https://encora.it/recordings/2024666/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "March of the Falsettos",
+   "tour": "Off-Broadway",
+   "date": "××/04/1981",
+   "master": "Unknown",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2003737/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "March of the Falsettos",
+   "tour": "Playwrights Horizons Workshop",
+   "date": "1980",
+   "master": "Unknown",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/1110762/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Les Misérables",
+   "tour": "Brno Revival",
+   "date": "2026",
+   "master": "Rumpel",
+   "city": "Brno, Czechia",
+   "link": "https://encora.it/recordings/2031092/",
+   "nftDate": "31/12/2028",
+   "nftForever": false
+  },
+  {
+   "show": "Moulin Rouge! The Musical",
+   "tour": "Broadway",
+   "date": "××/04/2022 (2)",
+   "master": "StarCuffedJeans",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2010458/",
+   "nftDate": "01/08/2025",
+   "nftForever": false
+  },
+  {
+   "show": "Moulin Rouge! The Musical",
+   "tour": "Broadway",
+   "date": "27/08/2026",
+   "master": "dkmylemmon",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2038062/",
+   "nftDate": "",
+   "nftForever": true
+  },
+  {
+   "show": "Moulin Rouge! The Musical",
+   "tour": "Broadway",
+   "date": "××/07/2024",
+   "master": "StarCuffedJeans",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2012851/",
+   "nftDate": "01/11/2025",
+   "nftForever": false
+  },
+  {
+   "show": "Moulin Rouge! The Musical",
+   "tour": "Broadway",
+   "date": "××/02/2022",
+   "master": "StarCuffedJeans",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2017469/",
+   "nftDate": "01/01/2026",
+   "nftForever": false
+  },
+  {
+   "show": "Moulin Rouge! The Musical",
+   "tour": "Broadway",
+   "date": "29/08/2026",
+   "master": "dkmylemmon",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2038269/",
+   "nftDate": "",
+   "nftForever": true
+  },
+  {
+   "show": "Moulin Rouge! The Musical",
+   "tour": "Broadway",
+   "date": "29/08/2026",
+   "master": "scaryfairysoup",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2038266/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Moulin Rouge! The Musical",
+   "tour": "Broadway",
+   "date": "18/03/2026",
+   "master": "onehandonmycamera",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2030617/",
+   "nftDate": "01/09/2026",
+   "nftForever": false
+  },
+  {
+   "show": "Moulin Rouge! The Musical",
+   "tour": "Broadway",
+   "date": "××/04/2022 (7)",
+   "master": "StarCuffedJeans",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2031283/",
+   "nftDate": "01/09/2026",
+   "nftForever": false
+  },
+  {
+   "show": "Moulin Rouge! The Musical",
+   "tour": "Broadway",
+   "date": "26/08/2026",
+   "master": "dkmylemmon",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2038023/",
+   "nftDate": "",
+   "nftForever": true
+  },
+  {
+   "show": "Moulin Rouge! The Musical",
+   "tour": "Broadway",
+   "date": "××/05/2022 (1)",
+   "master": "StarCuffedJeans",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2033246/",
+   "nftDate": "01/10/2026",
+   "nftForever": false
+  },
+  {
+   "show": "Moulin Rouge! The Musical",
+   "tour": "Broadway",
+   "date": "18/08/2026",
+   "master": "dkmylemmon",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2037582/",
+   "nftDate": "",
+   "nftForever": true
+  },
+  {
+   "show": "Moulin Rouge! The Musical",
+   "tour": "Broadway",
+   "date": "15/04/2026",
+   "master": "onehandonmycamera",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2037325/",
+   "nftDate": "01/11/2026",
+   "nftForever": false
+  },
+  {
+   "show": "Moulin Rouge! The Musical",
+   "tour": "Broadway",
+   "date": "28/08/2026",
+   "master": "dkmylemmon",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2038268/",
+   "nftDate": "",
+   "nftForever": true
+  },
+  {
+   "show": "Moulin Rouge! The Musical",
+   "tour": "Broadway",
+   "date": "××/12/2021",
+   "master": "juniper47",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/1118999/",
+   "nftDate": "01/09/2022",
+   "nftForever": false
+  },
+  {
+   "show": "Moulin Rouge! The Musical",
+   "tour": "Broadway",
+   "date": "××/04/2022 (1)",
+   "master": "StarCuffedJeans",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/1130923/",
+   "nftDate": "01/03/2023",
+   "nftForever": false
+  },
+  {
+   "show": "Moulin Rouge! The Musical",
+   "tour": "Broadway",
+   "date": "××/01/2022 (2)",
+   "master": "diamondsareforever",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/1128751/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Moulin Rouge! The Musical",
+   "tour": "Broadway",
+   "date": "23/03/2022",
+   "master": "thedancingkodak",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/1126611/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Moulin Rouge! The Musical",
+   "tour": "Broadway",
+   "date": "××/04/2022",
+   "master": "hitmewithyourbethshot",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/1124541/",
+   "nftDate": "26/09/2022",
+   "nftForever": false
+  },
+  {
+   "show": "Moulin Rouge! The Musical",
+   "tour": "Broadway",
+   "date": "××/02/2022",
+   "master": "emotionshaveanecho",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/1126293/",
+   "nftDate": "02/12/2022",
+   "nftForever": false
+  },
+  {
+   "show": "Moulin Rouge! The Musical",
+   "tour": "Broadway",
+   "date": "13/04/2022",
+   "master": "thedancingkodak",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/1125576/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Moulin Rouge! The Musical",
+   "tour": "Broadway",
+   "date": "××/04/2022",
+   "master": "TheatreCouple14",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/1124601/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Moulin Rouge! The Musical",
+   "tour": "Broadway",
+   "date": "08/05/2022",
+   "master": "thedancingkodak",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/1125247/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Moulin Rouge! The Musical",
+   "tour": "Broadway",
+   "date": "19/01/2022",
+   "master": "shesmydoctor",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/1121424/",
+   "nftDate": "08/06/2022",
+   "nftForever": false
+  },
+  {
+   "show": "Moulin Rouge! The Musical",
+   "tour": "Broadway",
+   "date": "04/12/2021",
+   "master": "TheatreCouple14",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/1117927/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Moulin Rouge! The Musical",
+   "tour": "Broadway",
+   "date": "××/04/2022 (6)",
+   "master": "StarCuffedJeans",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/1142458/",
+   "nftDate": "01/11/2023",
+   "nftForever": false
+  },
+  {
+   "show": "Moulin Rouge! The Musical",
+   "tour": "Broadway",
+   "date": "××/01/2022 (1)",
+   "master": "diamondsareforever",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/1143391/",
+   "nftDate": "01/11/2022",
+   "nftForever": false
+  },
+  {
+   "show": "My Fair Lady",
+   "tour": "Fourth Broadway Revival",
+   "date": "××/01/2019",
+   "master": "NYCG8R",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/15252/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Next to Normal",
+   "tour": "Pre-Broadway / Arena Stage",
+   "date": "20/12/2008",
+   "master": "SunsetBlvd79",
+   "city": "Washington, DC",
+   "link": "https://encora.it/recordings/5345/",
+   "nftDate": "15/03/2019",
+   "nftForever": false
+  },
+  {
+   "show": "Next to Normal",
+   "tour": "Broadway",
+   "date": "04/04/2009",
+   "master": "itsux2bme2005",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/362/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Next to Normal",
+   "tour": "Broadway",
+   "date": "28/03/2009",
+   "master": "burntplain",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/363/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Next to Normal",
+   "tour": "Off-Broadway",
+   "date": "11/02/2008",
+   "master": "broadwayspunk",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/14706/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Next to Normal",
+   "tour": "Off-Broadway",
+   "date": "20/02/2008",
+   "master": "russellfan123",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/14707/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Next to Normal",
+   "tour": "Off-Broadway",
+   "date": "××/01/2008",
+   "master": "Unknown",
+   "city": "",
+   "link": "https://encora.it/recordings/2042836/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "The Phantom of the Opera (Andrew Lloyd Webber)",
+   "tour": "Third US National Tour (Music Box)",
+   "date": "09/08/2010",
+   "master": "",
+   "city": "Cleveland, OH",
+   "link": "https://encora.it/recordings/1005218/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "The Phantom of the Opera (Andrew Lloyd Webber)",
+   "tour": "Third US National Tour (Music Box)",
+   "date": "19/08/2010",
+   "master": "Artistkae",
+   "city": "Cleveland, OH",
+   "link": "https://encora.it/recordings/30207/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "The Pirate Queen",
+   "tour": "Broadway",
+   "date": "13/04/2007",
+   "master": "SunsetBlvd79",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/495/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "The Pirate Queen",
+   "tour": "Broadway",
+   "date": "11/04/2007",
+   "master": "Unknown",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/21492/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "The Pirate Queen",
+   "tour": "Broadway",
+   "date": "24/03/2007",
+   "master": "Pigerty",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2652/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "The Pirate Queen",
+   "tour": "Pre-Broadway / Chicago",
+   "date": "11/10/2006",
+   "master": "Unknown",
+   "city": "Chicago, IL",
+   "link": "https://encora.it/recordings/2653/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "The Pirate Queen",
+   "tour": "Pre-Broadway / Chicago",
+   "date": "08/10/2006",
+   "master": "Unknown",
+   "city": "Chicago, IL",
+   "link": "https://encora.it/recordings/2654/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "The Pirate Queen",
+   "tour": "Pre-Broadway / Chicago",
+   "date": "2006",
+   "master": "",
+   "city": "Chicago, IL",
+   "link": "https://encora.it/recordings/31166/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "The Pirate Queen",
+   "tour": "Broadway",
+   "date": "17/06/2007",
+   "master": "Unknown",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2011224/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Promises, Promises",
+   "tour": "Transport Group Concert",
+   "date": "25/06/2018",
+   "master": "Unknown",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/1139094/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Rasputin (Ďurovčík/Štrasser/Leško)",
+   "tour": "Bratislava, Slovakia",
+   "date": "05/10/2018",
+   "master": "",
+   "city": "Bratislava, Slovakia",
+   "link": "https://encora.it/recordings/1138560/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Red",
+   "tour": "Broadway",
+   "date": "21/03/2010",
+   "master": "Unknown",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/16495/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "RENT",
+   "tour": "Prague, Czech Republic",
+   "date": "××/08/2013",
+   "master": "",
+   "city": "Prague, Czechia",
+   "link": "https://encora.it/recordings/1120448/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "RENT",
+   "tour": "Collins Tour (Non-Eq)",
+   "date": "03/07/2004",
+   "master": "Unknown",
+   "city": "Charlotte, NC",
+   "link": "https://encora.it/recordings/2035458/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Richard II",
+   "tour": "Off-West End (Bridge Theatre)",
+   "date": "27/02/2025",
+   "master": "bikinibottomday",
+   "city": "London, United Kingdom",
+   "link": "https://encora.it/recordings/2011722/",
+   "nftDate": "17/09/2025",
+   "nftForever": false
+  },
+  {
+   "show": "The Rocky Horror Show",
+   "tour": "Sixth European Tour",
+   "date": "23/11/2017",
+   "master": "Unknown",
+   "city": "",
+   "link": "https://encora.it/recordings/1112539/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Snow White (Disney)",
+   "tour": "Snow White - An Enchanting Musical",
+   "date": "××/02/2004",
+   "master": "",
+   "city": "Los Angeles, CA",
+   "link": "https://encora.it/recordings/2007777/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "South Pacific",
+   "tour": "Carnegie Hall",
+   "date": "09/06/2005",
+   "master": "",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/34564/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Stephanie J. Block in Concert",
+   "tour": "Birdland Jazz (xoxoXmas)",
+   "date": "30/11/2009",
+   "master": "SJ Bernly",
+   "city": "",
+   "link": "https://encora.it/recordings/1120732/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Stephanie J. Block in Concert",
+   "tour": "Live from Lincoln Center",
+   "date": "22/12/2017",
+   "master": "",
+   "city": "",
+   "link": "https://encora.it/recordings/2005233/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Superhero",
+   "tour": "Off-Broadway",
+   "date": "19/03/2019",
+   "master": "Unknown",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/25317/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Sweeney Todd: The Demon Barber of Fleet Street",
+   "tour": "Third Broadway Revival",
+   "date": "××/03/2023",
+   "master": "StarCuffedJeans",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/1143623/",
+   "nftDate": "01/12/2023",
+   "nftForever": false
+  },
+  {
+   "show": "Sweeney Todd: The Demon Barber of Fleet Street",
+   "tour": "Third Broadway Revival",
+   "date": "20/03/2024",
+   "master": "angelofmusicishere",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/1157025/",
+   "nftDate": "20/03/2025",
+   "nftForever": false
+  },
+  {
+   "show": "Sweeney Todd: The Demon Barber of Fleet Street",
+   "tour": "Third Broadway Revival",
+   "date": "28/02/2024",
+   "master": "angelofmusicishere",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/1155797/",
+   "nftDate": "28/02/2025",
+   "nftForever": false
+  },
+  {
+   "show": "Sweeney Todd: The Demon Barber of Fleet Street",
+   "tour": "Third Broadway Revival",
+   "date": "04/04/2024",
+   "master": "Unknown",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2038596/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Sweeney Todd: The Demon Barber of Fleet Street",
+   "tour": "Third Broadway Revival",
+   "date": "14/02/2024",
+   "master": "angelofmusicishere",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/1155028/",
+   "nftDate": "14/02/2025",
+   "nftForever": false
+  },
+  {
+   "show": "Sweeney Todd: The Demon Barber of Fleet Street",
+   "tour": "Third Broadway Revival",
+   "date": "04/04/2024",
+   "master": "angelofmusicishere",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/1157026/",
+   "nftDate": "04/04/2025",
+   "nftForever": false
+  },
+  {
+   "show": "Sweeney Todd: The Demon Barber of Fleet Street",
+   "tour": "Third Broadway Revival",
+   "date": "05/05/2024",
+   "master": "AwkwardJewishTheatreNerd",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2000039/",
+   "nftDate": "24/06/2029",
+   "nftForever": false
+  },
+  {
+   "show": "Sweeney Todd: The Demon Barber of Fleet Street",
+   "tour": "Third Broadway Revival",
+   "date": "09/02/2024",
+   "master": "angelofmusicishere",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/1154860/",
+   "nftDate": "09/02/2025",
+   "nftForever": false
+  },
+  {
+   "show": "Sweeney Todd: The Demon Barber of Fleet Street",
+   "tour": "Third Broadway Revival",
+   "date": "30/03/2024",
+   "master": "shesmydoctor",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2001573/",
+   "nftDate": "08/09/2024",
+   "nftForever": false
+  },
+  {
+   "show": "Sweeney Todd: The Demon Barber of Fleet Street",
+   "tour": "Third Broadway Revival",
+   "date": "××/03/2024",
+   "master": "AwkwardJewishTheatreNerd",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2003990/",
+   "nftDate": "24/04/2029",
+   "nftForever": false
+  },
+  {
+   "show": "Sweeney Todd: The Demon Barber of Fleet Street",
+   "tour": "Third Broadway Revival",
+   "date": "××/03/2024",
+   "master": "juniper47",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2004688/",
+   "nftDate": "28/05/2025",
+   "nftForever": false
+  },
+  {
+   "show": "Sweeney Todd: The Demon Barber of Fleet Street",
+   "tour": "Third Broadway Revival",
+   "date": "××/02/2024 (1)",
+   "master": "StarCuffedJeans",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2012848/",
+   "nftDate": "01/11/2025",
+   "nftForever": false
+  },
+  {
+   "show": "Sweeney Todd: The Demon Barber of Fleet Street",
+   "tour": "Third Broadway Revival",
+   "date": "××/03/2024",
+   "master": "StarCuffedJeans",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/2012849/",
+   "nftDate": "01/11/2025",
+   "nftForever": false
+  },
+  {
+   "show": "Tanz der Vampire",
+   "tour": "Nitra, Slovakia",
+   "date": "××/05/2011 (1)",
+   "master": "",
+   "city": "Nitra, Slovakia",
+   "link": "https://encora.it/recordings/1003124/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "They're Playing Our Song",
+   "tour": "Reprise Theatre Company",
+   "date": "02/10/2010",
+   "master": "SJ Bernly",
+   "city": "Los Angeles, CA",
+   "link": "https://encora.it/recordings/12861/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "tick, tick...BOOM!",
+   "tour": "Prague",
+   "date": "2018",
+   "master": "",
+   "city": "Prague, Czechia",
+   "link": "https://encora.it/recordings/1118037/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Tři Mušketýři (Michal David)",
+   "tour": "Prague, Czech Republic",
+   "date": "2004",
+   "master": "",
+   "city": "",
+   "link": "https://encora.it/recordings/1133890/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Wicked",
+   "tour": "Broadway",
+   "date": "08/03/2009",
+   "master": "SJ Bernly",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/352/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Wicked",
+   "tour": "Chicago",
+   "date": "25/01/2009",
+   "master": "SunsetBlvd79",
+   "city": "Chicago, IL",
+   "link": "https://encora.it/recordings/26/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Wicked",
+   "tour": "Chicago",
+   "date": "01/06/2008",
+   "master": "SunsetBlvd79",
+   "city": "Chicago, IL",
+   "link": "https://encora.it/recordings/7475/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Wicked",
+   "tour": "Broadway",
+   "date": "05/08/2008",
+   "master": "broadwayspunk",
+   "city": "New York, NY",
+   "link": "https://encora.it/recordings/7/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Wicked",
+   "tour": "Chicago",
+   "date": "13/12/2006",
+   "master": "SunsetBlvd79",
+   "city": "Chicago, IL",
+   "link": "https://encora.it/recordings/2561/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Wicked",
+   "tour": "Prague (Non-Replica)",
+   "date": "2019 (2)",
+   "master": "Unknown",
+   "city": "Prague, Czechia",
+   "link": "https://encora.it/recordings/2028797/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Wicked",
+   "tour": "Prague (Non-Replica)",
+   "date": "23/04/2019",
+   "master": "",
+   "city": "Prague, Czechia",
+   "link": "https://encora.it/recordings/2028795/",
+   "nftDate": "",
+   "nftForever": false
+  },
+  {
+   "show": "Wicked",
+   "tour": "Prague (Non-Replica)",
+   "date": "2019 (1)",
+   "master": "Unknown",
+   "city": "Prague, Czechia",
+   "link": "https://encora.it/recordings/2028796/",
+   "nftDate": "",
+   "nftForever": false
+  }
+ ],
  "recordings": []
 }
