@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T12:36:14",
+ "generated": "2026-12-31T12:41:16",
  "lastUpdated": "31/12/2026",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -1966,5 +1966,34 @@
    "nftForever": false
   }
  ],
- "recordings": []
+ "recordings": [
+  {
+   "id": "1",
+   "category": "play",
+   "title": "1984 (Icke)",
+   "tour": "Broadway",
+   "date": "01/07/2017",
+   "matinee": "",
+   "master": "SunsetBlvd79",
+   "cast": "Reed Birney (O'Brien), Michael Potts (Charrington), Olivia Wilde (Julia), Wayne Duvall (Parsons), Tom Sturridge (Winston), Nick Mills (Syme), Cara Seymour (Mrs. Parsons), Carl Hendrick Louis (Martin), Max Baker (Emmanuel Goldstein), Richard Gallagher (Thought Criminal), Sami Bray (Child)",
+   "notes": "Excellent HD capture of George Orwell's iconic novel. This controversial and graphic Big Brother play had multiple people leaving their seats. A",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "VOB + Smalls",
+   "size": "2.58 GB",
+   "formatFull": "VOB + Smalls – 2.58 GB",
+   "venue": "Hudson Theatre",
+   "city": "New York, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/1380",
+   "copyText": "1984 (Icke) – Broadway – 01/07/2017 – SunsetBlvd79 – https://encora.it/recordings/1380",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20170701.000001
+  }
+ ]
 }
