@@ -698,8 +698,8 @@ async function fetchWantsList() {
 
                 const nftDate = parseFlexibleDate(w.nftDate || '');
                 const isFuture = !!nftDate && nftDate.getTime() > today.getTime();
-                const highlightRed = !!w.nftForever || isFuture;
-                const isNft = !!w.nftForever || !!w.nftDate;
+                // red only while the recording is really NFT: forever, or the NFT date is still ahead
+                const isNft = !!w.nftForever || isFuture;
 
                 const link = w.link
                     ? `<a href="${escapeHtml(w.link)}" target="_blank" rel="noopener">${escapeHtml(w.city || 'Encora')}</a>`
@@ -716,12 +716,7 @@ async function fetchWantsList() {
                     ? `<strong>${escapeHtml(w.show)}</strong> – ${parts.join(' – ')}`
                     : `<strong>${escapeHtml(w.show)}</strong>`;
 
-                const classes = [
-                    isNft ? 'wants-sheet-nft' : '',
-                    highlightRed ? 'wants-sheet-nftf-highlight' : ''
-                ].filter(Boolean).join(' ');
-
-                return `<li${classes ? ` class="${classes}"` : ''}>${line}</li>`;
+                return `<li${isNft ? ' class="wants-sheet-nft"' : ''}>${line}</li>`;
             })
             .join('');
 
