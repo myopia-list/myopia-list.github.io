@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T00:46:29",
+ "generated": "2027-01-02T00:47:01",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -2052,6 +2052,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20090411.000003
+  },
+  {
+   "id": "4",
+   "category": "musical",
+   "title": "9 to 5: The Musical",
+   "tour": "Broadway",
+   "date": "06/09/2009",
+   "matinee": "",
+   "master": "juniper47",
+   "cast": "Allison Janney (Violet Newstead), Megan Hilty (Doralee Rhodes), Stephanie J. Block (Judy Bernly), Kathy Fitzgerald (Roz Keith), Marc Kudisch (Franklin Hart Jr.), Andy Karl (Joe), Charlie Pollock (Dwayne), Van Hughes (Josh), Daniel Cooney (Dick), Ioana Alfonso (Maria), Jill Abramovitz (Kathy), Lisa Howard (Missy), Jeremy Davis (Bob Enright), Michael X. Martin (Tinsworthy), Karen Murphy (Margaret), Maia Nkenge Wilson (Anita), Tory Ross (Daphne), Justin Bohon (Ensemble), Paul Castree (Ensemble), Autumn Guzzardi (Ensemble), Spencer Liff (Ensemble), Michael Mindlin (Ensemble), Jessica Lea Patty (Ensemble), Herman Payne (Ensemble), Wayne Schroder (Ensemble), Brandi Wooten (Ensemble)",
+   "notes": "Final performance! Filmed in 16:9 widescreen. Few obstructions, only in the wide-shots when there are two heads on either side of the frame, but filmer does his/her best to shoot around them. External audio fed into video from MD recorder, so audio is very clear. A mix of close-ups and wider shots when multiple people were on stage to see their interactions. This was a gut-wrenchingly sad performance. Most of the cast members were in tears at some point or another during the show. In particular, Stephanie was sobbing through I Just Might and Allison started sobbing at the end of One of the Boys. A few minor ad-libs and mishaps. One being when Allison pulled out a tape measure during the urinals bit of One of the Boys. The cast was sad but they were clearly trying to have the times of their lives and go out with a bang. And they fed off the audience energy, which was insane and very supportive.",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "VOB + Smalls",
+   "size": "4.33 GB",
+   "formatFull": "VOB + Smalls – 4.33 GB",
+   "venue": "Marquis Theatre",
+   "city": "New York, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/372",
+   "copyText": "9 to 5: The Musical – Broadway – 06/09/2009 – juniper47 – https://encora.it/recordings/372",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20090906.000004
   }
  ]
 }
