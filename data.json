@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T00:51:56",
+ "generated": "2027-01-02T00:52:31",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -2192,6 +2192,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20160827.000008
+  },
+  {
+   "id": "9",
+   "category": "concert",
+   "title": "Aaron Tveit in Concert",
+   "tour": "Aaron Tveit: Live at Wolf Trap",
+   "date": "27/01/2018",
+   "matinee": "",
+   "master": "morelikeitsmiserable",
+   "cast": "Aaron Tveit (Performer)",
+   "notes": "Compilation of videos shot vertically. Not the best quality, tried as best as possible to counteract the over exposure. View from the back of the orchestra, some heads are visible but Aaron is visible most of the time. Some weird cut offs and wasn't able to capture the whole thing, but there are a few full length songs (Maria, Being Alive, Sandy/Heart and Soul).",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "MP4",
+   "size": "1.12 GB",
+   "formatFull": "MP4 – 1.12 GB",
+   "venue": "",
+   "city": "Washington, United States",
+   "mediaType": "Video",
+   "amountRecorded": "Partial Recording",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/2004303",
+   "copyText": "Aaron Tveit in Concert – Aaron Tveit: Live at Wolf Trap – 27/01/2018 – morelikeitsmiserable – https://encora.it/recordings/2004303",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20180127.000009
   }
  ]
 }
