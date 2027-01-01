@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T00:52:31",
+ "generated": "2027-01-02T00:53:10",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -2220,6 +2220,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20180127.000009
+  },
+  {
+   "id": "10",
+   "category": "concert",
+   "title": "Aaron Tveit in Concert",
+   "tour": "Kean University",
+   "date": "12/11/2022",
+   "matinee": "",
+   "master": "wfmtrades",
+   "cast": "Aaron Tveit (Performer)",
+   "notes": "Aarons solo show at Kean! Lots of people, including myself were sick during this performance and a lot of sneezes, coughs, and sniffles can be heard.<br><br>To be gifted freely!",
+   "giftStatus": "Gift On Request",
+   "type": "Bootleg",
+   "format": "M4A",
+   "size": "30.4 MB",
+   "formatFull": "M4A – 30.4 MB",
+   "venue": "Enlow Recital Hall",
+   "city": "Hillside, United States",
+   "mediaType": "Audio",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/1151287",
+   "copyText": "Aaron Tveit in Concert – Kean University – 12/11/2022 – wfmtrades – https://encora.it/recordings/1151287",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "Untracked",
+   "sortKey": 20221112.00001
   }
  ]
 }
