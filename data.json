@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T00:53:10",
+ "generated": "2027-01-02T00:53:53",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -2248,6 +2248,34 @@
    "language": "English",
    "extraInfo": "Untracked",
    "sortKey": 20221112.00001
+  },
+  {
+   "id": "11",
+   "category": "concert",
+   "title": "Aaron Tveit in Concert",
+   "tour": "Webster Hall",
+   "date": "29/05/2019",
+   "matinee": "",
+   "master": "rayray10",
+   "cast": "Aaron Tveit (Performer)",
+   "notes": "Originally shared on YouTube. Ripped at the highest quality (1080p). This was Aaron's last concert before Moulin Rouge started previews. The filmer was in the front row, so you're kind of looking up at Aaron and the stage. Songs include: Where the Streets Have No Name, Something Just Like This, Somebody Else, Use Somebody, Young Bloods, Tell Me You Love Me, Girl Crush, As Long As You Love Me, Alone, Find Your Love/Hold On, We're Going Home/ Hotline Bling/Love on the Brain Mashup, With or Without You, Your Song, Empty Space.",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "MP4",
+   "size": "1.39 GB",
+   "formatFull": "MP4 – 1.39 GB",
+   "venue": "Webster Hall",
+   "city": "New York, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/1145382",
+   "copyText": "Aaron Tveit in Concert – Webster Hall – 29/05/2019 – rayray10 – https://encora.it/recordings/1145382",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20190529.000011
   }
  ]
 }
