@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T00:47:01",
+ "generated": "2027-01-02T00:47:59",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -2080,6 +2080,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20090906.000004
+  },
+  {
+   "id": "5",
+   "category": "concert",
+   "title": "Aaron Tveit in Concert",
+   "tour": "Mayo Performing Arts Center (MPAC)",
+   "date": "12/09/2025",
+   "matinee": "",
+   "master": "rockclimbinggeek",
+   "cast": "Aaron Tveit (Performer)",
+   "notes": "Recorded from the balcony<br>For trade through master only until October 13, 2025<br><br>Previous NFT Date: October 13, 2025",
+   "giftStatus": "Never Gift",
+   "type": "Bootleg",
+   "format": "M4A",
+   "size": "32.4 MB",
+   "formatFull": "M4A – 32.4 MB",
+   "venue": "Mayo Performing Arts Center",
+   "city": "Morristown, United States",
+   "mediaType": "Audio",
+   "amountRecorded": "",
+   "nftDate": "13/10/2025",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/2020588",
+   "copyText": "Aaron Tveit in Concert – Mayo Performing Arts Center (MPAC) – 12/09/2025 – rockclimbinggeek – https://encora.it/recordings/2020588",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "Untracked",
+   "sortKey": 20250912.000005
   }
  ]
 }
