@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T00:47:59",
+ "generated": "2027-01-02T00:49:57",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -2108,6 +2108,34 @@
    "language": "English",
    "extraInfo": "Untracked",
    "sortKey": 20250912.000005
+  },
+  {
+   "id": "6",
+   "category": "concert",
+   "title": "Aaron Tveit in Concert",
+   "tour": "Luhrs Center",
+   "date": "19/07/2025",
+   "matinee": "",
+   "master": "rockclimbinggeek",
+   "cast": "Aaron Tveit (Performer)",
+   "notes": "NFT except through master until August 19, 2025<br><br>Previous NFT Date: August 19, 2025",
+   "giftStatus": "Never Gift",
+   "type": "Bootleg",
+   "format": "M4A",
+   "size": "36.2 MB",
+   "formatFull": "M4A – 36.2 MB",
+   "venue": "Luhrs Center",
+   "city": "Shippensburg, United States",
+   "mediaType": "Audio",
+   "amountRecorded": "",
+   "nftDate": "19/08/2025",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/2017606",
+   "copyText": "Aaron Tveit in Concert – Luhrs Center – 19/07/2025 – rockclimbinggeek – https://encora.it/recordings/2017606",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "Untracked",
+   "sortKey": 20250719.000006
   }
  ]
 }
