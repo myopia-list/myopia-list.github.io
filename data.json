@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T00:51:17",
+ "generated": "2027-01-02T00:51:56",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -2164,6 +2164,34 @@
    "language": "English",
    "extraInfo": "Untracked",
    "sortKey": 20250419.000007
+  },
+  {
+   "id": "8",
+   "category": "concert",
+   "title": "Aaron Tveit in Concert",
+   "tour": "House of Blues",
+   "date": "27/08/2016",
+   "matinee": "",
+   "master": "ren598",
+   "cast": "Aaron Tveit (Performer)",
+   "notes": "Originally posted on and ripped from YouTube.",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "MP4",
+   "size": "1.39 GB",
+   "formatFull": "MP4 – 1.39 GB",
+   "venue": "House of Blues",
+   "city": "Boston, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/2009806",
+   "copyText": "Aaron Tveit in Concert – House of Blues – 27/08/2016 – ren598 – https://encora.it/recordings/2009806",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20160827.000008
   }
  ]
 }
