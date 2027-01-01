@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T00:49:57",
+ "generated": "2027-01-02T00:51:17",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -2136,6 +2136,34 @@
    "language": "English",
    "extraInfo": "Untracked",
    "sortKey": 20250719.000006
+  },
+  {
+   "id": "7",
+   "category": "concert",
+   "title": "Aaron Tveit in Concert",
+   "tour": "Live at the London Palladium",
+   "date": "19/04/2025",
+   "matinee": "",
+   "master": "Svenbutterheathers",
+   "cast": "Aaron Tveit (Performer)",
+   "notes": "including two MP4 clips",
+   "giftStatus": "Never Gift",
+   "type": "Bootleg",
+   "format": "M4A",
+   "size": "35.1 MB",
+   "formatFull": "M4A – 35.1 MB",
+   "venue": "London Palladium",
+   "city": "London, United Kingdom",
+   "mediaType": "Audio",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/2012983",
+   "copyText": "Aaron Tveit in Concert – Live at the London Palladium – 19/04/2025 – Svenbutterheathers – https://encora.it/recordings/2012983",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "Untracked",
+   "sortKey": 20250419.000007
   }
  ]
 }
