@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-01T23:31:03",
- "lastUpdated": "01/01/2027",
+ "generated": "2027-01-02T00:00:33",
+ "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
   "headerNotice": "Closed to trades unless initiated by me, but feel free to DM for rarer recordings with very few owners :)",
@@ -1994,6 +1994,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20170701.000001
+  },
+  {
+   "id": "2",
+   "category": "musical",
+   "title": "The 25th Annual Putnam County Spelling Bee",
+   "tour": "Off-Broadway Revival",
+   "date": "00/12/2025",
+   "matinee": "",
+   "master": "The Riddle",
+   "cast": "Lilli Cooper (Rona Lisa Peretti), Jasmine Rogers (Olive Ostrovsky), Kevin McHale (William Barfée), Autumn Best (Logainne Schwartzandgrubenierre), Matt Manuel (Mitch Mahoney), Justin Cooley (Leaf Coneybear), Leana Rae Concepcion (Marcy Park), Philippe Arroyo (Chip Tolentino), Jason Kravits (Douglas Panch), Michael Urie (g/p Guest Speller)",
+   "notes": "Good 4k capture of this fun show! Shot in a mix of mediums, wides, and closeups, with some more wide shots to emphasize the ensemble nature of the piece. Starts slightly after Lilli's entrance, with the first thirty seconds of video blacked out, and another blackout about 10 minutes in, when the audience was asked to stand up. Shot over the mezzanine ledge to the best of my ability, but it appears in most wide shots. Some shakiness from readjusting the frame every so often to ensure the ledge's presence was minimal, and actor's feet can be blocked off by it, but most mediums and closeups are not affected. I was sitting next to perhaps the loudest laugher in the entire world, apologies about that. Includes bows.<br><br>Previous NFT Date: July 1, 2026",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "MP4",
+   "size": "8.26 GB",
+   "formatFull": "MP4 – 8.26 GB",
+   "venue": "New World Stages - Stage 3",
+   "city": "New York, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/2026632",
+   "copyText": "The 25th Annual Putnam County Spelling Bee – Off-Broadway Revival – 00/12/2025 – The Riddle – https://encora.it/recordings/2026632",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20251200.000002
   }
  ]
 }
