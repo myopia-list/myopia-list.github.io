@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T00:57:19",
+ "generated": "2027-01-02T00:59:07",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -2304,6 +2304,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20231231.000012
+  },
+  {
+   "id": "13",
+   "category": "concert",
+   "title": "Aaron Tveit in Concert",
+   "tour": "The Soraya - Cal State Northridge with the Pacific Jazz Orchestra",
+   "date": "11/05/2024",
+   "matinee": "",
+   "master": "Unknown",
+   "cast": "Aaron Tveit (Performer)",
+   "notes": "Lots of applause and screaming, especially during both Roxannes, but overall a great audio from this concert. Tracked and untracked files included.",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "M4A",
+   "size": "156 MB",
+   "formatFull": "M4A – 156 MB; MP3 – 91 MB",
+   "venue": "The Soraya",
+   "city": "Northridge, United States",
+   "mediaType": "Audio",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/2000062",
+   "copyText": "Aaron Tveit in Concert – The Soraya - Cal State Northridge with the Pacific Jazz Orchestra – 11/05/2024 – Unknown – https://encora.it/recordings/2000062",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "Tracked and untracked files",
+   "sortKey": 20240511.000013
   }
  ]
 }
