@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T14:22:01",
+ "generated": "2027-01-02T14:22:21",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -3534,6 +3534,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20240916.000055
+  },
+  {
+   "id": "56",
+   "category": "musical",
+   "title": "Cabaret",
+   "tour": "Fifth West End Revival",
+   "date": "00/07/2023",
+   "matinee": "",
+   "master": "Lasagna",
+   "cast": "Mason Alexander Park (Emcee), Maude Apatow (Sally Bowles), Adam Taylor (u/s Clifford Bradshaw), Beverley Klein (Fräulein Schneider), Teddy Kempner (Herr Schultz), Danny Mahoney (Ernst Ludwig), Sally Frith (u/s Fräulein Kost), Ela Lisondra (s/w Frenchie), Toby Turpin (s/w Bobby), Laura Delany (s/w Helga)",
+   "notes": "Good capture of Mason and Maude! Shot around the World’s Most Annoying Head. This person would not keep still and to be told repeatedly to put their phone away meaning this video isn’t as close or centred as I would’ve liked, but thankfully they left in the party scene and never came back!<br>Previous NFT Date: December 29, 2023",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "MP4",
+   "size": "9.98 GB",
+   "formatFull": "MP4 – 9.98 GB",
+   "venue": "Kit Kat Club at the Playhouse",
+   "city": "London, United Kingdom",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/1145865",
+   "copyText": "Cabaret – Fifth West End Revival – 00/07/2023 – Lasagna – https://encora.it/recordings/1145865",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20230700.000056
   }
  ]
 }
