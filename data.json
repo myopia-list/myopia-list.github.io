@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T01:38:35",
+ "generated": "2027-01-02T01:39:02",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -2900,6 +2900,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20250200.000033
+  },
+  {
+   "id": "34",
+   "category": "musical",
+   "title": "Anything Goes",
+   "tour": "Second Broadway Revival",
+   "date": "19/11/2011",
+   "matinee": "",
+   "master": "SunsetBlvd79",
+   "cast": "Stephanie J. Block (t/r Reno Sweeney), Colin Donnell (Billy Crocker), Joel Grey (Moonface Martin), Erin Mackey (Hope Harcourt), John McMartin (Elisha J. Whitney), Kelly Bishop (Mrs. Evangeline Harcourt), Adam Godley (Lord Evelyn Oakleigh), Jessica Stone (Erma)",
+   "notes": "T/W: This video contains a PETA advertisement at the beginning, which contains graphic images and may be distressing.  This was included by the master on release.<br><br>Stephanie makes a remarkable Reno with such a voice and quite different from Sutton. Everything is nicely captured here and includes the new replacements Erin and Jessica. The last four minutes, which is the end of the wedding, are audio only. A",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "VOB + Smalls",
+   "size": "4.28 GB",
+   "formatFull": "VOB + Smalls – 4.28 GB",
+   "venue": "Stephen Sondheim Theatre",
+   "city": "New York, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/1379",
+   "copyText": "Anything Goes – Second Broadway Revival – 19/11/2011 – SunsetBlvd79 – https://encora.it/recordings/1379",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20111119.000034
   }
  ]
 }
