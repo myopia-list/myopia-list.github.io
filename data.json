@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T01:45:13",
+ "generated": "2027-01-02T01:45:48",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -3276,6 +3276,38 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20110307.000046
+  },
+  {
+   "id": "47",
+   "category": "musical",
+   "title": "The Book of Mormon",
+   "tour": "Chicago",
+   "date": "23/12/2012",
+   "matinee": "",
+   "master": "SunsetBlvd79",
+   "cast": "Nic Rouleau (Elder Price), Ben Platt (Elder Cunningham), Syesha Mercado (Nabulungi), Pierce Cassedy (Elder McKinley), James Vincent Meredith (Mafala Hatimbi), David Aron Damane (General), Christopher Shyer (Mission President/Joseph Smith/Price's Father/Mission Training Center Voice)",
+   "notes": "Beautiful HD capture of the Chicago cast. I cannot say enough wonderful things about this company! They really are rock solid and give terrific performances! Nic and Ben are really sensational and have great chemistry. A+",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "VOB + Smalls",
+   "size": "8.08 GB",
+   "formatFull": "VOB + Smalls – 8.08 GB",
+   "venue": "Bank of America Theatre",
+   "city": "Chicago, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/31060",
+   "copyText": "The Book of Mormon – Chicago – 23/12/2012 – SunsetBlvd79 – https://encora.it/recordings/31060",
+   "subtitleLangs": [
+    "EN",
+    "FR",
+    "PT"
+   ],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20121223.000047
   }
  ]
 }
