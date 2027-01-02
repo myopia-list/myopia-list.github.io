@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T01:44:49",
+ "generated": "2027-01-02T01:45:13",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -3248,6 +3248,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20111109.000045
+  },
+  {
+   "id": "46",
+   "category": "musical",
+   "title": "The Book of Mormon",
+   "tour": "Broadway",
+   "date": "07/03/2011",
+   "matinee": "",
+   "master": "SunsetBlvd79",
+   "cast": "Andrew Rannells (Elder Price), Josh Gad (Elder Cunningham), Nikki M. James (Nabulungi), Rory O'Malley (Elder McKinley), Michael Potts (Mafala Hatimbi), Brian Tyree Henry (General), Lewis Cleale (Mission President)",
+   "notes": "A nice capture of this hilarious original show. A very solid and funny cast. Nikki does a fantastic job acting and vocally. On wide shots there can be heads on the sides, but nothing that really obstructs the action. During Broadway previews, less than a month before the official premiere. So there are differences from the Cast Recording. Very nice video of the show however a bar can be visible in wide shots but it doesnt interfere with anything.<br><br>T/W: This video contains a PETA advertisement at the beginning, which contains graphic images and may be distressing.  This was included by the master on release.<br><br>Listed as either March 7 or March 11 due to a labeling error by the master. The DVD menu shows the capture date as March 11 while the poster at the beginning says March 7.",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "VOB + Smalls",
+   "size": "4.28 GB",
+   "formatFull": "VOB + Smalls – 4.28 GB",
+   "venue": "Eugene O'Neill Theatre",
+   "city": "New York, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/282",
+   "copyText": "The Book of Mormon – Broadway – 07/03/2011 – SunsetBlvd79 – https://encora.it/recordings/282",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20110307.000046
   }
  ]
 }
