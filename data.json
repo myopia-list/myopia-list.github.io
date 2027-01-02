@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T14:25:52",
+ "generated": "2027-01-02T14:26:16",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -3732,6 +3732,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20011113.000062
+  },
+  {
+   "id": "63",
+   "category": "musical",
+   "title": "Cabaret",
+   "tour": "Third Broadway Revival",
+   "date": "19/08/2014",
+   "matinee": "",
+   "master": "SJ Bernly",
+   "cast": "Alan Cumming (Emcee), Michelle Williams (Sally Bowles), Bill Heck (Clifford Bradshaw), Linda Emond (Fräulein Schneider), Danny Burstein (Herr Schultz), Benjamin Eakeley (u/s Ernst Ludwig), Kaleigh Cronin (u/s Fräulein Kost), Gayle Rankin (Fritzie), Andrea Goss (Frenchie/Gorilla), Caleb Damschroder (Max/Herman), Dylan Paul (Victor), Stacey Sipowicz (u/s Lulu), Leeds Hill (Bobby), Kelly Paredes (u/s Rosie), Kristin Olness (Helga), Evan D. Siegel (Hans/Rudy), Jessica Pariseau (Texas)",
+   "notes": "A fantastic capture of Alan and Michelle with a few understudies in the supporting roles. The production is spectacular, Michelle is ethereal, and Alan is stunning. This is a near perfect capture with no washout, no obstruction, and just one quick dropout in act one. It’s filmed in 16:9, with a mix of wides, mediums, and close-ups. The sound is excellent. Includes curtain call and playbill scans. Two DVDs.",
+   "giftStatus": "Never Gift",
+   "type": "Bootleg",
+   "format": "VOB + Smalls",
+   "size": "6.69 GB",
+   "formatFull": "VOB + Smalls – 6.69 GB",
+   "venue": "Studio 54",
+   "city": "New York, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/1054",
+   "copyText": "Cabaret – Third Broadway Revival – 19/08/2014 – SJ Bernly – https://encora.it/recordings/1054",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20140819.000063
   }
  ]
 }
