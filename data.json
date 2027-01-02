@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T14:59:59",
+ "generated": "2027-01-02T15:00:30",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -4414,6 +4414,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20240621.000086
+  },
+  {
+   "id": "87",
+   "category": "musical",
+   "title": "Cats",
+   "tour": "Broadway",
+   "date": "00/10/1994",
+   "matinee": "",
+   "master": "Unknown",
+   "cast": "Heidi Stallings (u/s Grizabella), Ken Prymus (Old Deuteronomy), Joel Briel (Gus/Bustopher Jones/Growltiger/Asparagus), Marlene Danielle (Bombalurina), Keith Bernardo (Munkustrap), David Hibbard (Rum Tum Tugger), Mercedes Perez (Demeter), Sara Henry (Cassandra), Eric Scott Kincaid (Skimbleshanks), Roger Kachel (Mungojerrie), Kristi Sperling (Rumpleteazer), Nina Hennessey (Jellylorum/Griddlebone), Carol Dilley (Jennyanydots), Lindsay Chambers (Mr. Mistoffelees), Jim T. Ruttman (Macavity), Angelo Fraboni (Alonzo), Levensky Smith (Tumblebrutus), Bethany Samuelson (Sillabub), Jacob Brent (Pouncival), James Hadley (Coricopat), Michelle Artigas (Tantomile), Nadine Isenegger (Victoria)",
+   "notes": "",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "MP3",
+   "size": "106 MB",
+   "formatFull": "MP3 – 106 MB",
+   "venue": "Winter Garden Theatre",
+   "city": "New York, United States",
+   "mediaType": "Audio",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/1124943",
+   "copyText": "Cats – Broadway – 00/10/1994 – Unknown – https://encora.it/recordings/1124943",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "Tracked",
+   "sortKey": 19941000.000087
   }
  ]
 }
