@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T02:04:47",
+ "generated": "2027-01-02T14:20:34",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -3420,6 +3420,34 @@
    "language": "English",
    "extraInfo": "Tracked and untracked files",
    "sortKey": 20170000.000051
+  },
+  {
+   "id": "52",
+   "category": "musical",
+   "title": "Bye Bye Birdie",
+   "tour": "Broadway Center Stage",
+   "date": "00/06/2024",
+   "matinee": "",
+   "master": "StarCuffedJeans",
+   "cast": "Christian Borle (Albert Peterson), Krysta Rodriguez (Rose Alvarez), Ephraim Sykes (Conrad Birdie), Ashlyn Maddox (Kim MacAfee), Caroline Aaron (Mae Peterson), Richard Kind (Harry MacAfee), Miguel Gil (Hugo Peabody), Jennifer Laura Thompson (Doris MacAfee)",
+   "notes": "Previous NFT Date: March 1, 2025",
+   "giftStatus": "Never Gift",
+   "type": "Bootleg",
+   "format": "MP4",
+   "size": "5.28 GB",
+   "formatFull": "MP4 – 5.28 GB",
+   "venue": "The Kennedy Center - Eisenhower Theater",
+   "city": "Washington, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/2004799",
+   "copyText": "Bye Bye Birdie – Broadway Center Stage – 00/06/2024 – StarCuffedJeans – https://encora.it/recordings/2004799",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20240600.000052
   }
  ]
 }

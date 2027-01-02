@@ -1018,14 +1018,6 @@ function createSection(items, expandGroups) {
                                 `
                                 : ''}
 
-                            ${isNFT
-                                ? `
-                                <span class="tag nft-tag" title="Available for trade from ${formatWebDate(item.nftDate)}">
-                                    ${item.nftDate ? `NFT till ${formatWebDate(item.nftDate)}` : 'NFT'}
-                                </span>
-                                `
-                                : ''}
-
                             ${item.amountRecorded
                                 ? `
                                 <span class="tag missing-tag">
@@ -1049,6 +1041,14 @@ function createSection(items, expandGroups) {
                                 >
                                     ${formatSubtitleLangs(item.subtitleLangs)}
                                 </button>
+                                `
+                                : ''}
+
+                            ${isNFT
+                                ? `
+                                <span class="tag nft-tag" title="Available for trade from ${formatWebDate(item.nftDate)}">
+                                    ${item.nftDate ? `NFT till ${formatWebDate(item.nftDate)}` : 'NFT'}
+                                </span>
                                 `
                                 : ''}
 
