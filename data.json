@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T15:00:52",
+ "generated": "2027-01-02T15:01:31",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -4470,6 +4470,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20250900.000088
+  },
+  {
+   "id": "89",
+   "category": "play",
+   "title": "Chainsaw Man: The Stage",
+   "tour": "Japan",
+   "date": "2023",
+   "matinee": "",
+   "master": "Pro-Shot",
+   "cast": "Naotake Tsuchiya (Denji), Mizuki Umetsu (Aki Hayakawa), Mahiru Coda (Power), Minami Tsukui (Himeno), Haruki Iwata (Kobeni Higashiyama), Kō Kanegae (Hirokazu Arai), Masashi Taniguchi (Kishibe), Masahide Tada (Chainsaw Man), Yutaka Nakasone (Chainsaw Man), Oreno Graffiti (Katana Man human), Shoma Yoshioka (Katana Man), Aya Hirano (Makima)",
+   "notes": "Stage adaptation of the Chainsaw Man manga series by Tatsuki Fujimoto.",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Pro-Shot",
+   "format": "MP4",
+   "size": "5.35 GB",
+   "formatFull": "MP4 – 5.35 GB",
+   "venue": "",
+   "city": "",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/2014691",
+   "copyText": "Chainsaw Man: The Stage – Japan – 2023 – Pro-Shot – https://encora.it/recordings/2014691",
+   "subtitleLangs": [],
+   "language": "Japanese",
+   "extraInfo": "Language – Japanese",
+   "sortKey": 20230000.000089
   }
  ]
 }
