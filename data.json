@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T14:59:04",
+ "generated": "2027-01-02T14:59:32",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -4356,6 +4356,36 @@
    "language": "Czech",
    "extraInfo": "Language – Czech",
    "sortKey": 20130531.000084
+  },
+  {
+   "id": "85",
+   "category": "musical",
+   "title": "Cats",
+   "tour": "Off-Broadway (The Jellicle Ball)",
+   "date": "00/08/2024",
+   "matinee": "",
+   "master": "StarCuffedJeans",
+   "cast": "Chasity \"Tempress\" Moore (Grizabella), André De Shields (Old Deuteronomy), Junior LaBeija (Gus), Garnet Williams (Bombalurina), Dudney Joseph Jr. (Munkustrap), Sydney James Harcourt (Rum Tum Tugger), Bebe Nicole Simpson (Demeter), Emma Sofia (Cassandra/Skimbleshanks), Nora Schell (Bustopher Jones), Jonathan Burke (Mungojerrie), Dava Huesca (Rumpleteazer), Shereen Pimentel (Jellylorum), Xavier Reyes (Jennyanydots), Robert \"Silk\" Mason (Mr. Mistoffelees), Antwayn Hopper (Macavity), Primo Thee Ballerino (Tumblebrutus), Teddy Wilson Jr. (Sillabub), Kendall Grayson Stroud (Electra), Capital Kaos (Griddlebone), Baby Byrne (Victoria), Frank Viveros (Booth/Police Officer/Server), Tara Lashan Clinkscales (Booth/Police Officer/Server)",
+   "notes": "Previous NFT Date: March 1, 2025",
+   "giftStatus": "Never Gift",
+   "type": "Bootleg",
+   "format": "MP4",
+   "size": "5.82 GB",
+   "formatFull": "MP4 – 5.82 GB",
+   "venue": "Perelman Performing Arts Center",
+   "city": "New York, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/2004816",
+   "copyText": "Cats – Off-Broadway (The Jellicle Ball) – 00/08/2024 – StarCuffedJeans – https://encora.it/recordings/2004816",
+   "subtitleLangs": [
+    "EN"
+   ],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20240800.000085
   }
  ]
 }
