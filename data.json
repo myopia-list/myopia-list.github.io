@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T01:04:45",
+ "generated": "2027-01-02T01:05:07",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -2556,6 +2556,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20190116.000021
+  },
+  {
+   "id": "22",
+   "category": "concert",
+   "title": "Aaron Tveit in Concert",
+   "tour": "Aaron Tveit: Live at Wolf Trap",
+   "date": "22/01/2017",
+   "matinee": "",
+   "master": "rayray10",
+   "cast": "Aaron Tveit (Performer)",
+   "notes": "Vertical iPhone capture originially posted on YouTube in 1080p. Multiple rips exist.",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "MP4",
+   "size": "1.09 GB",
+   "formatFull": "MP4 – 1.09 GB",
+   "venue": "Wolf Trap National Park for the Performing Arts",
+   "city": "Vienna, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/1118950",
+   "copyText": "Aaron Tveit in Concert – Aaron Tveit: Live at Wolf Trap – 22/01/2017 – rayray10 – https://encora.it/recordings/1118950",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20170122.000022
   }
  ]
 }
