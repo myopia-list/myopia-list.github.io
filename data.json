@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T01:03:14",
+ "generated": "2027-01-02T01:03:56",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -2472,6 +2472,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20160611.000018
+  },
+  {
+   "id": "19",
+   "category": "concert",
+   "title": "Aaron Tveit in Concert",
+   "tour": "Royal Albert Hall 2026",
+   "date": "06/10/2026",
+   "matinee": "",
+   "master": "Thetimeisnear",
+   "cast": "Aaron Tveit (Performer), Ricky Rojas (Performer)",
+   "notes": "Trade only through master.<br>Recording close-up from the middle of the first row. This one-night only event features songs from Next to Normal, Moulin Rough, Les Mis and Sweeney Todd.",
+   "giftStatus": "Never Gift",
+   "type": "Bootleg",
+   "format": "MOV",
+   "size": "5.88 GB",
+   "formatFull": "MOV – 5.88 GB",
+   "venue": "Royal Albert Hall",
+   "city": "London, United Kingdom",
+   "mediaType": "Video",
+   "amountRecorded": "Partial Recording",
+   "nftDate": "",
+   "nftForever": true,
+   "encora": "https://encora.it/recordings/2043587",
+   "copyText": "Aaron Tveit in Concert – Royal Albert Hall 2026 – 06/10/2026 – Thetimeisnear – https://encora.it/recordings/2043587",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20261006.000019
   }
  ]
 }
