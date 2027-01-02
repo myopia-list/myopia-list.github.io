@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T15:11:06",
+ "generated": "2027-01-02T15:12:00",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -4811,6 +4811,34 @@
    "language": "English",
    "extraInfo": "Tracked",
    "sortKey": 19860514.0001
+  },
+  {
+   "id": "101",
+   "category": "musical",
+   "title": "Chess",
+   "tour": "Sydney",
+   "date": "03/02/1990",
+   "matinee": "",
+   "master": "Soundboard",
+   "cast": "Jodie Gillies (Florence Vassy), David McLeod (Freddie Trumper), Robbie Krupski (Anatoly Sergievsky), Maria Mercedes (Svetlana Sergievsky), Laurence Clifford (The Arbiter), John Wood (Molokov), David Whitney (Walter)",
+   "notes": "Not entirely sure if it's a soundboard or just very clear audio. Often gets mislabeled as February 21st, 1991 as the file information is mislabled. Tracked audio. 26 tracks in total.",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Soundboard",
+   "format": "M4A",
+   "size": "129 MB",
+   "formatFull": "M4A – 129 MB",
+   "venue": "Theatre Royal",
+   "city": "Sydney, Australia",
+   "mediaType": "Audio",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/2029325",
+   "copyText": "Chess – Sydney – 03/02/1990 – Soundboard – https://encora.it/recordings/2029325",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "Tracked",
+   "sortKey": 19900203.000101
   }
  ]
 }
