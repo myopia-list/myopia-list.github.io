@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T01:35:10",
+ "generated": "2027-01-02T01:35:39",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -2726,6 +2726,34 @@
    "language": "Czech",
    "extraInfo": "Language – Czech",
    "sortKey": 20251100.000027
+  },
+  {
+   "id": "28",
+   "category": "concert",
+   "title": "Alan Cumming in Concert",
+   "tour": "Legal Immigrant",
+   "date": "30/06/2018",
+   "matinee": "",
+   "master": "Pro-Shot",
+   "cast": "Alan Cumming (Performer)",
+   "notes": "",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Pro-Shot",
+   "format": "MKV",
+   "size": "659 MB",
+   "formatFull": "MKV – 659 MB",
+   "venue": "Joe's Pub",
+   "city": "New York, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/31350",
+   "copyText": "Alan Cumming in Concert – Legal Immigrant – 30/06/2018 – Pro-Shot – https://encora.it/recordings/31350",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20180630.000028
   }
  ]
 }
