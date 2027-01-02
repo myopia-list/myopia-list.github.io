@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T15:05:54",
+ "generated": "2027-01-02T15:06:47",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -4699,6 +4699,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20260521.000096
+  },
+  {
+   "id": "97",
+   "category": "concert",
+   "title": "Chess",
+   "tour": "Copenhagen Concert",
+   "date": "29/12/1991",
+   "matinee": "",
+   "master": "Soundboard",
+   "cast": "Grainne Renihan (Florence Vassy), Derek Chessor (Freddie Trumper), Kurt Ravn (Anatoly Sergievsky), Yvonne Ritz Andersen (Svetlana Sergievsky), Allan Mortensen (The Arbiter), Ulrik Cold (Molokov), Lei Moe (Choir), Lupe Moe (Choir), Peter Busborg (Choir), Jacob Launbjerg (Choir)",
+   "notes": "Originally archived on The Royal Library DR Archive website. DR-P1 presents DR-P2, a one-time performance of the musical Chess from FORUM i København by Benny Andersson, Bjørn Ulvaeus, and Tim Rices, featuring the Radiounderholdningsorkestret, Radiosymfoniorkestret, and Radiokoret.<br><br>Complete concert, with opening narration. The classical section titled 'Chess' is included within the musical presentation, so Nobody's Side gives way to Mountain Duet. Broadcast directed by Michael Moritzen, aired only once.",
+   "giftStatus": "Never Gift",
+   "type": "Soundboard",
+   "format": "MP3",
+   "size": "146 MB",
+   "formatFull": "MP3 – 146 MB",
+   "venue": "Forum",
+   "city": "Copenhagen, Denmark",
+   "mediaType": "Audio",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/2031827",
+   "copyText": "Chess – Copenhagen Concert – 29/12/1991 – Soundboard – https://encora.it/recordings/2031827",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "Untracked",
+   "sortKey": 19911229.000097
   }
  ]
 }
