@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T01:47:34",
+ "generated": "2027-01-02T01:48:17",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -3364,6 +3364,34 @@
    "language": "English",
    "extraInfo": "Tracked and untracked files",
    "sortKey": 20170524.000049
+  },
+  {
+   "id": "50",
+   "category": "play",
+   "title": "Brokeback Mountain",
+   "tour": "West End",
+   "date": "00/05/2023",
+   "matinee": "",
+   "master": "Lasagna",
+   "cast": "Lucas Hedges (Ennis Del Mar), Mike Faist (Jack Twist), Eddi Reader (Balladeer), Emily Fairn (Alma), Paul Hickey (Older Ennis), Martin Marquez (Bill/Jack's Father/Joe Agguire), Sophie Reid (Lureen/Waitress/Backing Vocals)",
+   "notes": "Solid capture of this incredible play! Shot over a safety barrier that is sometimes visible<br><br>Previous NFT Date: December 29, 2023",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "MP4",
+   "size": "7.04 GB",
+   "formatFull": "MP4 – 7.04 GB",
+   "venue": "@sohoplace",
+   "city": "London, United Kingdom",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/1143282",
+   "copyText": "Brokeback Mountain – West End – 00/05/2023 – Lasagna – https://encora.it/recordings/1143282",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20230500.00005
   }
  ]
 }
