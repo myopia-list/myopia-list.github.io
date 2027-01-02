@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T01:44:13",
+ "generated": "2027-01-02T01:44:49",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -3217,6 +3217,37 @@
    "language": "Czech",
    "extraInfo": "Language – Czech",
    "sortKey": 20160000.000044
+  },
+  {
+   "id": "45",
+   "category": "musical",
+   "title": "Bonnie and Clyde (Wildhorn)",
+   "tour": "Broadway",
+   "date": "09/11/2011",
+   "matinee": "",
+   "master": "NYCG8R",
+   "cast": "Laura Osnes (Bonnie Parker), Jeremy Jordan (Clyde Barrow), Melissa van der Schyff (Blanche Barrow), Claybourne Elder (Buck Barrow), Louis Hobson (Ted Hinton), Michael Lanning (Preacher), Mimi Bessette (Emma Parker), Joe Hart (Sheriff Schmid), Kelsey Fowler (Young Bonnie), Talon Ackerman (Young Clyde)",
+   "notes": "A great capture of this shortly lived show. Jeremy and Laura did a great job in the roles and great voices! A+",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "VOB + Smalls",
+   "size": "3.64 GB",
+   "formatFull": "VOB + Smalls – 3.64 GB",
+   "venue": "Gerald Schoenfeld Theatre",
+   "city": "New York, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/321",
+   "copyText": "Bonnie and Clyde (Wildhorn) – Broadway – 09/11/2011 – NYCG8R – https://encora.it/recordings/321",
+   "subtitleLangs": [
+    "EN",
+    "ES"
+   ],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20111109.000045
   }
  ]
 }
