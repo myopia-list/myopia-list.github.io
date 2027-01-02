@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T15:10:06",
+ "generated": "2027-01-02T15:11:06",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -4783,6 +4783,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20251000.000099
+  },
+  {
+   "id": "100",
+   "category": "musical",
+   "title": "Chess",
+   "tour": "West End",
+   "date": "14/05/1986",
+   "matinee": "",
+   "master": "Soundboard",
+   "cast": "Elaine Paige (Florence Vassy), Murray Head (Freddie Trumper), Tommy Körberg (Anatoly Sergievsky), Siobhán McCarthy (Svetlana Sergievsky), Tom Jobe (The Arbiter), John Turner (Molokov)",
+   "notes": "Opening Night! Cuts off during the last song right at the end of the lyric 'Let man's petty nations tear themselves apart.' Often mislabeled as a 1987 Soundboard",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Soundboard",
+   "format": "MP3",
+   "size": "267 MB",
+   "formatFull": "MP3 – 267 MB",
+   "venue": "Prince Edward Theatre",
+   "city": "London, United Kingdom",
+   "mediaType": "Audio",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/2027856",
+   "copyText": "Chess – West End – 14/05/1986 – Soundboard – https://encora.it/recordings/2027856",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "Tracked",
+   "sortKey": 19860514.0001
   }
  ]
 }
