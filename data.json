@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T01:36:04",
+ "generated": "2027-01-02T01:36:31",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -2782,6 +2782,36 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20160723.000029
+  },
+  {
+   "id": "30",
+   "category": "concert",
+   "title": "Andrew Rannells in Concert",
+   "tour": "Live From Lincoln Center",
+   "date": "20/12/2017",
+   "matinee": "",
+   "master": "Pro-Shot",
+   "cast": "Andrew Rannells (Performer)",
+   "notes": "For one night only in the gorgeous Appel Room, Andrew Rannells brings his signature blend of superb vocal prowess and wry wit to a sparkling set of songs. Filmed for Live From Lincoln Center.",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Pro-Shot",
+   "format": "MP4",
+   "size": "1.76 GB",
+   "formatFull": "MP4 – 1.76 GB",
+   "venue": "Lincoln Center - Appel Room",
+   "city": "New York, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/2028750",
+   "copyText": "Andrew Rannells in Concert – Live From Lincoln Center – 20/12/2017 – Pro-Shot – https://encora.it/recordings/2028750",
+   "subtitleLangs": [
+    "EN"
+   ],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20171220.00003
   }
  ]
 }
