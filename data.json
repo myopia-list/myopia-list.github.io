@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T14:57:40",
+ "generated": "2027-01-02T14:58:09",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -4270,6 +4270,36 @@
    "language": "Polish",
    "extraInfo": "Language – Polish",
    "sortKey": 20040525.000081
+  },
+  {
+   "id": "82",
+   "category": "musical",
+   "title": "Cats",
+   "tour": "Commercial Release",
+   "date": "00/08/1997",
+   "matinee": "",
+   "master": "Pro-Shot",
+   "cast": "Elaine Paige (Grizabella), Ken Page (Old Deuteronomy), John Mills (Gus), Rosemarie Ford (Bombalurina), Michael Gruber (Munkustrap), John Partridge (Rum Tum Tugger), Linda-Mae Brewer (Demeter), Rebecca Parker (Cassandra), Geoffrey Garrat (Skimbleshanks), James Barron (Bustopher Jones), Drew Varley (Mungojerrie), Jo Gibb (Rumpleteazer), Susan Jane Tanner (Jellylorum), Susie McKenna (Jennyanydots), Beth Robson (s/w Jennyanydots/s/w Baby Griz), Jacob Brent (Mr. Mistoffelees), Bryn Walters (Macavity/Plato), Richard Armitage (s/w Macavity), Jason Gardiner (Alonzo), Fergus Logan (Tumblebrutus), Veerle Casteleyn (Jemima), Karl Morgan (Pouncival), Leah-Sue Morland (Electra), Tony Timberlake (Asparagus), Tommi Sliiden (Coricopat), Kaye Brown (Tantomile), Frank Thompson (Rumpus Cat/George), Phyllida Crowley-Smith (Victoria), Jo Bingham (u/s Victoria/Etcetera), Femi Taylor (Exotica)",
+   "notes": "Filmed on stage at the Adelphi Theatre (London, England) and distributed commercially.",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Pro-Shot",
+   "format": "MKV",
+   "size": "4.55 GB",
+   "formatFull": "MKV – 4.55 GB",
+   "venue": "Adelphi Theatre",
+   "city": "London, United Kingdom",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/28686",
+   "copyText": "Cats – Commercial Release – 00/08/1997 – Pro-Shot – https://encora.it/recordings/28686",
+   "subtitleLangs": [
+    "EN"
+   ],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 19970800.000082
   }
  ]
 }
