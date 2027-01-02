@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T01:42:51",
+ "generated": "2027-01-02T01:43:13",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -3130,6 +3130,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20221100.000041
+  },
+  {
+   "id": "42",
+   "category": "musical",
+   "title": "The Big Gay Jamboree",
+   "tour": "Off-Broadway",
+   "date": "00/11/2024",
+   "matinee": "",
+   "master": "MTTZ",
+   "cast": "Marla Mindelle (Stacey), Paris Nix (Clarence), Alex Moffat (Keith), Natalie Walker (Flora), Constantine Rousouli (Bert), Amanda Simone Lee (Dora), Jillian Mueller (Cora), Olivia Puckett (Nora/Danielle), Brad Greer (Tim/Mayor Harold Cranefeather), John Yi (Dewey/Tom/Stagehand), Melvin Tunstall (Patrick)",
+   "notes": "Solid capture of this insane show! Generally more wide and messy than usual but all action is captured. The TV screen is sometimes filmed when the actors go into the audience so as not to miss action. Shot over mostly unobtrusive head obstruction. Audio is patched in from an external source. Some disruptive audience noises. A couple of brief dropouts. Overall a great capture that is just somewhat messy/wide at times.<br><br>Previous NFT Date: July 5, 2025",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "MP4",
+   "size": "7.04 GB",
+   "formatFull": "MP4 – 7.04 GB",
+   "venue": "Orpheum Theater",
+   "city": "New York, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/2007944",
+   "copyText": "The Big Gay Jamboree – Off-Broadway – 00/11/2024 – MTTZ – https://encora.it/recordings/2007944",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20241100.000042
   }
  ]
 }
