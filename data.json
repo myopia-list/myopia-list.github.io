@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T14:27:48",
+ "generated": "2027-01-02T14:28:11",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -3844,6 +3844,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20250410.000066
+  },
+  {
+   "id": "67",
+   "category": "musical",
+   "title": "Cabaret",
+   "tour": "Second Broadway Revival",
+   "date": "1998",
+   "matinee": "",
+   "master": "Press Reel",
+   "cast": "Alan Cumming (Emcee), Natasha Richardson (Sally Bowles), Mary McCormack (Sally Bowles), John Benjamin Hickey (Clifford Bradshaw), Mary Louise Wilson (Fräulein Schneider), Blair Brown (Fräulein Schneider), Ron Rifkin (Herr Schultz), Michele Pawk (Fräulein Kost)",
+   "notes": "Press Reels from 1998/1999. About 90 minutes of raw press footage of the original and replacement casts. Excellent sound and picture for both. Some generation loss.",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Press Reel",
+   "format": "VOB + Smalls",
+   "size": "4.24 GB",
+   "formatFull": "VOB + Smalls – 4.24 GB",
+   "venue": "Henry Miller Theatre",
+   "city": "New York, United States",
+   "mediaType": "Video",
+   "amountRecorded": "Highlights",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/16940",
+   "copyText": "Cabaret – Second Broadway Revival – 1998 – Press Reel – https://encora.it/recordings/16940",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 19980000.000067
   }
  ]
 }
