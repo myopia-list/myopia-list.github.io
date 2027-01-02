@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T01:04:23",
+ "generated": "2027-01-02T01:04:45",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -2528,6 +2528,34 @@
    "language": "English",
    "extraInfo": "Tracked",
    "sortKey": 20180929.00002
+  },
+  {
+   "id": "21",
+   "category": "concert",
+   "title": "Aaron Tveit in Concert",
+   "tour": "54 Below",
+   "date": "16/01/2019",
+   "matinee": "",
+   "master": "rayray10",
+   "cast": "Aaron Tveit (Performer)",
+   "notes": "Originally shared on YouTube. Ripped at the highest quality (1080p). Filmed vertically close to the stage.",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "MKV",
+   "size": "2 GB",
+   "formatFull": "MKV – 2 GB",
+   "venue": "54 Below",
+   "city": "New York, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/1116503",
+   "copyText": "Aaron Tveit in Concert – 54 Below – 16/01/2019 – rayray10 – https://encora.it/recordings/1116503",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20190116.000021
   }
  ]
 }
