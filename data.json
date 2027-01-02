@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T14:31:09",
+ "generated": "2027-01-02T14:31:47",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -3958,6 +3958,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 19940000.00007
+  },
+  {
+   "id": "71",
+   "category": "musical",
+   "title": "Cabaret",
+   "tour": "Third Broadway Revival",
+   "date": "14/03/2015",
+   "matinee": "",
+   "master": "SunsetBlvd79",
+   "cast": "Alan Cumming (Emcee), Sienna Miller (Sally Bowles), Benjamin Eakeley (u/s Clifford Bradshaw), Linda Emond (Fräulein Schneider), Danny Burstein (Herr Schultz), Aaron Krohn (Ernst Ludwig), Hani Furstenberg (Fräulein Kost)",
+   "notes": "Beautiful HD capture of Sienna joining the cast as the final Sally Bowles and Hani joining as Kost. Still wonderful and solid performances as the show plays its final few performances. A",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "VOB + Smalls",
+   "size": "7.91 GB",
+   "formatFull": "VOB + Smalls – 7.91 GB",
+   "venue": "Studio 54",
+   "city": "New York, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/10112",
+   "copyText": "Cabaret – Third Broadway Revival – 14/03/2015 – SunsetBlvd79 – https://encora.it/recordings/10112",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20150314.000071
   }
  ]
 }
