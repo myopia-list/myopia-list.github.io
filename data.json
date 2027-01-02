@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T14:31:47",
+ "generated": "2027-01-02T14:32:18",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -3986,6 +3986,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20150314.000071
+  },
+  {
+   "id": "72",
+   "category": "musical",
+   "title": "Cabaret",
+   "tour": "Third Broadway Revival",
+   "date": "20/11/2014",
+   "matinee": "",
+   "master": "SunsetBlvd79",
+   "cast": "Alan Cumming (Emcee), Emma Stone (Sally Bowles), Bill Heck (Clifford Bradshaw), Kristie Dale Sanders (s/b Fräulein Schneider), Philip Hoffman (s/b Herr Schultz), Aaron Krohn (Ernst Ludwig), Gayle Rankin (Fräulein Kost), Andrea Goss (Frenchie/Gorilla), Benjamin Eakeley (Max/Herman/Customs Officer), Dylan Paul (Victor), Katrina Yaukey (u/s Lulu/u/s Ensemble), Leeds Hill (Bobby/Ensemble), Stacey Sipowicz (Rosie), Kristin Olness (Helga), Evan D. Siegel (Hans/Rudy), Jessica Pariseau (Texas)",
+   "notes": "Excellent HD capture with Emma joining the cast as Sally. She does a dazzling job in the role, very precise in detail. Lovely performances from Kristie and Philip. A",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "VOB + Smalls",
+   "size": "7.93 GB",
+   "formatFull": "VOB + Smalls – 7.93 GB",
+   "venue": "Studio 54",
+   "city": "New York, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/10111",
+   "copyText": "Cabaret – Third Broadway Revival – 20/11/2014 – SunsetBlvd79 – https://encora.it/recordings/10111",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20141120.000072
   }
  ]
 }
