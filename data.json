@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T15:06:47",
+ "generated": "2027-01-02T15:09:41",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -4727,6 +4727,34 @@
    "language": "English",
    "extraInfo": "Untracked",
    "sortKey": 19911229.000097
+  },
+  {
+   "id": "98",
+   "category": "musical",
+   "title": "Chess",
+   "tour": "First Broadway Revival",
+   "date": "00/10/2025",
+   "matinee": "",
+   "master": "StarCuffedJeans",
+   "cast": "Lea Michele (Florence Vassy), Aaron Tveit (Freddie Trumper), Nicholas Christopher (Anatoly Sergievsky), Hannah Cruz (Svetlana Sergievsky), Bryce Pinkham (The Arbiter), Bradley Dean (Molokov), Sean Allan Krill (Walter), Kyla Bartholomeusz (Ensemble), Daniel Beeman (Ensemble), Shavey Brown (Ensemble), Casey Garvin (Ensemble), Adam Halpin (Ensemble), Aliah James (Ensemble), Sydney Jones (Ensemble), Sean MacLaughlin (Ensemble), Sarah Meahl (Ensemble), Ramone Nelson (Ensemble), Michael Olaribigbe (Ensemble), Katerina Papacostas (Ensemble), Aleksandr Ivan Pevec (Ensemble), Samantha Pollino (Ensemble), Regine Sophia (Ensemble), Katie Webber (Ensemble)",
+   "notes": "First preview<br><br>Previous NFT Date: August 1, 2026",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "MP4",
+   "size": "7.17 GB",
+   "formatFull": "MP4 – 7.17 GB",
+   "venue": "Imperial Theatre",
+   "city": "New York, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/2028881",
+   "copyText": "Chess – First Broadway Revival – 00/10/2025 – StarCuffedJeans – https://encora.it/recordings/2028881",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20251000.000098
   }
  ]
 }
