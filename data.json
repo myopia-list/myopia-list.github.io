@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T15:09:41",
+ "generated": "2027-01-02T15:10:06",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -4755,6 +4755,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20251000.000098
+  },
+  {
+   "id": "99",
+   "category": "musical",
+   "title": "Chess",
+   "tour": "First Broadway Revival",
+   "date": "00/10/2025",
+   "matinee": "",
+   "master": "The Riddle",
+   "cast": "Lea Michele (Florence Vassy), Aaron Tveit (Freddie Trumper), Nicholas Christopher (Anatoly Sergievsky), Hannah Cruz (Svetlana Sergievsky), Bryce Pinkham (The Arbiter), Bradley Dean (Molokov), Sean Allan Krill (Walter), Kyla Bartholomeusz (Ensemble), Daniel Beeman (Ensemble), Shavey Brown (Ensemble), Casey Garvin (Ensemble), Adam Halpin (Ensemble), Aliah James (Ensemble), Sydney Jones (Ensemble), Sean MacLaughlin (Ensemble), Sarah Meahl (Ensemble), Ramone Nelson (Ensemble), Michael Olaribigbe (Ensemble), Katerina Papacostas (Ensemble), Aleksandr Ivan Pevec (Ensemble), Samantha Pollino (Ensemble), Regine Sophia (Ensemble), Katie Webber (Ensemble)",
+   "notes": "Great 4k capture of the electric first preview of this revival! Little to no obstruction throughout, although unfortunately a lighting rig blocks the right of the upper level. Some washout in wider shots and wandering throughout, with minor instances of the camera focusing on the wrong thing due to usher activity. Many blackouts during the first ten minutes or so, also due to usher activity. Includes bows and audio of most of the overture.<br><br>Previous NFT Date: April 1, 2026",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "MP4",
+   "size": "12.4 GB",
+   "formatFull": "MP4 – 12.4 GB",
+   "venue": "Imperial Theatre",
+   "city": "New York, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/2023065",
+   "copyText": "Chess – First Broadway Revival – 00/10/2025 – The Riddle – https://encora.it/recordings/2023065",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20251000.000099
   }
  ]
 }
