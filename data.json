@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T01:40:33",
+ "generated": "2027-01-02T01:41:09",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -2986,6 +2986,36 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20040410.000036
+  },
+  {
+   "id": "37",
+   "category": "musical",
+   "title": "Back to the Future: The Musical",
+   "tour": "Broadway",
+   "date": "01/07/2023",
+   "matinee": "",
+   "master": "bikinibottomday",
+   "cast": "Casey Likes (Marty McFly), Roger Bart (Doc Brown), Hugh Coles (George McFly), Liana Hunt (Lorraine Baines), Nathaniel Hackmann (Biff Tannen), Jelani Remy (Goldie Wilson/Marvin Berry), Merritt David Janes (Principal Strickland/Lou), Mikaela Secada (Jennifer Parker), Amber Ardolino (Linda McFly), Daryl Tofa (Dave McFly/Slick), Victoria Byrd (Betty), Becca Petersen (Babs), Will Branner (3D), Jonalyn Saxer (Clocktower Woman/Spokesperson), Nick Drake (Reginald), Brendon Chan (Ensemble), Joshua Kenneth Allen Johnson (s/w Ensemble), Marc Heitzman (Ensemble), Hannah Kevitt (Ensemble), JJ Niemann (Ensemble), Emma Pittman (Ensemble)",
+   "notes": "Excellent 4K capture of this show's third preview! Heads are visible along the bottom, but only the left side has some obstruction. A little action is blocked off, mostly when characters are sitting or laying down on the floor. Some wandering / readjustment and unfocusing throughout, and the beginning of act two is especially messy. Some washout on wider shots. Some overloaded audio from cheering. Includes curtain call and encore sequence, audio is fed from external source.<br><br>Joshua was on for Kevin Curtis's track.<br>Previous NFT Date: December 2, 2023",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "MP4",
+   "size": "10.3 GB",
+   "formatFull": "MP4 – 10.3 GB",
+   "venue": "Winter Garden Theatre",
+   "city": "New York, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/1145151",
+   "copyText": "Back to the Future: The Musical – Broadway – 01/07/2023 – bikinibottomday – https://encora.it/recordings/1145151",
+   "subtitleLangs": [
+    "EN"
+   ],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20230701.000037
   }
  ]
 }
