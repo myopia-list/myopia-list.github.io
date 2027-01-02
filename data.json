@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T01:39:02",
+ "generated": "2027-01-02T01:39:24",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -2928,6 +2928,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20111119.000034
+  },
+  {
+   "id": "35",
+   "category": "musical",
+   "title": "Anything Goes",
+   "tour": "Second Broadway Revival",
+   "date": "15/11/2011",
+   "matinee": "",
+   "master": "NYCG8R",
+   "cast": "Stephanie J. Block (t/r Reno Sweeney), Colin Donnell (Billy Crocker), Joel Grey (Moonface Martin), Erin Mackey (Hope Harcourt), Kelly Bishop (Mrs. Evangeline Harcourt), Adam Godley (Lord Evelyn Oakleigh)",
+   "notes": "Great audio and video, but the mic seems to get covered midway through the second act until the end of the recording, muting the audio quite severely.",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "VOB + Smalls",
+   "size": "4.13 GB",
+   "formatFull": "VOB + Smalls – 4.13 GB",
+   "venue": "Stephen Sondheim Theatre",
+   "city": "New York, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/1018",
+   "copyText": "Anything Goes – Second Broadway Revival – 15/11/2011 – NYCG8R – https://encora.it/recordings/1018",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20111115.000035
   }
  ]
 }
