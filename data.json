@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T15:00:30",
+ "generated": "2027-01-02T15:00:52",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -4442,6 +4442,34 @@
    "language": "English",
    "extraInfo": "Tracked",
    "sortKey": 19941000.000087
+  },
+  {
+   "id": "88",
+   "category": "musical",
+   "title": "Cats",
+   "tour": "Australia (40th Anniversary)",
+   "date": "00/09/2025",
+   "matinee": "",
+   "master": "starsderailed",
+   "cast": "Gabriyel Thomas (Grizabella), Mark Vincent (Old Deuteronomy), Mia Dabkowski-Chandler (Bombalurina), Jarrod Draper (Munkustrap), Des Flanagan (Rum Tum Tugger), Olivia Carniato (Demeter), Chaska Halliday (Cassandra), Tom Davis (Skimbleshanks), Todd McKenney (Bustopher Jones/Asparagus), Jake O'Brien (Mungojerrie), Dominique Hamilton (u/s Rumpleteazer), Lucy Maunder (Jellylorum), Leigh Archer (Jennyanydots), Axel Alvarez (Mr. Mistoffelees/Quaxo), Edward Smith (Macavity/Admetus), Rania Potaka-Osborne (Alonzo), Charlie Follows (Bill Bailey), Guy Pik (Carbucketty), Ella Fitzpatrick (Jemima), Joshua Gordon (Coricopat), Sarah Bourke (Tantomile), Claudia Hastings (Victoria)",
+   "notes": "Wideshot phone boot taken from the circle. Blindshot, with no zooms and obstruction from two heads in front. A few dropouts due to ushers. Washout present in both acts, especially when the spotlight is used, but not detrimental. Act 2 is clearer than Act 1.<br>Axel is an excellent Misto!<br><br>Circulated copy should be 9.23GB. There may be an unedited copy (7.60GB) floating around. Please don't trade it if you do have it. Check with traders.<br><br>Previous NFT Date: February 23, 2026",
+   "giftStatus": "Never Gift",
+   "type": "Bootleg",
+   "format": "MP4",
+   "size": "9.23 GB",
+   "formatFull": "MP4 – 9.23 GB",
+   "venue": "",
+   "city": "",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/2020174",
+   "copyText": "Cats – Australia (40th Anniversary) – 00/09/2025 – starsderailed – https://encora.it/recordings/2020174",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20250900.000088
   }
  ]
 }
