@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T01:37:44",
+ "generated": "2027-01-02T01:38:08",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -2842,6 +2842,36 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20170720.000031
+  },
+  {
+   "id": "32",
+   "category": "play",
+   "title": "Angels In America: Perestroika",
+   "tour": "National Theatre",
+   "date": "27/07/2017",
+   "matinee": "",
+   "master": "Pro-Shot",
+   "cast": "Andrew Garfield (Prior Walter), Nathan Lane (Roy Cohn/Angel Antarctica), James McArdle (Louis Ironson/Angel Australia/Sarah Ironson), Amanda Lawrence (The Angel/Emily/Mormon Mother/Orrin), Denise Gough (Harper Pitt/Angel Africanii), Russell Tovey (Joe Pitt/Angel Europa/Mormon Father), Susan Brown (Hannah Pitt/Henry/Ethel Rosenberg/Angel Asiatica/Aleksii Prelapsarianov/Rabbi Isidor Chemelwitz), Nathan Stewart-Jarrett (Mr. Lies/Belize/Caleb/Angel Oceania), Laura Caldow (Angel Shadow), Claire Lambert (Angel Shadow), Becky Namgauds (Angel Shadow), Stan West (Angel Shadow), Lewis Wilkins (Angel Shadow), Stuart Angell (Angel Shadow)",
+   "notes": "https://www.imdb.com/title/tt6847810/?ref_=nv_sr_srsg_2<br>National Theatre Live 2017",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Pro-Shot",
+   "format": "MKV",
+   "size": "6.1 GB",
+   "formatFull": "MKV – 6.1 GB",
+   "venue": "National Theatre - Lyttelton Theatre",
+   "city": "London, United Kingdom",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/8833",
+   "copyText": "Angels In America: Perestroika – National Theatre – 27/07/2017 – Pro-Shot – https://encora.it/recordings/8833",
+   "subtitleLangs": [
+    "EN"
+   ],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20170727.000032
   }
  ]
 }
