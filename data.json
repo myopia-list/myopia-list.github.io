@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T01:43:43",
+ "generated": "2027-01-02T01:44:13",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -3189,6 +3189,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20220100.000043
+  },
+  {
+   "id": "44",
+   "category": "musical",
+   "title": "Bonnie and Clyde (Wildhorn)",
+   "tour": "Plzeň, Czech Republic",
+   "date": "2016",
+   "matinee": "",
+   "master": "Pro-Shot",
+   "cast": "Karolina Neuvirthová Gudasová (Bonnie Parker), Roman Tomeš (Clyde Barrow), Soňa Hanzlíčková (Blanche Barrow), Richard Pekárek (Buck Barrow), Petr Ryšavý (Ted Hinton), Lukáš Ondruš (Preacher), Sofie Machálková (Young Bonnie), Matyáš Rous (Young Clyde)",
+   "notes": "608x320. shot by in-house camera, no zooms.",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Pro-Shot",
+   "format": "AVI",
+   "size": "549 MB",
+   "formatFull": "AVI – 549 MB",
+   "venue": "",
+   "city": "",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/1134177",
+   "copyText": "Bonnie and Clyde (Wildhorn) – Plzeň, Czech Republic – 2016 – Pro-Shot – https://encora.it/recordings/1134177",
+   "subtitleLangs": [],
+   "language": "Czech",
+   "extraInfo": "Language – Czech",
+   "sortKey": 20160000.000044
   }
  ]
 }
