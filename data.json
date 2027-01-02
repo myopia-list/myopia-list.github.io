@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T01:05:07",
+ "generated": "2027-01-02T01:05:41",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -2584,6 +2584,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20170122.000022
+  },
+  {
+   "id": "23",
+   "category": "concert",
+   "title": "Aaron Tveit in Concert",
+   "tour": "Lincoln Center",
+   "date": "09/02/2018",
+   "matinee": "",
+   "master": "nycbound620",
+   "cast": "Aaron Tveit (Performer), Loren Allred (g/p Performer)",
+   "notes": "1. Live In Living Color (Catch Me If You Can)<br>2. Fight The Dragons (Big Fish)<br>3. Desert Island Top 5 Breakups (High Fidelity)<br>4. Somebody To Love (Queen)<br>5. I Miss The Mountains (Next To Normal)<br>6. Thunder Road (Bruce Springsteen)<br>7. RENT/La Bohème Medley:Take Me Or Leave Me (snippet) / One Song Glory / Che Gelida Manina<br>8. Maria (West Side Story)<br>9. I Could Be In Love With Someone Like You (Jason Robert Brown)<br>10. Medley: Sandy (Grease) / Heart &amp; Soul (Hoagy Carmichael)<br>11. Rewrite The Stars (ft. Loren Allred) (The Greatest Showman)<br>12. Loren Allred: Open Arms (Journey)<br>13. Beautiful City (Godspell)<br>14. Being Alive (Company)<br>15. Encore: Les Mis Medley: Bring Him Home / I Dreamed A Dream / Do You Hear The People Sing",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "MP3",
+   "size": "53.5 MB",
+   "formatFull": "MP3 – 53.5 MB",
+   "venue": "Lincoln Center - Appel Room",
+   "city": "New York, United States",
+   "mediaType": "Audio",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/1121691",
+   "copyText": "Aaron Tveit in Concert – Lincoln Center – 09/02/2018 – nycbound620 – https://encora.it/recordings/1121691",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "Tracked",
+   "sortKey": 20180209.000023
   }
  ]
 }
