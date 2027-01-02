@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T14:25:04",
+ "generated": "2027-01-02T14:25:29",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -3676,6 +3676,34 @@
    "language": "German",
    "extraInfo": "Language – German",
    "sortKey": 20220600.00006
+  },
+  {
+   "id": "61",
+   "category": "musical",
+   "title": "Cabaret",
+   "tour": "Brno, Czech Republic",
+   "date": "2003",
+   "matinee": "",
+   "master": "Pro-Shot",
+   "cast": "Stano Slovák (Emcee), Radka Coufalová (Sally Bowles), Petr Gazdík (Clifford Bradshaw), Miroslava Kolářová (Fräulein Schneider), Ladislav Kolář (Herr Schultz), Tomáš Sagher (Ernst Ludwig), Jana Musilová (Fräulein Kost/Fritzie)",
+   "notes": "",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Pro-Shot",
+   "format": "VOB + Smalls",
+   "size": "2.85 GB",
+   "formatFull": "VOB + Smalls – 2.85 GB",
+   "venue": "",
+   "city": "",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/1119584",
+   "copyText": "Cabaret – Brno, Czech Republic – 2003 – Pro-Shot – https://encora.it/recordings/1119584",
+   "subtitleLangs": [],
+   "language": "Czech",
+   "extraInfo": "Language – Czech",
+   "sortKey": 20030000.000061
   }
  ]
 }
