@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T01:43:13",
+ "generated": "2027-01-02T01:43:43",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -3158,6 +3158,37 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20241100.000042
+  },
+  {
+   "id": "43",
+   "category": "musical",
+   "title": "Bonnie and Clyde (Wildhorn)",
+   "tour": "West End Concert",
+   "date": "00/01/2022",
+   "matinee": "",
+   "master": "Pro-Shot",
+   "cast": "Frances Mayli McCann (Bonnie Parker), Jeremy Jordan (Clyde Barrow), Natalie McQueen (Blanche Barrow), George Maguire (Buck Barrow), Liam Tamne (Ted Hinton), Trevor Dion Nicholas (Preacher), Julie Yammanee (Emma Parker), Casey Al-Shaqsy (Stella), Gillian Bevan (Cumie Barrow), Adrian Grove (Henry Barrow), Simon Anthony (Archie), Jeremy Secomb (Sheriff Schmid/Judge), Eloise Davies (Trish), Bea Ward (Young Bonnie), Albert Atack (Young Clyde), Russell Wilcox (Captain Frank Hamer), Debbie Kurup (Governor Miriam Ferguson/Eleanore), Matthew Malthouse (Bob Alcorn)",
+   "notes": "",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Pro-Shot",
+   "format": "MP4",
+   "size": "18.2 GB",
+   "formatFull": "MP4 – 18.2 GB",
+   "venue": "Theatre Royal Drury Lane",
+   "city": "London, United Kingdom",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/2001259",
+   "copyText": "Bonnie and Clyde (Wildhorn) – West End Concert – 00/01/2022 – Pro-Shot – https://encora.it/recordings/2001259",
+   "subtitleLangs": [
+    "EN",
+    "IT"
+   ],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20220100.000043
   }
  ]
 }
