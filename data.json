@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T01:08:38",
+ "generated": "2027-01-02T01:10:07",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -2670,6 +2670,34 @@
    "language": "English",
    "extraInfo": "Tracked and untracked files",
    "sortKey": 20181231.000025
+  },
+  {
+   "id": "26",
+   "category": "concert",
+   "title": "Aaron Tveit in Concert",
+   "tour": "Radio In My Head (54 Below)",
+   "date": "03/05/2013 (1)",
+   "matinee": "",
+   "master": "Unknown",
+   "cast": "Aaron Tveit (Performer)",
+   "notes": "Several audios of this performance circulate, including a tracked version that is actually the commercially released album that was recorded live. One version of that album is a 100 MB tracked MP3 folder. Check with traders.<br>Setlist:<br>1. I'm Alive (Next To Normal)<br>2. Something's Coming (West Side Story)<br>3. Medley: If I Loved You (Carousel)/To Make You Feel My Love (Bob Dylan) (Garth Brooks version)<br>4. When I Was Your Man (Bruno Mars)<br>5. What You'd Call A Dream (Diamonds)<br>6. One Song Glory (RENT)<br>9. Medley: There's A World (Next To Normal) / Hero And Leander (Myths &amp; Hymns)<br>10. I Could Be In Love With Someone Like You (Jason Robert Brown)<br>11. Run Away With Me (Kerrigan &amp; Lowdermilk)<br>12. Medley: She's Always A Woman (Billy Joel) / A Case Of You (Joni Mitchell)<br>13. We Are Never Ever Getting Back Together (Taylor Swift)<br>14. Goodbye (Catch Me If You Can)<br>15. (Encore) Medley: My Romance (Rodgers &amp; Hart) / I Remember You (Schertzinger &amp; Mercer)",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "MP3",
+   "size": "40.5 MB",
+   "formatFull": "MP3 – 40.5 MB",
+   "venue": "54 Below",
+   "city": "New York, United States",
+   "mediaType": "Audio",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/1122815",
+   "copyText": "Aaron Tveit in Concert – Radio In My Head (54 Below) – 03/05/2013 (1) – Unknown – https://encora.it/recordings/1122815",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "Tracked",
+   "sortKey": 20130503.000026
   }
  ]
 }
