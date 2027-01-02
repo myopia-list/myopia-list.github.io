@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T01:35:39",
+ "generated": "2027-01-02T01:36:04",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -2754,6 +2754,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20180630.000028
+  },
+  {
+   "id": "29",
+   "category": "concert",
+   "title": "Alan Cumming in Concert",
+   "tour": "Alan Cumming Sings Sappy Songs",
+   "date": "23/07/2016",
+   "matinee": "",
+   "master": "Pro-Shot",
+   "cast": "Alan Cumming (Performer)",
+   "notes": "Recorded in July, 2016 and first aired on PBS on November 18, 2016.",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Pro-Shot",
+   "format": "MP4",
+   "size": "2.51 GB",
+   "formatFull": "MP4 – 2.51 GB",
+   "venue": "The Smith Center for the Performing Arts",
+   "city": "Las Vegas, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/2010834",
+   "copyText": "Alan Cumming in Concert – Alan Cumming Sings Sappy Songs – 23/07/2016 – Pro-Shot – https://encora.it/recordings/2010834",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20160723.000029
   }
  ]
 }
