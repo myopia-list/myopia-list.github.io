@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T14:25:29",
+ "generated": "2027-01-02T14:25:52",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -3704,6 +3704,34 @@
    "language": "Czech",
    "extraInfo": "Language – Czech",
    "sortKey": 20030000.000061
+  },
+  {
+   "id": "62",
+   "category": "musical",
+   "title": "Cabaret",
+   "tour": "Second Broadway Revival",
+   "date": "13/11/2001",
+   "matinee": "",
+   "master": "Unknown",
+   "cast": "Raúl Esparza (Emcee), Gina Gershon (Sally Bowles), Matthew Greer (Clifford Bradshaw), Carole Shelley (Fräulein Schneider), Larry Keith (Herr Schultz), Peter Benson (Ernst Ludwig), Candy Buckley (Fräulein Kost), Michael O'Donnell (Bobby/Ensemble)",
+   "notes": "Filmed from the third row mezzanine, so no one ends up washed out. Excellent quality A<br><br>Multiple versions of this video circulate, the most common being 3.40 GB. However one version has resurfaced and it is 3.94 GB and has much more clarity and vibrant colors as opposed to the previous. The graininess in particular is gone.<br><br>See screenshots below for the 3.94 GB copy.",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "VOB + Smalls",
+   "size": "3.94 GB",
+   "formatFull": "VOB + Smalls – 3.94 GB",
+   "venue": "Studio 54",
+   "city": "New York, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/1058",
+   "copyText": "Cabaret – Second Broadway Revival – 13/11/2001 – Unknown – https://encora.it/recordings/1058",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20011113.000062
   }
  ]
 }
