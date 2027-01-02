@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T01:10:07",
+ "generated": "2027-01-02T01:35:10",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -2698,6 +2698,34 @@
    "language": "English",
    "extraInfo": "Tracked",
    "sortKey": 20130503.000026
+  },
+  {
+   "id": "27",
+   "category": "musical",
+   "title": "The Addams Family",
+   "tour": "Brno, Czech Republic",
+   "date": "00/11/2025",
+   "matinee": "",
+   "master": "setimokit",
+   "cast": "Svetlana Janotová (Morticia Addams), Adam Kaňák (Gomez Addams), Tomáš Sagher (Fester Addams), Esther Mertová (Wednesday Addams), Šimon Fikar (Lucas Beineke), Marta Matějová (Grandma Addams), Ladislav Kolář (Lurch), Petr Horký (Pugsley Addams), Lucie Bergerová (Alice Beineke), Robert Jícha (Mal Beineke), Lenka Bartolšicová (Ensemble), Monika Světnicová (Ensemble), Pavla Princová (Ensemble), Eliška Horňáková (Ensemble), Adriana Hrdličková (Ensemble), Míma Krajčová (Ensemble), Simona Šeligová (Ensemble), Barbora Slaninová (Ensemble), Jakub Przebinda (Ensemble), Robert Rozsochatecký (Ensemble), Jonáš Florián (Ensemble), Rastislav Širila (Ensemble), Jiří Ressler (Ensemble), Jakub Liška (Ensemble), Ondřej Komínek (Ensemble), Miloslav Čížek (Ensemble)",
+   "notes": "wideshot, major blackout during The Moon And Me (could not bother with the spotlight), minor one during When You're An Addams (latecomers, usher activity), small moments of panic around the lightning effect, otherwise unobscured.",
+   "giftStatus": "Gift On Request",
+   "type": "Bootleg",
+   "format": "MP4",
+   "size": "4.02 GB",
+   "formatFull": "MP4 – 4.02 GB; M4A – 386 MB",
+   "venue": "Městské divadlo Brno",
+   "city": "Brno, Czechia",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/2025262",
+   "copyText": "The Addams Family – Brno, Czech Republic – 00/11/2025 – setimokit – https://encora.it/recordings/2025262",
+   "subtitleLangs": [],
+   "language": "Czech",
+   "extraInfo": "Language – Czech",
+   "sortKey": 20251100.000027
   }
  ]
 }
