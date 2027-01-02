@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T15:01:31",
+ "generated": "2027-01-02T15:01:52",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -4498,6 +4498,34 @@
    "language": "Japanese",
    "extraInfo": "Language – Japanese",
    "sortKey": 20230000.000089
+  },
+  {
+   "id": "90",
+   "category": "musical",
+   "title": "Charlie and the Chocolate Factory",
+   "tour": "Broadway",
+   "date": "20/04/2017",
+   "matinee": "",
+   "master": "SunsetBlvd79",
+   "cast": "Christian Borle (Willy Wonka), Ryan Foust (Charlie Bucket), John Rubinstein (Grandpa Joe), Emily Padgett (Mrs. Bucket), Michael Wartella (Mike Teavee), Jackie Hoffman (Mrs. Teavee), Emma Sofia (Veruca Salt), Ben Crawford (Mr. Salt), Trista Dollison (Violet Beauregarde), Alan H. Green (Mr. Beauregarde), F. Michael Haynie (Augustus Gloop), Kathy Fitzgerald (Mrs. Gloop)",
+   "notes": "Great HD capture of the new musical based on classic Roald Dahl novel. A fresh dark take on the material, which was fun and very enjoyable! A great comedic cast and innovative production. A",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "VOB + Smalls",
+   "size": "7.88 GB",
+   "formatFull": "VOB + Smalls – 7.88 GB",
+   "venue": "Lunt-Fontanne Theatre",
+   "city": "New York, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/1975",
+   "copyText": "Charlie and the Chocolate Factory – Broadway – 20/04/2017 – SunsetBlvd79 – https://encora.it/recordings/1975",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20170420.00009
   }
  ]
 }
