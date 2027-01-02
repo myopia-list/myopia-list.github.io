@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T14:30:23",
+ "generated": "2027-01-02T14:31:09",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -3928,6 +3928,36 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20030329.000069
+  },
+  {
+   "id": "70",
+   "category": "musical",
+   "title": "Cabaret",
+   "tour": "Donmar Warehouse",
+   "date": "1994",
+   "matinee": "",
+   "master": "Pro-Shot",
+   "cast": "Alan Cumming (Emcee), Jane Horrocks (Sally Bowles), Adam Godley (Clifford Bradshaw), Sara Kestelman (Fräulein Schneider), George Raistrick (Herr Schultz), Michael Gardiner (Ernst Ludwig), Charlotte Medcalf (Fräulein Kost), Kevin Walton (Max/Herman/Customs Officer), Christopher Staines (Victor), Loveday Smith (Lulu), Anthony Hunt (Bobby), Charlotte Storey (Texas), Matt Kane (Rudy)",
+   "notes": "Pro shot video; great clear video directed by Sam Mendes A. This production originally included: “Don’t Tell Mama”, “Telephone Song”, “Don’t Go” and one of the money songs, most likely “Sitting Pretty”. These were cut to help decrease the running time. According to the programme, this version of “Tomorrow Belongs to Me” that is here was not how the song was actually performed in this production. The production opened in December, 1993. However it’s possible this pro-shot wasn’t filmed until some point between January and March, 1994.<br><br>Multiple versions circulate: Version One is VOB + Smalls (3.93 GB), It has the clearest quality however there is a hiss in the audio, it isn’t too loud that it distracts from what is being heard. Second Version is MP4 and was ripped from youtube, the audio seems to have no hiss and is clearer, however it does have some tape flips and inconsistency. The video is also a bit stretched and smoothed out. There's a 3.59 GB VOB + smalls version with a Polaroid menu that is a higher generation copy, with the video looking noticeably worse. The first screenshot is the 3.93 GB version, the second is the 3.59 GB version, and the third is the mp4. The subtitles are synced to the 3.93 GB version.",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Pro-Shot",
+   "format": "VOB + Smalls",
+   "size": "3.93 GB",
+   "formatFull": "VOB + Smalls – 3.93 GB",
+   "venue": "Donmar Warehouse",
+   "city": "London, United Kingdom",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/11854",
+   "copyText": "Cabaret – Donmar Warehouse – 1994 – Pro-Shot – https://encora.it/recordings/11854",
+   "subtitleLangs": [
+    "EN"
+   ],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 19940000.00007
   }
  ]
 }
