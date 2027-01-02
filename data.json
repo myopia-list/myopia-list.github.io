@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T14:26:16",
+ "generated": "2027-01-02T14:27:01",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -3760,6 +3760,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20140819.000063
+  },
+  {
+   "id": "64",
+   "category": "musical",
+   "title": "Cabaret",
+   "tour": "Third Broadway Revival",
+   "date": "29/11/2014",
+   "matinee": "",
+   "master": "Lanelle",
+   "cast": "Alan Cumming (Emcee), Emma Stone (Sally Bowles), Bill Heck (Clifford Bradshaw), Linda Emond (Fräulein Schneider), Danny Burstein (Herr Schultz), Aaron Krohn (Ernst Ludwig), Gayle Rankin (Fräulein Kost), Katrina Yaukey (u/s Lulu/u/s Ensemble)",
+   "notes": "Missing the first few seconds of Wilkommen, but otherwise complete. Very steady, focused, and mostly unobstructed. Includes curtain call and Alans BCEFA speech.<br><br>Act: 1 of the DVD starts at Willkommen Reprise and Act: 2 starts at the Scene prior to If You Could See Her. However the actual VOBS of the DVD is complete.",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "VOB + Smalls",
+   "size": "6.46 GB",
+   "formatFull": "VOB + Smalls – 6.46 GB",
+   "venue": "Studio 54",
+   "city": "New York, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/5740",
+   "copyText": "Cabaret – Third Broadway Revival – 29/11/2014 – Lanelle – https://encora.it/recordings/5740",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20141129.000064
   }
  ]
 }
