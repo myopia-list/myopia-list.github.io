@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T15:02:13",
+ "generated": "2027-01-02T15:03:05",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -4554,6 +4554,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20010811.000091
+  },
+  {
+   "id": "92",
+   "category": "musical",
+   "title": "Chess",
+   "tour": "Broadway Center Stage",
+   "date": "18/02/2018",
+   "matinee": "",
+   "master": "esmexlavender",
+   "cast": "Karen Olivo (Florence Vassy), Raúl Esparza (Freddie Trumper), Ramin Karimloo (Anatoly Sergievsky), Ruthie Ann Miles (Svetlana Sergievsky), Bryce Pinkham (The Arbiter), Bradley Dean (Molokov), Sean Allan Krill (Walter)",
+   "notes": "Closing Night.",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "WAV",
+   "size": "712 MB",
+   "formatFull": "WAV – 712 MB",
+   "venue": "The Kennedy Center - Eisenhower Theater",
+   "city": "Washington, United States",
+   "mediaType": "Audio",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/1704",
+   "copyText": "Chess – Broadway Center Stage – 18/02/2018 – esmexlavender – https://encora.it/recordings/1704",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "Untracked",
+   "sortKey": 20180218.000092
   }
  ]
 }
