@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T14:21:04",
+ "generated": "2027-01-02T14:21:29",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -3476,6 +3476,34 @@
    "language": "German",
    "extraInfo": "Language – German",
    "sortKey": 20240300.000053
+  },
+  {
+   "id": "54",
+   "category": "musical",
+   "title": "Cabaret",
+   "tour": "Second Broadway Revival",
+   "date": "24/03/2001",
+   "matinee": "",
+   "master": "Unknown",
+   "cast": "Matt McGrath (Emcee), Gina Gershon (Sally Bowles), Matthew Greer (Clifford Bradshaw), Carole Shelley (Fräulein Schneider)",
+   "notes": "Filmed from the right balcony, lots of obstruction.<br><br>Video also appears in the 1999 press-reels, however this has a date and is traded out as its own video.",
+   "giftStatus": "Never Gift",
+   "type": "Bootleg",
+   "format": "VOB + Smalls",
+   "size": "1.97 GB",
+   "formatFull": "VOB + Smalls – 1.97 GB",
+   "venue": "",
+   "city": "",
+   "mediaType": "Video",
+   "amountRecorded": "Highlights",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/2009575",
+   "copyText": "Cabaret – Second Broadway Revival – 24/03/2001 – Unknown – https://encora.it/recordings/2009575",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20010324.000054
   }
  ]
 }
