@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T14:56:58",
+ "generated": "2027-01-02T14:57:20",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -4214,6 +4214,34 @@
    "language": "English",
    "extraInfo": "Tracked",
    "sortKey": 20010511.000079
+  },
+  {
+   "id": "80",
+   "category": "musical",
+   "title": "Cats",
+   "tour": "West End",
+   "date": "26/04/2002",
+   "matinee": "",
+   "master": "Unknown",
+   "cast": "Chrissie Hammond (Grizabella), Junix Inocian (Old Deuteronomy), Gareth Snook (Gus/Bustopher Jones/Growltiger), Alexis Owen Hobbs (Bombalurina), Jack Rebaldi (Munkustrap), John Partridge (Rum Tum Tugger), Barbara King (Demeter), Ross Finnie (Skimbleshanks), Adrian Edmeades (Mungojerrie), Lynsey Britton (Rumpleteazer), Louisa Shaw (Jellylorum/Griddlebone), Susie Fenwick (Jennyanydots), Ben Tyrrell (Mr. Mistoffelees), Caroline Bagnall (Jemima)",
+   "notes": "",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "MP3",
+   "size": "125 MB",
+   "formatFull": "MP3 – 125 MB",
+   "venue": "New London Theatre",
+   "city": "London, United Kingdom",
+   "mediaType": "Audio",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/3430",
+   "copyText": "Cats – West End – 26/04/2002 – Unknown – https://encora.it/recordings/3430",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "Tracked",
+   "sortKey": 20020426.00008
   }
  ]
 }
