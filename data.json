@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T14:34:13",
+ "generated": "2027-01-02T14:34:49",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -4100,6 +4100,36 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20170000.000075
+  },
+  {
+   "id": "76",
+   "category": "musical",
+   "title": "Catch Me If You Can",
+   "tour": "Broadway",
+   "date": "27/04/2011",
+   "matinee": "",
+   "master": "NYCG8R",
+   "cast": "Aaron Tveit (Frank Abagnale Jr.), Norbert Leo Butz (Agent Carl Hanratty), Tom Wopat (Frank Abagnale Sr.), Rachel deBenedet (Paula Abagnale), Kerry Butler (Brenda Strong), Linda Hart (Carol Strong), Timothy McCuen Piggee (Agent Cod)",
+   "notes": "A nice capture of the short lived show. Disc also includes around 100 minutes of interviews, B-Roll, behind the scenes, etc. Great video with nice picture and clear sound. A",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "VOB + Smalls",
+   "size": "4.31 GB",
+   "formatFull": "VOB + Smalls – 4.31 GB",
+   "venue": "Neil Simon Theatre",
+   "city": "New York, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/1356",
+   "copyText": "Catch Me If You Can – Broadway – 27/04/2011 – NYCG8R – https://encora.it/recordings/1356",
+   "subtitleLangs": [
+    "PT"
+   ],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20110427.000076
   }
  ]
 }
