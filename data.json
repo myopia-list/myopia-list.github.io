@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T15:04:11",
+ "generated": "2027-01-02T15:04:58",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -4643,6 +4643,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20251100.000094
+  },
+  {
+   "id": "95",
+   "category": "musical",
+   "title": "Chess",
+   "tour": "Baden, Austria",
+   "date": "22/08/2025",
+   "matinee": "",
+   "master": "AugustusGloopApologist",
+   "cast": "Femke Soetenga (Florence Vassy), Drew Sarich (Freddie Trumper), Mark Seibert (Anatoly Sergievsky), Ann Mandrella (Svetlana Sergievsky), Reinwald Kranner (The Arbiter), Georgij Makazaria (Molokov), Boris Pfeifer (Walter), Anetta Szabo (Ensemble), Marjeta Urch (Ensemble), Michael Konicek (Ensemble)",
+   "notes": "Drew Sarich ate up Pity the Child.<br>A few times a head pops up in the bottom left corner but no action restricted.<br><br>NFT until February 2, 2026 except through AugustusGloopApologist and nichtsnichtsgarnichts<br>Previous NFT Date: February 2, 2026",
+   "giftStatus": "Never Gift",
+   "type": "Bootleg",
+   "format": "MP4",
+   "size": "8.84 GB",
+   "formatFull": "MP4 – 8.84 GB",
+   "venue": "Stadttheater Baden",
+   "city": "Baden bei Wien, Austria",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "02/02/2026",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/2021000",
+   "copyText": "Chess – Baden, Austria – 22/08/2025 – AugustusGloopApologist – https://encora.it/recordings/2021000",
+   "subtitleLangs": [],
+   "language": "German",
+   "extraInfo": "Language – German",
+   "sortKey": 20250822.000095
   }
  ]
 }
