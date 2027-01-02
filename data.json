@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T14:20:34",
+ "generated": "2027-01-02T14:21:04",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -3448,6 +3448,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20240600.000052
+  },
+  {
+   "id": "53",
+   "category": "musical",
+   "title": "Cabaret",
+   "tour": "Vienna (Volksoper)",
+   "date": "00/03/2024",
+   "matinee": "",
+   "master": "AugustusGloopApologist",
+   "cast": "Ruth Brauer Kvam (Emcee), Bettina Mönch (Sally Bowles), Oliver Liebl (Clifford Bradshaw), Angelika Kirchschlager (Fräulein Schneider), Robert Meyer 2 (Herr Schultz), Peter Lesiak (Ernst Ludwig), Johanna Arrouas (Fräulein Kost), Jonathan Hamouda Kügler (Max), Matthias Trattner (Ensemble), Fabian Lukas Raup (Ensemble), Kevin Perry (Ensemble), Thomas Höfner (Ensemble), David Eisinger (Ensemble), Tara Randell (Ensemble), Eva Zamostny (Ensemble), Anja Štruc (Ensemble), Eva Prenner (Ensemble), Jennifer Pöll (Ensemble)",
+   "notes": "Occasional head obstruction, heads not visible for two scenes at the very top of the stage, some spotlight washout, great closeups throughout, good capture of this amazing production.<br>Previous NFT Date: May 8, 2024",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "MP4",
+   "size": "7.47 GB",
+   "formatFull": "MP4 – 7.47 GB",
+   "venue": "Volksoper",
+   "city": "",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/1156739",
+   "copyText": "Cabaret – Vienna (Volksoper) – 00/03/2024 – AugustusGloopApologist – https://encora.it/recordings/1156739",
+   "subtitleLangs": [],
+   "language": "German",
+   "extraInfo": "Language – German",
+   "sortKey": 20240300.000053
   }
  ]
 }
