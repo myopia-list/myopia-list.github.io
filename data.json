@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T01:02:33",
+ "generated": "2027-01-02T01:03:14",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -2444,6 +2444,34 @@
    "language": "English",
    "extraInfo": "Tracked",
    "sortKey": 20170226.000017
+  },
+  {
+   "id": "18",
+   "category": "concert",
+   "title": "Aaron Tveit in Concert",
+   "tour": "Irving Plaza",
+   "date": "11/06/2016",
+   "matinee": "",
+   "master": "ren598",
+   "cast": "Aaron Tveit (Performer), Carrie Manolakos (g/p Performer)",
+   "notes": "Full show originally shared to YouTube and ripped in highest quality (720p).",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "MP4",
+   "size": "986 MB",
+   "formatFull": "MP4 – 986 MB",
+   "venue": "Irving Plaza",
+   "city": "New York, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/1155165",
+   "copyText": "Aaron Tveit in Concert – Irving Plaza – 11/06/2016 – ren598 – https://encora.it/recordings/1155165",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20160611.000018
   }
  ]
 }
