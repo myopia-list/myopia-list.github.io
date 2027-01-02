@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T14:22:44",
+ "generated": "2027-01-02T14:24:18",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -3590,6 +3590,36 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20240715.000057
+  },
+  {
+   "id": "58",
+   "category": "musical",
+   "title": "Cabaret",
+   "tour": "Fifth West End Revival",
+   "date": "00/03/2022",
+   "matinee": "",
+   "master": "Jagweed",
+   "cast": "Eddie Redmayne (Emcee), Emily Benjamin (u/s Sally Bowles), Omari Douglas (Clifford Bradshaw), Liza Sadovy (Fräulein Schneider), Elliot Levey (Herr Schultz), Stewart Clarke (Ernst Ludwig), Anna-Jane Casey (Fräulein Kost/Fritzie), Sally Frith (Frenchie), Andre Refig (Max), Daniel Perry (Victor), Theo Maddix (Lulu), Christopher Tendai (Bobby), Sophie Maria Wojna (Rosie), Ela Lisondra (s/w Helga), Matthew Gent (Hans), Lillie-Pearl Wildman (Texas)",
+   "notes": "This is the only known recording of Emily Benjamin in the role of Sally Bowles with the original West End revival cast. I would say this is a near perfect capture of this production; very little obstruction, steady, with a mix of wides, mediums and close ups. Recording includes the curtain call and marquee.<br>Previous NFT Date: May 7, 2023",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "M4V",
+   "size": "9.96 GB",
+   "formatFull": "M4V – 9.96 GB",
+   "venue": "Kit Kat Club at the Playhouse",
+   "city": "London, United Kingdom",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/1129265",
+   "copyText": "Cabaret – Fifth West End Revival – 00/03/2022 – Jagweed – https://encora.it/recordings/1129265",
+   "subtitleLangs": [
+    "EN"
+   ],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20220300.000058
   }
  ]
 }
