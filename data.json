@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T01:39:24",
+ "generated": "2027-01-02T01:40:33",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -2956,6 +2956,36 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20111115.000035
+  },
+  {
+   "id": "36",
+   "category": "musical",
+   "title": "Assassins",
+   "tour": "Broadway",
+   "date": "10/04/2004",
+   "matinee": "",
+   "master": "Unknown",
+   "cast": "Michael Cerveris (John Wilkes Booth), Denis O'Hare (Charles Guiteau), James Barbour (Leon Czolgosz), Mario Cantone (Samuel Byck), Jeffrey Kuhn (Giuseppe Zangara), Mary Catherine Garrison (Lynette \"Squeaky\" Fromme), Neil Patrick Harris (Lee Harvey Oswald/Balladeer), Becky Ann Baker (Sara Jane Moore), Marc Kudisch (The Proprietor), Alexander Gemignani (John Hinckley Jr.), Eamon Foley (Billy), James Clow (James Blaine/President Gerald Ford), Merwin Foard (President James Garfield)",
+   "notes": "THIS IS NOT THE APRIL 4TH STAGE-SHOT! THIS IS APRIL 10TH SHOT FROM THE LEFT MEZZANINE. ALL COPIES WITH APRIL 4TH ON THE MENU ARE RE-AUTHORED DISCS OF APRIL 10TH. THIS IS SHOT FROM LEFT MEZZANINE, NOT THE PIGERTY APRIL 4TH THAT’S A FULL STAGE-SHOT AND NOT CIRCULATING AT THE MOMENT! READ THE NOTES, LOOK AT THE FORMAT AND SEE THE SCREENCAPS!<br><br>Amazing quality; shot from left mezzanine, nicest I have seen of this show A+<br><br>After rummaging through old trading sites and checking different videos, April 10th (the version with no generation loss) is the correct date for this video and is from the master copy. This master's videos are notorious for having playback glitches and this video is an example of that. While there's no real fix for the glitchy playback, it has been recommended on sites to convert the disc to an MKV file or play it through certain apps, specifically the Mac DVD player app. This video is most commonly mislabeled and listed as April 4th (which is due to some traders in the past re-authoring the master disc), but has also been listed as April 20th, 24th, and has even been mixed up with the May 29th video. Check your copy against the screencaps with the menu to see which one you have.<br><br>THIS IS NOT THE APRIL 4TH STAGE-SHOT! THIS IS APRIL 10TH SHOT FROM THE LEFT MEZZANINE. ALL COPIES WITH APRIL 4TH ON THE MENU ARE RE-AUTHORED DISCS OF APRIL 10TH. THIS IS SHOT FROM LEFT MEZZANINE, NOT THE PIGERTY APRIL 4TH THAT’S A FULL STAGE-SHOT AND NOT CIRCULATING AT THE MOMENT! READ THE NOTES, LOOK AT THE FORMAT AND SEE THE SCREENCAPS!<br><br>This video is most commonly mislabeled and listed as April 4th (which is due to some traders in the past re-authoring the master disc), but has also been listed as April 20th, 24th, and has even been mixed up with the May 29th video. Check your copy against the screencaps with the menu to see which one you have.",
+   "giftStatus": "Never Gift",
+   "type": "Bootleg",
+   "format": "VOB",
+   "size": "3.58 GB",
+   "formatFull": "VOB – 3.58 GB",
+   "venue": "Studio 54",
+   "city": "New York, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/2017180",
+   "copyText": "Assassins – Broadway – 10/04/2004 – Unknown – https://encora.it/recordings/2017180",
+   "subtitleLangs": [
+    "EN"
+   ],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20040410.000036
   }
  ]
 }
