@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T14:28:11",
+ "generated": "2027-01-02T14:29:55",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -3872,6 +3872,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 19980000.000067
+  },
+  {
+   "id": "68",
+   "category": "musical",
+   "title": "Cabaret",
+   "tour": "First Broadway Revival",
+   "date": "21/10/1987",
+   "matinee": "",
+   "master": "Unknown",
+   "cast": "Joel Grey (Emcee), Alyson Reed (Sally Bowles), Gregg Edelman (Clifford Bradshaw), Regina Resnik (Fräulein Schneider), Werner Klemperer (Herr Schultz), David Staller (Ernst Ludwig), Nora Mae Lyng (Fräulein Kost)",
+   "notes": "Full show, recorded by an audience member. Different from both the 1988 Broadway video and the 1987 Pre-Broadway Tour video.<br><br>At least three versions exist: one that's 4.19 GB, is lower quality and contains an ad for Sweeney Todd, one that's 4.01 GB which is complete, and one that's 3.96 GB which is missing the Cabaret name in lights at the beginning. The sixth screenshot shows a comparison between the 3.96, the 4.01 and the original second screenshot in this entry, possibly the 4.19.<br><br>Descriptions from various traders' lists:<br>Different from previous ones, this newly discovered video was probably done on the tour leading to Broadway; great sound and very well filmed with nice closeups.<br>|<br>Different from previous ones, this newly discovered video was probably done on the tour leading to Broadway, great sound and very well filmed with nice closeups. Small differences from the later revival - Sally was still wearing the red dress from the 1966 production for “Don’t Tell Mama as opposed to the lingerie she wore for the Broadway revival, plus Cliff pretends to be Russian instead of English when Sally first calls him. Also, Don't Tell Mama ends as it originally did, rather than the ammended ending created later into the production.<br>|<br>Video of the first Broadway revival, which I presume is from the last preview before the revival opened on October 22nd. Filmed from the orchestra with few zooms - but that's a plus! The show has lively full stage choreography and you don't want to miss it. You're able to see the set well, but faces are a little more difficult. Joel Grey is golden. Incredibly good for it's age and with very good sound. Missing a couple parts - video jumps from halfway through So What? to after Don't Tell Mama.<br>(This doesn't seem to happen in the ones currently circulating.)",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "VOB + Smalls",
+   "size": "4.19 GB",
+   "formatFull": "VOB + Smalls – 4.19 GB",
+   "venue": "",
+   "city": "",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/23073",
+   "copyText": "Cabaret – First Broadway Revival – 21/10/1987 – Unknown – https://encora.it/recordings/23073",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 19871021.000068
   }
  ]
 }
