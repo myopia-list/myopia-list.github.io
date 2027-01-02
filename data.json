@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T01:42:03",
+ "generated": "2027-01-02T01:42:26",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -3074,6 +3074,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20190811.000039
+  },
+  {
+   "id": "40",
+   "category": "musical",
+   "title": "Beauty and the Beast (Disneyland)",
+   "tour": "Disneyland",
+   "date": "1993",
+   "matinee": "",
+   "master": "Unknown",
+   "cast": "Stephanie J. Block (Belle), Kelly Baldwin (Belle)",
+   "notes": "Nice DVD with menu and different performances of Beauty and the Beast in the Disney Parks, as well as the Oscar performance from 1992. Recorded in 1993 or 1994.",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "VOB + Smalls",
+   "size": "3.67 GB",
+   "formatFull": "VOB + Smalls – 3.67 GB",
+   "venue": "Disneyland",
+   "city": "Anaheim, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/1128459",
+   "copyText": "Beauty and the Beast (Disneyland) – Disneyland – 1993 – Unknown – https://encora.it/recordings/1128459",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 19930000.00004
   }
  ]
 }
