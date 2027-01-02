@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T01:45:48",
+ "generated": "2027-01-02T01:46:41",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -3308,6 +3308,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20121223.000047
+  },
+  {
+   "id": "48",
+   "category": "musical",
+   "title": "The Book Thief",
+   "tour": "Coventry",
+   "date": "00/09/2023",
+   "matinee": "",
+   "master": "hitmewithyourbethshot",
+   "cast": "Obioma Ugoala (Narrator | Death), Eirini Louskou (Liesel), Oliver Gordon (Rudy), Jack Lord (Hans Hubermann), Mina Anwar (Rosa Hubermann), Daniel Krikler (Max Vandenberg), Mark Dugdale (Alex Steiner), Michal Horowicz (Max's Mother), Katy Clayton (Liesel's Mother)",
+   "notes": "Previous NFT Date: February 29, 2024",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "MTS",
+   "size": "13.7 GB",
+   "formatFull": "MTS – 13.7 GB",
+   "venue": "Belgrade Coventry",
+   "city": "Coventry, United Kingdom",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/1148374",
+   "copyText": "The Book Thief – Coventry – 00/09/2023 – hitmewithyourbethshot – https://encora.it/recordings/1148374",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20230900.000048
   }
  ]
 }
