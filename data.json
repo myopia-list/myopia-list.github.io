@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T15:04:58",
+ "generated": "2027-01-02T15:05:54",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -4671,6 +4671,34 @@
    "language": "German",
    "extraInfo": "Language – German",
    "sortKey": 20250822.000095
+  },
+  {
+   "id": "96",
+   "category": "musical",
+   "title": "Chess",
+   "tour": "First Broadway Revival",
+   "date": "21/05/2026",
+   "matinee": "",
+   "master": "onehandonmycamera",
+   "cast": "Lea Michele (Florence Vassy), Aaron Tveit (Freddie Trumper), Nicholas Christopher (Anatoly Sergievsky), Hannah Cruz (Svetlana Sergievsky), Bryce Pinkham (The Arbiter), Bradley Dean (Molokov), Sean Allan Krill (Walter)",
+   "notes": "Previous NFT Date: December 1, 2026",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "MP4",
+   "size": "10.3 GB",
+   "formatFull": "MP4 – 10.3 GB",
+   "venue": "Imperial Theatre",
+   "city": "New York, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/2033736",
+   "copyText": "Chess – First Broadway Revival – 21/05/2026 – onehandonmycamera – https://encora.it/recordings/2033736",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20260521.000096
   }
  ]
 }
