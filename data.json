@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T14:32:51",
+ "generated": "2027-01-02T14:33:13",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -4042,6 +4042,34 @@
    "language": "English",
    "extraInfo": "Untracked",
    "sortKey": 20261007.000073
+  },
+  {
+   "id": "74",
+   "category": "concert",
+   "title": "Casey Likes in Concert",
+   "tour": "Casey Likes: Back to the Past",
+   "date": "30/08/2025",
+   "matinee": "",
+   "master": "Pro-Shot",
+   "cast": "Casey Likes (Performer)",
+   "notes": "Screen recording of the livestream. Multiple formats exist.",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Pro-Shot",
+   "format": "MP4",
+   "size": "6.27 GB",
+   "formatFull": "MP4 – 6.27 GB",
+   "venue": "54 Below",
+   "city": "New York, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/2030081",
+   "copyText": "Casey Likes in Concert – Casey Likes: Back to the Past – 30/08/2025 – Pro-Shot – https://encora.it/recordings/2030081",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20250830.000074
   }
  ]
 }
