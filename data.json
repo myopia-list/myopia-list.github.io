@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T01:48:17",
+ "generated": "2027-01-02T02:04:47",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -3392,6 +3392,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20230500.00005
+  },
+  {
+   "id": "51",
+   "category": "musical",
+   "title": "The Braille Legacy",
+   "tour": "Off-West End",
+   "date": "2017",
+   "matinee": "",
+   "master": "kit/streatfeild",
+   "cast": "Jack Wolfe (Louis Braille), Ashley Stillburn (Monsieur Dufau), Jason Broderick(Gabriel), Taite-Elliot Drew (Parisian Gentleman), Will HaswellDoctor Berger), Lottie Henshall (Rose Barbier de la Serre), Sarah-Marie Maxwell (Parisian Lady), Matthew McDonald (President of the Assembly),Kate Milner Evans (Mme. Marie Barbier de la Serre), Janet Mooney (Mme. Deschamps), Ceili O'Connor (Madame Demeziere),Michael Remick (Captain Charles Barbier de la Serre)",
+   "notes": "gifted from Master on Tumblr; this recording is not on Encora; tracked audio (songs only). Master's raw files and remastered files.",
+   "giftStatus": "Never Gift",
+   "type": "Bootleg",
+   "format": "MP3",
+   "size": "73.5 MB",
+   "formatFull": "MP3 – 73.5 MB; MP3 – 56.3 MB",
+   "venue": "",
+   "city": "",
+   "mediaType": "Audio",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/1",
+   "copyText": "The Braille Legacy – Off-West End – 2017 – kit/streatfeild – https://encora.it/recordings/1",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "Tracked and untracked files",
+   "sortKey": 20170000.000051
   }
  ]
 }
