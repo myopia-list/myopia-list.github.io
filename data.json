@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T14:58:09",
+ "generated": "2027-01-02T14:58:28",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -4300,6 +4300,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 19970800.000082
+  },
+  {
+   "id": "83",
+   "category": "musical",
+   "title": "Cats",
+   "tour": "Third Muny Revival",
+   "date": "25/07/2010",
+   "matinee": "",
+   "master": "SunsetBlvd79",
+   "cast": "Stephanie J. Block (Grizabella), Ken Page (Old Deuteronomy), Michael Brian Dunn (Gus/Bustopher Jones/Growltiger), Julie Tolivar (Bombalurina), Lara Teeter (Munkustrap), Kevin Loreque (Rum Tum Tugger), Lisa Karlin (Demeter), Kiira Schmidt (Cassandra), Drew Humphrey (Skimbleshanks), Ryan Breslin (Mungojerrie), Lauren Masiello (Rumpleteazer), Heather Mieko (Jellylorum), Christine Negherbon (Jennyanydots), Joseph Medeiros (Mr. Mistoffelees), AJ Hughes (Macavity/Plato/Rumpus Cat), Joey Dudding (Alonzo), Alex DeLeo (Tumblebrutus), Laura Irion (Sillabub), Sarah Kay Marchetti (Victoria), Anne Markt (The Cats Chorus), Kelly O'Neill (The Cats Chorus), Charles Osborne (The Cats Chorus), Ted Stevenson (The Cats Chorus)",
+   "notes": "Part of the 2010 Muny Season in St. Louis, which usually draws big Broadway names, as demonstrated here. Stephanie does a fantastic job as Grizabella here, as does Ken recreating his Old Deuteronomy from the original Broadway cast. A-<br><br>T/W: This video contains a PETA advertisement at the beginning, which contains graphic images and may be distressing.  This was included by the master on release.",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "VOB + Smalls",
+   "size": "4.23 GB",
+   "formatFull": "VOB + Smalls – 4.23 GB",
+   "venue": "The Muny",
+   "city": "St. Louis, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/13316",
+   "copyText": "Cats – Third Muny Revival – 25/07/2010 – SunsetBlvd79 – https://encora.it/recordings/13316",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20100725.000083
   }
  ]
 }
