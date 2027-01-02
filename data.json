@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T15:03:05",
+ "generated": "2027-01-02T15:03:34",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -4582,6 +4582,36 @@
    "language": "English",
    "extraInfo": "Untracked",
    "sortKey": 20180218.000092
+  },
+  {
+   "id": "93",
+   "category": "musical",
+   "title": "Chess",
+   "tour": "West End",
+   "date": "1988 (2)",
+   "matinee": "",
+   "master": "Unknown",
+   "cast": "Grainne Renihan (Florence Vassy), Anthony Stewart Head (Freddie Trumper), David Burt (Anatoly Sergievsky), Ria Jones (Svetlana Sergievsky), Tom Jobe (The Arbiter), John Turner (Molokov), Kevin Colson (Walter)",
+   "notes": "Act 1 was recorded on June 15th, 1988, Act 2 was recorded on November 15th, 1988. Not to be confused with the much lower quality video featuring the same cast.<br><br>The quality of the second act is dramatically worse. There are heads, extended blackouts, warbling audio, and the master moves around a lot, making noise that's louder than the performance.<br><br>The subtitles are missing two or three lines of incidental dialogue that are impossible to make out and aren't in any version of the libretto or the two other videos of this production.",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "MPG",
+   "size": "2.3 GB",
+   "formatFull": "MPG – 2.3 GB",
+   "venue": "Prince Edward Theatre",
+   "city": "London, United Kingdom",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/2013909",
+   "copyText": "Chess – West End – 1988 (2) – Unknown – https://encora.it/recordings/2013909",
+   "subtitleLangs": [
+    "EN"
+   ],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 19880000.000093
   }
  ]
 }
