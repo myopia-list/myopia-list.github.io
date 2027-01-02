@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T01:38:08",
+ "generated": "2027-01-02T01:38:35",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -2872,6 +2872,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20170727.000032
+  },
+  {
+   "id": "33",
+   "category": "musical",
+   "title": "Annie",
+   "tour": "Fourth US National Tour",
+   "date": "00/02/2025",
+   "matinee": "",
+   "master": "MTTZ",
+   "cast": "Hazel Vogel (Annie), Stefanie Londino (Miss Hannigan), Christopher Swan (Oliver \"Daddy\" Warbucks), Julia Nicole Hunter (Grace Farrell), Rhett Guter (Rooster Hannigan), Nora West (Duffy), Aria Valentina Aldea (Pepper), Olive Ross-Kline (Molly), Isabella De Souza Moore (Lily St. Regis), Anna Dillon (July), Kylie Noelle Patterson (Tessie), Lizette Carreon (Kate), Mark Woodard (Franklin D. Roosevelt/Assistant Dog Catcher), Nick Abbott (Drake/Fred McCracken/Bundles), Matt Gibson (Bert Healy/Howe), Caroline Glazier (Bonnie Boylan/Annette), Alloria Frayser (Connie Boylan/Cecille), Savannah Fisher (Ronnie Boylan/Mrs. Greer), Drew Tanabe (Jimmy Johnson/Morgenthau), Melinda Parrett (Mrs. Pugh/Sophie/Perkins), Kevin the Dog (Sandy), Anthony Dasilva (Hull/Apple Seller/Sound Effects Man), Danny Lindgren (Ickes/Justice Brandeis/Lieutenant Ward), Ryan Mulvaney (Ensemble)",
+   "notes": "Excellent capture of this cute tour! Shot with alternate camera in a great mix of wides, mediums, and close-ups. Some washout on wider shots. Some wandering, shaking, and re-adjusting throughout. Some disruptive audience noises. Slight focus on the dog when the dog is onstage — can you blame me? Overall an excellent capture.<br><br>Previous NFT Date: November 5, 2025",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "MP4",
+   "size": "9.4 GB",
+   "formatFull": "MP4 – 9.4 GB",
+   "venue": "",
+   "city": "",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/2013305",
+   "copyText": "Annie – Fourth US National Tour – 00/02/2025 – MTTZ – https://encora.it/recordings/2013305",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20250200.000033
   }
  ]
 }
