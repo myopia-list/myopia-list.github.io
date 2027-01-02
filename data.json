@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T14:32:18",
+ "generated": "2027-01-02T14:32:51",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -4014,6 +4014,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20141120.000072
+  },
+  {
+   "id": "73",
+   "category": "musical",
+   "title": "Cabaret",
+   "tour": "Fifth West End Revival",
+   "date": "07/10/2026",
+   "matinee": "",
+   "master": "Thetimeisnear",
+   "cast": "Skylar Astin (Emcee), Sarah Hyland (Sally Bowles), Baker Mukasa (Clifford Bradshaw), Lindsay Atherton (Fräulein Schneider), Robert Hands (Herr Schultz), Ronan Burns (Ernst Ludwig), Kirsty Anne Shaw (Fräulein Kost/Fritzie), Ellie Mitchell (Frenchie), Adrian Grove (Max), Joe Atkinson (Victor), Nicky Wong Rush (Lulu), Xavion Campbell Brown (Bobby), Olivia-Rose Deer (Rosie), Lily Frances (Helga), Anya Ferdinand (Texas)",
+   "notes": "",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "M4A",
+   "size": "66.9 MB",
+   "formatFull": "M4A – 66.9 MB",
+   "venue": "Kit Kat Club at the Playhouse",
+   "city": "London, United Kingdom",
+   "mediaType": "Audio",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/2043651",
+   "copyText": "Cabaret – Fifth West End Revival – 07/10/2026 – Thetimeisnear – https://encora.it/recordings/2043651",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "Untracked",
+   "sortKey": 20261007.000073
   }
  ]
 }
