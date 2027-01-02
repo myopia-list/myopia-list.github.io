@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T14:57:20",
+ "generated": "2027-01-02T14:57:40",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -4242,6 +4242,34 @@
    "language": "English",
    "extraInfo": "Tracked",
    "sortKey": 20020426.00008
+  },
+  {
+   "id": "81",
+   "category": "musical",
+   "title": "Cats",
+   "tour": "Warsaw",
+   "date": "25/05/2004",
+   "matinee": "",
+   "master": "Unknown",
+   "cast": "Joanna Wegrzynowska (Grizabella), Andrzej Kostrzewski (Old Deuteronomy), Wojciech Paszkowski (Gus/Bustopher Jones/Growltiger), Patrycja Wódz (Bombalurina), Michal Norkowski (Munkustrap), Jakub Szydłowski (Rum Tum Tugger), Ewa Lachowicz (Demeter), Katarzyna Gaweł-Stańkowska (Cassandra), Wojciech Socha (Skimbleshanks), Paweł Strymiński (Mungojerrie), Magdalena Krylik (Rumpleteazer), Anna Sztejner (Jellylorum), Izabela Bujniewicz (Jennyanydots), Krzysztof Swaczyna (Mr. Mistoffelees), Grzegorz Suski (Macavity), Andrzej Pienko (Alonzo), Michał Piróg (Tumblebrutus/Rumpus Cat), Ewa Wlazłowska (Jemima), Nijole Henning (Electra), Marta Smuk (Griddlebone), Łukasz Zagrobelny (Victor), Marcin Olszewski (Coricopat), Beata Staniek (Tantomile), Natalia Marta Wojciechowska (Victoria), Anna Julia Dębowska (Fraszka), Agnieszka Jaroszyńska (Fantazia)",
+   "notes": "Non-replica production. Original AVI file converted to DVD. Production had a double cast, so unclear who the full cast is (previous names listed were part of the creative team).",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "AVI",
+   "size": "2.69 GB",
+   "formatFull": "AVI – 2.69 GB",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warsaw, Poland",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/26965",
+   "copyText": "Cats – Warsaw – 25/05/2004 – Unknown – https://encora.it/recordings/26965",
+   "subtitleLangs": [],
+   "language": "Polish",
+   "extraInfo": "Language – Polish",
+   "sortKey": 20040525.000081
   }
  ]
 }
