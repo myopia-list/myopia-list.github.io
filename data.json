@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T01:01:12",
+ "generated": "2027-01-02T01:01:39",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -2360,6 +2360,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20180929.000014
+  },
+  {
+   "id": "15",
+   "category": "concert",
+   "title": "Aaron Tveit in Concert",
+   "tour": "Mercyhurst University",
+   "date": "03/05/2023",
+   "matinee": "",
+   "master": "Unknown",
+   "cast": "Aaron Tveit (Performer)",
+   "notes": "Full show, originally uploaded to YouTube. Ripped in highest quality (720p).",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "MP4",
+   "size": "330 MB",
+   "formatFull": "MP4 – 330 MB",
+   "venue": "Mercyhurst University",
+   "city": "Erie, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/1155163",
+   "copyText": "Aaron Tveit in Concert – Mercyhurst University – 03/05/2023 – Unknown – https://encora.it/recordings/1155163",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20230503.000015
   }
  ]
 }
