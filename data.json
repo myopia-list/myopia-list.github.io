@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T01:03:56",
+ "generated": "2027-01-02T01:04:23",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -2500,6 +2500,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20261006.000019
+  },
+  {
+   "id": "20",
+   "category": "concert",
+   "title": "Aaron Tveit in Concert",
+   "tour": "Smith Center, Las Vegas",
+   "date": "29/09/2018",
+   "matinee": "",
+   "master": "Unknown",
+   "cast": "Aaron Tveit (Performer)",
+   "notes": "Songs only.",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "MP3",
+   "size": "90 MB",
+   "formatFull": "MP3 – 90 MB",
+   "venue": "The Smith Center for the Performing Arts",
+   "city": "Las Vegas, United States",
+   "mediaType": "Audio",
+   "amountRecorded": "Highlights",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/1127374",
+   "copyText": "Aaron Tveit in Concert – Smith Center, Las Vegas – 29/09/2018 – Unknown – https://encora.it/recordings/1127374",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "Tracked",
+   "sortKey": 20180929.00002
   }
  ]
 }
