@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T01:02:07",
+ "generated": "2027-01-02T01:02:33",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -2416,6 +2416,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20170225.000016
+  },
+  {
+   "id": "17",
+   "category": "concert",
+   "title": "Aaron Tveit in Concert",
+   "tour": "Providence, Rhode Island",
+   "date": "26/02/2017",
+   "matinee": "",
+   "master": "Unknown",
+   "cast": "Aaron Tveit (Performer)",
+   "notes": "",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "MP3",
+   "size": "98.5 MB",
+   "formatFull": "MP3 – 98.5 MB",
+   "venue": "Veterans Memorial Auditorium",
+   "city": "Providence, United States",
+   "mediaType": "Audio",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/1140840",
+   "copyText": "Aaron Tveit in Concert – Providence, Rhode Island – 26/02/2017 – Unknown – https://encora.it/recordings/1140840",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "Tracked",
+   "sortKey": 20170226.000017
   }
  ]
 }
