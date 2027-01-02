@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T14:34:49",
+ "generated": "2027-01-02T14:56:11",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -4130,6 +4130,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20110427.000076
+  },
+  {
+   "id": "77",
+   "category": "musical",
+   "title": "Catch Me If You Can",
+   "tour": "Pre-Broadway / 5th Avenue Theatre",
+   "date": "15/08/2009",
+   "matinee": "",
+   "master": "SJ Bernly",
+   "cast": "Aaron Tveit (Frank Abagnale Jr.), Norbert Leo Butz (Agent Carl Hanratty), Tom Wopat (Frank Abagnale Sr.), Rachel deBenedet (Paula Abagnale), Kerry Butler (Brenda Strong), Linda Hart (Carol Strong)",
+   "notes": "Some very quick blackouts, none lasting more than 30 seconds or so. Very little obstruction, just heads on the bottom and the right, mostly in wideshots, and they're hardly noticeable.",
+   "giftStatus": "Never Gift",
+   "type": "Bootleg",
+   "format": "VOB + Smalls",
+   "size": "5.09 GB",
+   "formatFull": "VOB + Smalls – 5.09 GB",
+   "venue": "5th Avenue Theatre",
+   "city": "Seattle, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/1355",
+   "copyText": "Catch Me If You Can – Pre-Broadway / 5th Avenue Theatre – 15/08/2009 – SJ Bernly – https://encora.it/recordings/1355",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20090815.000077
   }
  ]
 }
