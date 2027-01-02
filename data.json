@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T14:27:01",
+ "generated": "2027-01-02T14:27:25",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -3788,6 +3788,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20141129.000064
+  },
+  {
+   "id": "65",
+   "category": "musical",
+   "title": "Cabaret",
+   "tour": "Fifth West End Revival",
+   "date": "00/10/2025",
+   "matinee": "",
+   "master": "Jagweed",
+   "cast": "Reeve Carney (Emcee), Eva Noblezada (Sally Bowles), Baker Mukasa (Clifford Bradshaw), Ruthie Henshall (Fräulein Schneider), Robert Hands (Herr Schultz), Lucas Koch (Ernst Ludwig), Alexandra Regan (u/s Fräulein Kost), Lucy Young (s/w Frenchie), Adrian Grove (Max), Joe Atkinson (Victor), Manu Sarswat (s/w Lulu), Xavion Campbell Brown (Bobby), Ela Lisondra (s/w Rosie), Olivia-Rose Deer (Helga), Tom Scanlon (Hans), Anya Ferdinand (Texas)",
+   "notes": "Filmed in 4K. External audio used. Excellent recording of this replacement cast. A must see for any fans of Eva and Reeve. Some focus issues throughout. Recording includes the curtain call and marquee.<br><br>Previous NFT Date: May 31, 2026",
+   "giftStatus": "Never Gift",
+   "type": "Bootleg",
+   "format": "MP4",
+   "size": "9.94 GB",
+   "formatFull": "MP4 – 9.94 GB",
+   "venue": "Kit Kat Club at the Playhouse",
+   "city": "London, United Kingdom",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/2022820",
+   "copyText": "Cabaret – Fifth West End Revival – 00/10/2025 – Jagweed – https://encora.it/recordings/2022820",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20251000.000065
   }
  ]
 }
