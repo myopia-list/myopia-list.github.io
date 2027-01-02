@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T14:58:28",
+ "generated": "2027-01-02T14:59:04",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -4328,6 +4328,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20100725.000083
+  },
+  {
+   "id": "84",
+   "category": "musical",
+   "title": "Cats",
+   "tour": "Czech Republic",
+   "date": "31/05/2013",
+   "matinee": "",
+   "master": "Pro-Shot",
+   "cast": "Alena Antalová (Grizabella), Petr Gazdík (Old Deuteronomy), Ladislav Kolář (Gus), Svetlana Janotová (Bombalurina), Peter Pecha (u/s Rum Tum Tugger), Ivana Vaňková (Demeter), Jiří Mach (Skimbleshanks), Milan Němec (Bustopher Jones), Robert Rozsochatecký (Mungojerrie), Jana Tesařová (Rumpleteazer), Barbora Remišová (Jellylorum), Lenka Janíková (Jennyanydots), Vaclav Púčik (Mr. Mistoffelees), Marek Kolář (Macavity), Ondřej Studénka (Carbucketty), Eliška Skálová (Jemima), Lukáš Vlček (Asparagus), Kristýna Przebindová (Victoria)",
+   "notes": "Non-replica production. Taking place in a local night club, this production has quite a different interpretation of the songs. Multicam Proshot.",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Pro-Shot",
+   "format": "VOB",
+   "size": "3.56 GB",
+   "formatFull": "VOB – 3.56 GB",
+   "venue": "",
+   "city": "Brno, Czechia",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/29878",
+   "copyText": "Cats – Czech Republic – 31/05/2013 – Pro-Shot – https://encora.it/recordings/29878",
+   "subtitleLangs": [],
+   "language": "Czech",
+   "extraInfo": "Language – Czech",
+   "sortKey": 20130531.000084
   }
  ]
 }
