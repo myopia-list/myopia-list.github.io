@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T01:05:41",
+ "generated": "2027-01-02T01:06:35",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -2612,6 +2612,34 @@
    "language": "English",
    "extraInfo": "Tracked",
    "sortKey": 20180209.000023
+  },
+  {
+   "id": "24",
+   "category": "concert",
+   "title": "Aaron Tveit in Concert",
+   "tour": "Aaron Tveit Live! - Barrington Stage Company",
+   "date": "19/07/2021",
+   "matinee": "",
+   "master": "Pro-Shot",
+   "cast": "Aaron Tveit (Performer)",
+   "notes": "Encore streaming performance of Tony Award-winner Aaron Tveits concert due to popular demand! Singing beloved theatre, rock and pop favorites, Aarons performance — available for one weekend only — is sure to delight. Aaron dazzled BSC audiences in Company (2017), for which he won Broadway Worlds Regional award for Best Vocalist of the Decade, and is currently starring in Moulin Rouge! The Musical. Aarons Tony-winning performance is hailed as “staggeringly impressive” (Stage Left) and “gorgeous” (Entertainment Weekly).",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Pro-Shot",
+   "format": "MP4",
+   "size": "1.83 GB",
+   "formatFull": "MP4 – 1.83 GB",
+   "venue": "Barrington Stage Company - Boyd-Quinson Mainstage",
+   "city": "Pittsfield, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/1118133",
+   "copyText": "Aaron Tveit in Concert – Aaron Tveit Live! - Barrington Stage Company – 19/07/2021 – Pro-Shot – https://encora.it/recordings/1118133",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20210719.000024
   }
  ]
 }
