@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T14:24:43",
+ "generated": "2027-01-02T14:25:04",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -3648,6 +3648,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 19990000.000059
+  },
+  {
+   "id": "60",
+   "category": "musical",
+   "title": "Cabaret",
+   "tour": "Hof, Germany",
+   "date": "00/06/2022",
+   "matinee": "",
+   "master": "Rumpel",
+   "cast": "Uwe Kröger (Emcee/Customs Officer), Julia Leinweber (Sally Bowles), Skye MacDonald (u/s Clifford Bradshaw), Anja Stange (Fräulein Schneider), Ralf Hocke (Herr Schultz), Dominique Bals (Ernst Ludwig), Carolin Waltsgott (Fräulein Kost/Ensemble), Melanie Oster (Ensemble), Ismeria Urban (Ensemble), Pablo Martinez Garcia (Ensemble), Max Menéndez Vázquez (Ensemble)",
+   "notes": "Previous NFT Date: December 1, 2022",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "VOB + Smalls",
+   "size": "4.21 GB",
+   "formatFull": "VOB + Smalls – 4.21 GB",
+   "venue": "",
+   "city": "",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/1130594",
+   "copyText": "Cabaret – Hof, Germany – 00/06/2022 – Rumpel – https://encora.it/recordings/1130594",
+   "subtitleLangs": [],
+   "language": "German",
+   "extraInfo": "Language – German",
+   "sortKey": 20220600.00006
   }
  ]
 }
