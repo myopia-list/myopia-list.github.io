@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T01:06:35",
+ "generated": "2027-01-02T01:08:38",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -2636,10 +2636,40 @@
    "nftForever": false,
    "encora": "https://encora.it/recordings/1118133",
    "copyText": "Aaron Tveit in Concert – Aaron Tveit Live! - Barrington Stage Company – 19/07/2021 – Pro-Shot – https://encora.it/recordings/1118133",
-   "subtitleLangs": [],
+   "subtitleLangs": [
+    "EN"
+   ],
    "language": "English",
    "extraInfo": "",
    "sortKey": 20210719.000024
+  },
+  {
+   "id": "25",
+   "category": "concert",
+   "title": "Aaron Tveit in Concert",
+   "tour": "54 Below",
+   "date": "31/12/2018",
+   "matinee": "",
+   "master": "Unknown",
+   "cast": "Aaron Tveit (Performer)",
+   "notes": "An hour-long show. New years!",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "MP3",
+   "size": "125 MB",
+   "formatFull": "MP3 – 125 MB; MP3 – 90.2 MB",
+   "venue": "54 Below",
+   "city": "New York, United States",
+   "mediaType": "Audio",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/1123784",
+   "copyText": "Aaron Tveit in Concert – 54 Below – 31/12/2018 – Unknown – https://encora.it/recordings/1123784",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "Tracked and untracked files",
+   "sortKey": 20181231.000025
   }
  ]
 }
