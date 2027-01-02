@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T01:36:31",
+ "generated": "2027-01-02T01:37:44",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -2812,6 +2812,36 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20171220.00003
+  },
+  {
+   "id": "31",
+   "category": "play",
+   "title": "Angels In America: Millennium Approaches",
+   "tour": "National Theatre",
+   "date": "20/07/2017",
+   "matinee": "",
+   "master": "Pro-Shot",
+   "cast": "Andrew Garfield (Prior Walter/Man In The Park), Nathan Lane (Roy Cohn/Prior 2), James McArdle (Louis Ironson), Amanda Lawrence (The Angel/Emily/Sister Ella Chapter/Woman In The South Bronx), Russell Tovey (Joe Pitt/Eskimo/Prior 1), Denise Gough (Harper Pitt/Martin Heller), Nathan Stewart-Jarrett (Mr. Lies/Belize), Susan Brown (Henry/Hannah Pitt/Ethel Rosenberg/Rabbi Isidor Chemelwitz), Laura Caldow (Angel Shadow), Claire Lambert (Angel Shadow), Becky Namgauds (Angel Shadow), Stan West (Angel Shadow), Lewis Wilkins (Angel Shadow), Stuart Angell (Angel Shadow)",
+   "notes": "https://www.imdb.com/title/tt6846664/?ref_=nv_sr_srsg_3<br>National Theatre Live 2017",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Pro-Shot",
+   "format": "MP4",
+   "size": "5.29 GB",
+   "formatFull": "MP4 – 5.29 GB",
+   "venue": "National Theatre - Lyttelton Theatre",
+   "city": "London, United Kingdom",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/7941",
+   "copyText": "Angels In America: Millennium Approaches – National Theatre – 20/07/2017 – Pro-Shot – https://encora.it/recordings/7941",
+   "subtitleLangs": [
+    "EN"
+   ],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20170720.000031
   }
  ]
 }
