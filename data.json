@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T14:24:18",
+ "generated": "2027-01-02T14:24:43",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -3620,6 +3620,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20220300.000058
+  },
+  {
+   "id": "59",
+   "category": "musical",
+   "title": "Cabaret",
+   "tour": "Second Broadway Revival",
+   "date": "1999",
+   "matinee": "",
+   "master": "Press Reel",
+   "cast": "Alan Cumming (Emcee), Natasha Richardson (Sally Bowles), Mary McCormack (Sally Bowles), Gina Gershon (Sally Bowles), Jennifer Jason Leigh (Sally Bowles), Mary Louise Wilson (Fräulein Schneider), Blair Brown (Fräulein Schneider), Ron Rifkin (Herr Schultz)",
+   "notes": "Begins with 55 minutes of Gina Gershon-centric footage (though Wilkommen is also included). This is audience cam and NOT the same performance as the other Gina Gershon DVD. Next is about 24 minutes of PRO-SHOT press footage featuring Jennifer Jason Leigh, followed by the PRO-SHOT footage for Richardson, and lastly McCormack. This essentially renders the Press Reel DVD redundant except that they appear to be ripped from different sources, and for a missing “Bienvenue” at the beginning of the Richardson section on this copy. Finally the DVD ends with an unrelated performance of Dreamgirls from the 1982 Tony Awards.",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Press Reel",
+   "format": "VOB + Smalls",
+   "size": "4.24 GB",
+   "formatFull": "VOB + Smalls – 4.24 GB",
+   "venue": "Studio 54",
+   "city": "New York, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/1001791",
+   "copyText": "Cabaret – Second Broadway Revival – 1999 – Press Reel – https://encora.it/recordings/1001791",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 19990000.000059
   }
  ]
 }
