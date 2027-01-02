@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T15:03:34",
+ "generated": "2027-01-02T15:04:11",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -4612,6 +4612,37 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 19880000.000093
+  },
+  {
+   "id": "94",
+   "category": "musical",
+   "title": "Chess",
+   "tour": "First Broadway Revival",
+   "date": "00/11/2025",
+   "matinee": "",
+   "master": "MTTZ",
+   "cast": "Lea Michele (Florence Vassy), Aaron Tveit (Freddie Trumper), Nicholas Christopher (Anatoly Sergievsky), Hannah Cruz (Svetlana Sergievsky), Bryce Pinkham (The Arbiter), Bradley Dean (Molokov), Sean Allan Krill (Walter), Kyla Bartholomeusz (Ensemble), Daniel Beeman (Ensemble), Shavey Brown (Ensemble), Casey Garvin (Ensemble), Adam Halpin (Ensemble), Aliah James (Ensemble), Sydney Jones (Ensemble), Sean MacLaughlin (Ensemble), Sarah Meahl (Ensemble), Ramone Nelson (Ensemble), Michael Olaribigbe (Ensemble), Katerina Papacostas (Ensemble), Aleksandr Ivan Pevec (Ensemble), Samantha Pollino (Ensemble), Regine Sophia (Ensemble), Katie Webber (Ensemble)",
+   "notes": "Great capture of this wonderful revival! Shot in a great mix of wides, mediums, and close-ups. Increased wandering, shaking, and re-adjusting throughout. Unfortunately audio only for about 9 minutes after One Night in Bangkok. Audio is patched in from an external source; some rustling and scraping can be heard during readjustment periods. Overall a great capture.<br><br>Previous NFT Date: June 5, 2026",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "MP4",
+   "size": "10.1 GB",
+   "formatFull": "MP4 – 10.1 GB",
+   "venue": "Imperial Theatre",
+   "city": "New York, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/2025585",
+   "copyText": "Chess – First Broadway Revival – 00/11/2025 – MTTZ – https://encora.it/recordings/2025585",
+   "subtitleLangs": [
+    "EN",
+    "PT"
+   ],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20251100.000094
   }
  ]
 }
