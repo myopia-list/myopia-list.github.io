@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T14:56:11",
+ "generated": "2027-01-02T14:56:30",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -4158,6 +4158,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20090815.000077
+  },
+  {
+   "id": "78",
+   "category": "musical",
+   "title": "Catch Me If You Can",
+   "tour": "Pre-Broadway / 5th Avenue Theatre",
+   "date": "04/08/2009",
+   "matinee": "",
+   "master": "SunsetBlvd79",
+   "cast": "Aaron Tveit (Frank Abagnale Jr.), Norbert Leo Butz (Agent Carl Hanratty), Tom Wopat (Frank Abagnale Sr.), Rachel deBenedet (Paula Abagnale), Kerry Butler (Brenda Strong), Linda Hart (Carol Strong)",
+   "notes": "This is a great capture of the show. The show is filled with wonderful talent. Aaron and Norbert have a great chemistry together and Aaron has a huge voice. Kerry and Felicia both have great songs and great vocals. The show itself is very sleek and mod. A<br><br>T/W: This video contains a PETA advertisement at the beginning, which contains graphic images and may be distressing.  This was included by the master on release.",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "VOB + Smalls",
+   "size": "4.29 GB",
+   "formatFull": "VOB + Smalls – 4.29 GB",
+   "venue": "5th Avenue Theatre",
+   "city": "Seattle, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/534",
+   "copyText": "Catch Me If You Can – Pre-Broadway / 5th Avenue Theatre – 04/08/2009 – SunsetBlvd79 – https://encora.it/recordings/534",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20090804.000078
   }
  ]
 }
