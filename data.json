@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T14:21:29",
+ "generated": "2027-01-02T14:22:01",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -3504,6 +3504,36 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20010324.000054
+  },
+  {
+   "id": "55",
+   "category": "musical",
+   "title": "Cabaret",
+   "tour": "Fourth Broadway Revival",
+   "date": "16/09/2024",
+   "matinee": "",
+   "master": "bikinibottomday",
+   "cast": "Adam Lambert (Emcee), Auli'i Cravalho (Sally Bowles), Calvin Leon Smith (Clifford Bradshaw), Bebe Neuwirth (Fräulein Schneider), Steven Skybell (Herr Schultz), Henry Gottfried (Ernst Ludwig), Michelle Aravena (Fräulein Kost/Fritzie), Gabi Campo (Frenchie), Loren Lester (Max/Herman), Marty Lauter (Victor), David Merino (Lulu), Julian Ramos (Bobby), Kayla Jenerson (s/w Rosie), Ayla Ciccone-Burton (Helga), Colin Cunliffe (Hans), MiMi Scardulla (Texas)",
+   "notes": "Excellent 4K capture of the new cast (debuts for Adam, Auli’i, Calvin and Michelle)! Some wandering / readjustment and unfocusing throughout. A bit of occasional obstruction from people walking the aisles. Includes curtain call, audio is fed from external source.<br><br>Previous NFT Date: April 2, 2025",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "MP4",
+   "size": "11.6 GB",
+   "formatFull": "MP4 – 11.6 GB",
+   "venue": "August Wilson Theatre",
+   "city": "New York, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/2005140",
+   "copyText": "Cabaret – Fourth Broadway Revival – 16/09/2024 – bikinibottomday – https://encora.it/recordings/2005140",
+   "subtitleLangs": [
+    "EN"
+   ],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20240916.000055
   }
  ]
 }
