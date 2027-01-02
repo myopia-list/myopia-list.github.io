@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T14:29:55",
+ "generated": "2027-01-02T14:30:23",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -3900,6 +3900,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 19871021.000068
+  },
+  {
+   "id": "69",
+   "category": "musical",
+   "title": "Cabaret",
+   "tour": "Second Broadway Revival",
+   "date": "29/03/2003",
+   "matinee": "",
+   "master": "NYCG8R",
+   "cast": "Neil Patrick Harris (Emcee), Deborah Gibson (Sally Bowles), Marriette Hartley (Fräulein Schneider), Tom Bosley (Herr Schultz), Jane Summerhays (Fräulein Kost)",
+   "notes": "Digital, A few minor coverups due to ushers but nothing major, 1st generation from the master. Video includes the 2003 Easter Bonnets skit after the show A<br><br>Circulated copy is 4.01 GB and it has some gen loss, recently the master copy has surfaced and is much better quality, it is 2.12 GB (Screenshots below)",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "VOB + Smalls",
+   "size": "4.22 GB",
+   "formatFull": "VOB + Smalls – 4.22 GB",
+   "venue": "",
+   "city": "New York, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/12964",
+   "copyText": "Cabaret – Second Broadway Revival – 29/03/2003 – NYCG8R – https://encora.it/recordings/12964",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20030329.000069
   }
  ]
 }
