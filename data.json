@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T15:01:52",
+ "generated": "2027-01-02T15:02:13",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -4526,6 +4526,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20170420.00009
+  },
+  {
+   "id": "91",
+   "category": "musical",
+   "title": "Chess",
+   "tour": "Nyack, NY",
+   "date": "11/08/2001",
+   "matinee": "",
+   "master": "Unknown",
+   "cast": "Lauren Kennedy (Florence Vassy), Brian d'Arcy James (Freddie Trumper), Rob Evan (Anatoly Sergievsky), Julia Murney (Svetlana Sergievsky), Danny Zolli (The Arbiter), Guy LeMonnier (Molokov), Norm Lewis (Narrator)",
+   "notes": "Fun concert with a very different take on much of the score. Appears to be a remount of the earlier BC/EFA concert.",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "VOB + Smalls",
+   "size": "4.03 GB",
+   "formatFull": "VOB + Smalls – 4.03 GB",
+   "venue": "Helen Hayes Performing Arts Center",
+   "city": "Nyack, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/2912",
+   "copyText": "Chess – Nyack, NY – 11/08/2001 – Unknown – https://encora.it/recordings/2912",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20010811.000091
   }
  ]
 }
