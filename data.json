@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T14:59:32",
+ "generated": "2027-01-02T14:59:59",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -4386,6 +4386,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20240800.000085
+  },
+  {
+   "id": "86",
+   "category": "musical",
+   "title": "Cats",
+   "tour": "Off-Broadway (The Jellicle Ball)",
+   "date": "21/06/2024",
+   "matinee": "",
+   "master": "bikinibottomday",
+   "cast": "Chasity \"Tempress\" Moore (Grizabella), André De Shields (Old Deuteronomy), Junior LaBeija (Gus), Tara Lashan Clinkscales (u/s Bombalurina), Dudney Joseph Jr. (Munkustrap), Sydney James Harcourt (Rum Tum Tugger), Bebe Nicole Simpson (Demeter), Emma Sofia (Cassandra/Skimbleshanks), Garnet Williams (u/s Bustopher Jones), Jonathan Burke (Mungojerrie), Dava Huesca (Rumpleteazer), Shereen Pimentel (Jellylorum), Xavier Reyes (Jennyanydots), Robert \"Silk\" Mason (Mr. Mistoffelees), Antwayn Hopper (Macavity), Primo Thee Ballerino (Tumblebrutus), Teddy Wilson Jr. (Sillabub), Kendall Grayson Stroud (Electra), Capital Kaos (Griddlebone), Baby Byrne (Victoria), Frank Viveros (Booth/Police Officer/Server), Shelby Griswold (u/s Booth/u/s Police Officer/u/s Server)",
+   "notes": "Excellent 4K capture of this much-anticipated production. Some action on the balconies or in the audience couldn’t be captured, and because a lot of the staging uses the entire theatre, there are frequent wideshots. Some very minor obstruction in the top right that blocks off a tiny bit of action. Some moments of wandering and unfocusing. Includes curtain call, audio is fed from external source.<br><br>Previous NFT Date: December 17, 2024",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "MP4",
+   "size": "10 GB",
+   "formatFull": "MP4 – 10 GB",
+   "venue": "Perelman Performing Arts Center",
+   "city": "New York, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/2001362",
+   "copyText": "Cats – Off-Broadway (The Jellicle Ball) – 21/06/2024 – bikinibottomday – https://encora.it/recordings/2001362",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20240621.000086
   }
  ]
 }
