@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T14:33:13",
+ "generated": "2027-01-02T14:34:13",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -4070,6 +4070,36 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20250830.000074
+  },
+  {
+   "id": "75",
+   "category": "play",
+   "title": "Cat on a Hot Tin Roof",
+   "tour": "Third West End Revival",
+   "date": "2017",
+   "matinee": "",
+   "master": "Pro-Shot",
+   "cast": "Sienna Miller (Maggie), Jack O'Connell (Brick), Colm Meaney (Big Daddy), Lisa Palfrey (Big Mama), Brian Gleeson (Gooper), Hayley Squires (Mae), Richard Hansell (Doctor Baugh), Michael J. Shannon (Reverend Tooker)",
+   "notes": "Presented by National Theatre Live and filmed live for broadcast to cinemas throughout the world from the Old Vic Theatre. This production had a limited run from June 13, 2017 to October 07, 2017. Miller and O'Connell give incredible performances. Warning: Nudity.<br><br>There are 4 versions of this pro-shot:<br><br>TS Satellite rip which is very large in size, however it doesn’t circulate.<br>MP4 (6.40 GB) - Highest quality version circulating, ripped from Broadcast and has National Theatre Watermark and doesn’t cut off the bottom of the screen during a scene of nudity in the end.<br>MP4 (5.82 GB) - A tad bit lower quality than the 6.40 GB copy, ripped from National Theatre Home with no Watermark, cuts off a bit of nudity in the end.<br>MP4 (2.77 GB) - Lowest quality version circulating.",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Pro-Shot",
+   "format": "MP4",
+   "size": "2.2 GB",
+   "formatFull": "MP4 – 2.2 GB",
+   "venue": "Apollo Theatre",
+   "city": "London, United Kingdom",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/26948",
+   "copyText": "Cat on a Hot Tin Roof – Third West End Revival – 2017 – Pro-Shot – https://encora.it/recordings/26948",
+   "subtitleLangs": [
+    "EN"
+   ],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20170000.000075
   }
  ]
 }
