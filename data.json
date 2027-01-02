@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T01:01:39",
+ "generated": "2027-01-02T01:02:07",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -2388,6 +2388,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20230503.000015
+  },
+  {
+   "id": "16",
+   "category": "concert",
+   "title": "Aaron Tveit in Concert",
+   "tour": "The Paramount",
+   "date": "25/02/2017",
+   "matinee": "",
+   "master": "ren598",
+   "cast": "Aaron Tveit (Performer)",
+   "notes": "Full show originally shared to YouTube and ripped in highest quality (1080p).",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "MP4",
+   "size": "1.47 GB",
+   "formatFull": "MP4 – 1.47 GB",
+   "venue": "The Paramount",
+   "city": "Huntington, United States",
+   "mediaType": "Video",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/1155164",
+   "copyText": "Aaron Tveit in Concert – The Paramount – 25/02/2017 – ren598 – https://encora.it/recordings/1155164",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "",
+   "sortKey": 20170225.000016
   }
  ]
 }
