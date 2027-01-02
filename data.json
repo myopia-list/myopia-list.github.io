@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T14:56:30",
+ "generated": "2027-01-02T14:56:58",
  "lastUpdated": "02/01/2027",
  "site": {
   "siteTitle": "Myopia's Trading List",
@@ -4186,6 +4186,34 @@
    "language": "English",
    "extraInfo": "",
    "sortKey": 20090804.000078
+  },
+  {
+   "id": "79",
+   "category": "musical",
+   "title": "Cats",
+   "tour": "West End",
+   "date": "11/05/2001",
+   "matinee": "",
+   "master": "Unknown",
+   "cast": "Chrissie Hammond (Grizabella), Dave Willetts (Old Deuteronomy), Peter Bishop (s/w Gus/s/w Bustopher Jones/s/w Growltiger), Julie Barnes (Bombalurina), David Ashley (Munkustrap), Jason Gardiner (u/s Rum Tum Tugger), Emma Woods (s/w Demeter), Candice Evans (Cassandra), Ross Finnie (Skimbleshanks), Adrian Edmeades (Mungojerrie), Lynsey Britton (Rumpleteazer), Rebecca Lock (Jellylorum/Griddlebone), Kerry Washington (Jennyanydots), Jacob Brent (Mr. Mistoffelees), Clinton Brown (s/w Macavity/s/w Admetus), Sebastian Rose (Alonzo/Rumpus Cat), Stori James (s/w Bill Bailey), Jye Frasca (Carbucketty), Lindsey Wise (Jemima), Julie Carlton (Electra), Andrew Wright (s/w Victor), Oliver Tydman (Coricopat), Helen Harper (Tantomile), Emma Kerslake (Victoria), Sarah Jane Honeywell (Etcetera)",
+   "notes": "20th Anniversary Performance",
+   "giftStatus": "Gift at your Discretion",
+   "type": "Bootleg",
+   "format": "MP3",
+   "size": "124 MB",
+   "formatFull": "MP3 – 124 MB",
+   "venue": "New London Theatre",
+   "city": "London, United Kingdom",
+   "mediaType": "Audio",
+   "amountRecorded": "",
+   "nftDate": "",
+   "nftForever": false,
+   "encora": "https://encora.it/recordings/3429",
+   "copyText": "Cats – West End – 11/05/2001 – Unknown – https://encora.it/recordings/3429",
+   "subtitleLangs": [],
+   "language": "English",
+   "extraInfo": "Tracked",
+   "sortKey": 20010511.000079
   }
  ]
 }
